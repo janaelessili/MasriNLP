@@ -109,6 +109,8 @@ def main() -> None:
         # Fast aggregate bulk-pruned directories without evaluating .gitignore per nested wheel file
         kept_dirs: List[str] = []
         for d in sorted(dirnames):
+            if d == ".git":
+                continue
             if d in prune_dir_names:
                 sub_path = Path(dirpath) / d
                 sub_rel = d if dir_rel == "." else f"{dir_rel}/{d}"
