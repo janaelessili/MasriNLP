@@ -1,18 +1,25 @@
 {
   "phase": "10B",
-  "status": "in_progress",
-  "current_stage": "stage3_git_init_and_staging",
-  "updated_utc": "2026-12-12T20:05:00Z",
+  "status": "complete",
+  "current_stage": "stage6_complete",
+  "updated_utc": "2026-12-12T20:10:00Z",
   "github_account": "janaelessili",
   "target_repo_url": "https://github.com/janaelessili/MasriNLP",
   "visibility": "private",
+  "private": true,
+  "default_branch": "main",
+  "initial_commit_sha": "c2f7f196e7249f2bb5add1ad4fc72f92b59df87a",
+  "initial_commit_message": "feat: initial MasriNLP release \u2014 Egyptian Arabic NLP platform",
+  "initial_published_file_count": 358,
+  "initial_remote_blob_mb": 9.996,
+  "excluded_local_gb": 38.321,
   "stages": {
     "stage1_auth_and_identity": true,
     "stage2_security_license_and_readme_audit": true,
-    "stage3_git_init_and_commit": false,
-    "stage4_create_private_repo_and_verify": false,
-    "stage5_push_and_verify_remote_and_local": false,
-    "stage6_final_publication_report": false
+    "stage3_git_init_and_commit": true,
+    "stage4_create_private_repo_and_verify": true,
+    "stage5_push_and_verify_remote_and_local": true,
+    "stage6_final_publication_report": true
   },
   "verified_local_backend_pid": 15100,
   "verified_local_frontend_pid": 17192
