@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #F5F7F9;
+  color: #101923;
+  overflow-x: hidden;
+}
+
+html.dark body {
+  background-color: #101923;
+  color: #F1F5F9;
+}
+
+/* Accessible focus outlines without distracting decoration */
+*:focus-visible {
+  outline: 2px solid #16835F;
+  outline-offset: 2px;
+}
+
+html.dark *:focus-visible {
+  outline-color: #34D399;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

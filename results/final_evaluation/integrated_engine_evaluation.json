@@ -1,0 +1,1510 @@
+{
+  "evaluated_utc": "2026-12-12T18:13:37Z",
+  "population_separation_notice": "Development benchmarks and Phase 09 supplementary challenge are strictly distinct from locked independent test splits (Egyptian-SFT 1,800; ASTD 997; MASSIVE 2,974).",
+  "supplementary_challenge_24": {
+    "benchmark_sha256": "40faff3b800ea22011cf2f37c901818424ca1055153596295aa4e38be3d5db11",
+    "num_items": 24,
+    "language_detection_accuracy": 0.583333,
+    "protected_token_preservation_rate": 1.0,
+    "protected_tokens_kept": 40,
+    "protected_tokens_total": 40,
+    "offset_invariance_errors": 0,
+    "sentiment_accuracy": 0.869565,
+    "sentiment_macro_f1": 0.80914,
+    "sentiment_uncertain_flagged_count": 1,
+    "intent_actionable_subset_accuracy": 1.0,
+    "intent_actionable_subset_count": 8,
+    "actionability_accuracy": 0.652174,
+    "scope_group_accuracy": 0.695652,
+    "input_validation_guards": {
+      "empty_string": true,
+      "whitespace_only": true,
+      "oversized_2005_chars": true
+    },
+    "oracle_propagation_summary": {
+      "num_paired_cases": 9,
+      "sentiment_pipeline_matches_oracle": 9,
+      "intent_pipeline_matches_oracle": 8
+    },
+    "oracle_propagation_pairs": [
+      {
+        "id": "ch_04_franco_positive",
+        "franco_or_cs_input": "el dars kan sahl gdn w el ostaz shara7 b taree2a gamila",
+        "pipeline_output": "الدرس كان سهل جدن و الاستاذ شرح بطريقة جميلة",
+        "oracle_arabic": "الدرس كان سهل جدا والأستاذ شرح بطريقة جميلة",
+        "expected_sentiment": "POSITIVE",
+        "pipeline_sentiment": "POSITIVE",
+        "oracle_sentiment": "POSITIVE",
+        "sentiment_propagated_agreement": true,
+        "expected_intent": null,
+        "pipeline_intent": "general_quirky",
+        "oracle_intent": "general_quirky",
+        "intent_propagated_agreement": true,
+        "pipeline_scope": "non_actionable_candidate",
+        "oracle_scope": "non_actionable_candidate"
+      },
+      {
+        "id": "ch_05_franco_negative",
+        "franco_or_cs_input": "el khedma batee2a awy w mafish ay rad men embara7",
+        "pipeline_output": "الخدمة بطيقة أوي ومفيش اى رد من امبارح",
+        "oracle_arabic": "الخدمة بطيئة أوي ومفيش أي رد من امبارح",
+        "expected_sentiment": "NEGATIVE",
+        "pipeline_sentiment": "NEGATIVE",
+        "oracle_sentiment": "NEGATIVE",
+        "sentiment_propagated_agreement": true,
+        "expected_intent": null,
+        "pipeline_intent": "social_post",
+        "oracle_intent": "social_post",
+        "intent_propagated_agreement": true,
+        "pipeline_scope": "in_scope_candidate",
+        "oracle_scope": "in_scope_candidate"
+      },
+      {
+        "id": "ch_07_franco_alarm_action",
+        "franco_or_cs_input": "sa7eeny bokra el sa3a 6 w nos el sob7",
+        "pipeline_output": "صحيني بكرة الساعة 6 ونص الصبح",
+        "oracle_arabic": "صحيني بكرة الساعة 6 ونص الصبح",
+        "expected_sentiment": "OBJECTIVE",
+        "pipeline_sentiment": "OBJECTIVE",
+        "oracle_sentiment": "OBJECTIVE",
+        "sentiment_propagated_agreement": true,
+        "expected_intent": "alarm_set",
+        "pipeline_intent": "alarm_set",
+        "oracle_intent": "alarm_set",
+        "intent_propagated_agreement": true,
+        "pipeline_scope": "in_scope_candidate",
+        "oracle_scope": "in_scope_candidate"
+      },
+      {
+        "id": "ch_09_fr_en_cs_calendar",
+        "franco_or_cs_input": "deefly meeting ma3 el backend team yom el khamees el sa3a 2",
+        "pipeline_output": "ديفلى meeting مع الـ backend team يوم الخميس الساعة 2",
+        "oracle_arabic": "ضيفلي meeting مع الـ backend team يوم الخميس الساعة 2",
+        "expected_sentiment": "OBJECTIVE",
+        "pipeline_sentiment": "OBJECTIVE",
+        "oracle_sentiment": "OBJECTIVE",
+        "sentiment_propagated_agreement": true,
+        "expected_intent": "calendar_set",
+        "pipeline_intent": "calendar_set",
+        "oracle_intent": "calendar_set",
+        "intent_propagated_agreement": true,
+        "pipeline_scope": "in_scope_candidate",
+        "oracle_scope": "in_scope_candidate"
+      },
+      {
+        "id": "ch_11_fr_en_cs_email",
+        "franco_or_cs_input": "eb3at el invoice 3ala sara.ali@company.org delwa2ty",
+        "pipeline_output": "ابعت الـ invoice على sara.ali@company.org دلوقتي",
+        "oracle_arabic": "ابعت الـ invoice على sara.ali@company.org دلوقتي",
+        "expected_sentiment": "OBJECTIVE",
+        "pipeline_sentiment": "OBJECTIVE",
+        "oracle_sentiment": "OBJECTIVE",
+        "sentiment_propagated_agreement": true,
+        "expected_intent": "email_sendemail",
+        "pipeline_intent": "email_sendemail",
+        "oracle_intent": "email_sendemail",
+        "intent_propagated_agreement": true,
+        "pipeline_scope": "in_scope_candidate",
+        "oracle_scope": "in_scope_candidate"
+      },
+      {
+        "id": "ch_16_non_actionable_franco",
+        "franco_or_cs_input": "msh 3ayez tazbot el alarm el sa3a 7 ana sa7y badry",
+        "pipeline_output": "مش عايز تزبط الـ alarm الساعة 7 أنا صحى بدرى",
+        "oracle_arabic": "مش عايز تضبط المنبه الساعة 7 أنا صاحي بدري",
+        "expected_sentiment": "OBJECTIVE",
+        "pipeline_sentiment": "OBJECTIVE",
+        "oracle_sentiment": "OBJECTIVE",
+        "sentiment_propagated_agreement": true,
+        "expected_intent": null,
+        "pipeline_intent": "alarm_set",
+        "oracle_intent": "alarm_set",
+        "intent_propagated_agreement": true,
+        "pipeline_scope": "in_scope_candidate",
+        "oracle_scope": "in_scope_candidate"
+      },
+      {
+        "id": "ch_20_multi_intent_franco",
+        "franco_or_cs_input": "etfa el lights w zabot el alarm el sa3a 6 w shagal el music",
+        "pipeline_output": "اتفى الـ lights وزبوط الـ alarm الساعة 6 وشجال الـ music",
+        "oracle_arabic": "اطفي الأنوار وضبط المنبه الساعة 6 وشغل الموسيقى",
+        "expected_sentiment": "OBJECTIVE",
+        "pipeline_sentiment": "OBJECTIVE",
+        "oracle_sentiment": "OBJECTIVE",
+        "sentiment_propagated_agreement": true,
+        "expected_intent": null,
+        "pipeline_intent": "iot_hue_lighton",
+        "oracle_intent": "alarm_remove",
+        "intent_propagated_agreement": false,
+        "pipeline_scope": "possible_multi_intent",
+        "oracle_scope": "in_scope_candidate"
+      },
+      {
+        "id": "ch_21_malformed_elongation",
+        "franco_or_cs_input": "anaaaaa   mshhhh fahemmmm 7agaaaa   khalesssss!!!! 😡",
+        "pipeline_output": "أنا مش فاهم حاجة خالص! 😡",
+        "oracle_arabic": "أنا مش فاهم حاجة خالص!!!! 😡",
+        "expected_sentiment": "NEGATIVE",
+        "pipeline_sentiment": "NEGATIVE",
+        "oracle_sentiment": "NEGATIVE",
+        "sentiment_propagated_agreement": true,
+        "expected_intent": null,
+        "pipeline_intent": "general_quirky",
+        "oracle_intent": "general_quirky",
+        "intent_propagated_agreement": true,
+        "pipeline_scope": "non_actionable_candidate",
+        "oracle_scope": "non_actionable_candidate"
+      },
+      {
+        "id": "ch_23_weather_franco_pair",
+        "franco_or_cs_input": "el gaw fe eskenderia hayeb2a momter bokra el sob7 wala la?",
+        "pipeline_output": "الجو في اسكندريا هيبقى ممتر بكرة الصبح ولا لا?",
+        "oracle_arabic": "الجو في إسكندرية هيبقى ممطر بكرة الصبح ولا لأ؟",
+        "expected_sentiment": "OBJECTIVE",
+        "pipeline_sentiment": "OBJECTIVE",
+        "oracle_sentiment": "OBJECTIVE",
+        "sentiment_propagated_agreement": true,
+        "expected_intent": "weather_query",
+        "pipeline_intent": "weather_query",
+        "oracle_intent": "weather_query",
+        "intent_propagated_agreement": true,
+        "pipeline_scope": "in_scope_candidate",
+        "oracle_scope": "in_scope_candidate"
+      }
+    ],
+    "item_results": [
+      {
+        "id": "ch_01_ar_positive",
+        "category": "egyptian_arabic",
+        "input_text": "الخدمة النهاردة في الفرع كانت سريعة جدا والموظف محترم",
+        "expected_lang": "arabic",
+        "detected_lang": "arabic_script",
+        "lang_match": false,
+        "normalized_text": "الخدمة النهاردة في الفرع كانت سريعة جدا والموظف محترم",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "POSITIVE",
+        "pred_sentiment": "POSITIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.7677,
+        "expected_intent": null,
+        "pred_intent": "social_post",
+        "top3_intents": [
+          "social_post",
+          "general_quirky",
+          "calendar_remove"
+        ],
+        "intent_model_status": "low_confidence",
+        "scope_status": "ambiguous",
+        "is_actionable_candidate": false,
+        "expected_actionable": false,
+        "actionable_match": true,
+        "total_ms": 13.05
+      },
+      {
+        "id": "ch_02_ar_contrast_mixed",
+        "category": "negation_and_contrast",
+        "input_text": "الشاشة ألوانها تحفة بس الصوت واطي أوي ومش واضح",
+        "expected_lang": "arabic",
+        "detected_lang": "arabic_script",
+        "lang_match": false,
+        "normalized_text": "الشاشة ألوانها تحفة بس الصوت واطي أوي ومش واضح",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "MIXED",
+        "pred_sentiment": "MIXED",
+        "sentiment_status": "uncertain",
+        "sentiment_margin": 0.019411,
+        "expected_intent": null,
+        "pred_intent": "iot_hue_lightup",
+        "top3_intents": [
+          "iot_hue_lightup",
+          "audio_volume_down",
+          "iot_hue_lightchange"
+        ],
+        "intent_model_status": "low_confidence",
+        "scope_status": "ambiguous",
+        "is_actionable_candidate": false,
+        "expected_actionable": false,
+        "actionable_match": true,
+        "total_ms": 11.67
+      },
+      {
+        "id": "ch_03_ar_negation_negative",
+        "category": "negation",
+        "input_text": "الطلب اتأخر ساعتين والأكل وصل ساقع ومش هنطلب منكم تاني",
+        "expected_lang": "arabic",
+        "detected_lang": "arabic_script",
+        "lang_match": false,
+        "normalized_text": "الطلب اتأخر ساعتين والأكل وصل ساقع ومش هنطلب منكم تاني",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "NEGATIVE",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.222676,
+        "expected_intent": null,
+        "pred_intent": "takeaway_query",
+        "top3_intents": [
+          "takeaway_query",
+          "takeaway_order",
+          "social_post"
+        ],
+        "intent_model_status": "low_confidence",
+        "scope_status": "uncertain",
+        "is_actionable_candidate": false,
+        "expected_actionable": false,
+        "actionable_match": true,
+        "total_ms": 11.12
+      },
+      {
+        "id": "ch_04_franco_positive",
+        "category": "franco_arabic",
+        "input_text": "el dars kan sahl gdn w el ostaz shara7 b taree2a gamila",
+        "expected_lang": "franco",
+        "detected_lang": "franco",
+        "lang_match": true,
+        "normalized_text": "الدرس كان سهل جدن و الاستاذ شرح بطريقة جميلة",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "POSITIVE",
+        "pred_sentiment": "POSITIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.709351,
+        "expected_intent": null,
+        "pred_intent": "general_quirky",
+        "top3_intents": [
+          "general_quirky",
+          "calendar_query",
+          "calendar_remove"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "non_actionable_candidate",
+        "is_actionable_candidate": false,
+        "expected_actionable": false,
+        "actionable_match": true,
+        "total_ms": 467.35
+      },
+      {
+        "id": "ch_05_franco_negative",
+        "category": "franco_arabic",
+        "input_text": "el khedma batee2a awy w mafish ay rad men embara7",
+        "expected_lang": "franco",
+        "detected_lang": "franco",
+        "lang_match": true,
+        "normalized_text": "الخدمة بطيقة أوي ومفيش اى رد من امبارح",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "NEGATIVE",
+        "pred_sentiment": "NEGATIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.136743,
+        "expected_intent": null,
+        "pred_intent": "social_post",
+        "top3_intents": [
+          "social_post",
+          "email_query",
+          "email_sendemail"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "expected_actionable": false,
+        "actionable_match": false,
+        "total_ms": 391.93
+      },
+      {
+        "id": "ch_06_ar_alarm_action",
+        "category": "egyptian_arabic",
+        "input_text": "صحيني بكرة الساعة ستة ونص الصبح",
+        "expected_lang": "arabic",
+        "detected_lang": "arabic_script",
+        "lang_match": false,
+        "normalized_text": "صحيني بكرة الساعة ستة ونص الصبح",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "OBJECTIVE",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.887394,
+        "expected_intent": "alarm_set",
+        "pred_intent": "alarm_set",
+        "top3_intents": [
+          "alarm_set",
+          "calendar_set",
+          "alarm_query"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "expected_actionable": true,
+        "actionable_match": true,
+        "total_ms": 11.33
+      },
+      {
+        "id": "ch_07_franco_alarm_action",
+        "category": "franco_arabic",
+        "input_text": "sa7eeny bokra el sa3a 6 w nos el sob7",
+        "expected_lang": "franco",
+        "detected_lang": "franco",
+        "lang_match": true,
+        "normalized_text": "صحيني بكرة الساعة 6 ونص الصبح",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "OBJECTIVE",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.893033,
+        "expected_intent": "alarm_set",
+        "pred_intent": "alarm_set",
+        "top3_intents": [
+          "alarm_set",
+          "calendar_set",
+          "alarm_query"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "expected_actionable": true,
+        "actionable_match": true,
+        "total_ms": 202.98
+      },
+      {
+        "id": "ch_08_ar_en_cs_calendar",
+        "category": "arabic_english_cs",
+        "input_text": "احجزلي meeting مع فريق الـ backend يوم الخميس الساعة 2",
+        "expected_lang": "mixed_arabic_english",
+        "detected_lang": "mixed_arabic_english",
+        "lang_match": true,
+        "normalized_text": "احجزلي meeting مع فريق الـ backend يوم الخميس الساعة 2",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "OBJECTIVE",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.920183,
+        "expected_intent": "calendar_set",
+        "pred_intent": "calendar_set",
+        "top3_intents": [
+          "calendar_set",
+          "calendar_query",
+          "calendar_remove"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "expected_actionable": true,
+        "actionable_match": true,
+        "total_ms": 12.21
+      },
+      {
+        "id": "ch_09_fr_en_cs_calendar",
+        "category": "franco_english_cs",
+        "input_text": "deefly meeting ma3 el backend team yom el khamees el sa3a 2",
+        "expected_lang": "mixed_franco_english",
+        "detected_lang": "mixed_franco_english",
+        "lang_match": true,
+        "normalized_text": "ديفلى meeting مع الـ backend team يوم الخميس الساعة 2",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "OBJECTIVE",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.903748,
+        "expected_intent": "calendar_set",
+        "pred_intent": "calendar_set",
+        "top3_intents": [
+          "calendar_set",
+          "calendar_query",
+          "calendar_remove"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "expected_actionable": true,
+        "actionable_match": true,
+        "total_ms": 214.75
+      },
+      {
+        "id": "ch_10_ar_en_cs_email",
+        "category": "arabic_english_cs",
+        "input_text": "ابعت الـ invoice على sara.ali@company.org دلوقتي",
+        "expected_lang": "mixed_arabic_english",
+        "detected_lang": "mixed_arabic_english",
+        "lang_match": true,
+        "normalized_text": "ابعت الـ invoice على sara.ali@company.org دلوقتي",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "OBJECTIVE",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.909303,
+        "expected_intent": "email_sendemail",
+        "pred_intent": "email_sendemail",
+        "top3_intents": [
+          "email_sendemail",
+          "email_query",
+          "email_addcontact"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "expected_actionable": true,
+        "actionable_match": true,
+        "total_ms": 11.82
+      },
+      {
+        "id": "ch_11_fr_en_cs_email",
+        "category": "franco_english_cs",
+        "input_text": "eb3at el invoice 3ala sara.ali@company.org delwa2ty",
+        "expected_lang": "mixed_franco_english",
+        "detected_lang": "mixed_franco_english",
+        "lang_match": true,
+        "normalized_text": "ابعت الـ invoice على sara.ali@company.org دلوقتي",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "OBJECTIVE",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.909303,
+        "expected_intent": "email_sendemail",
+        "pred_intent": "email_sendemail",
+        "top3_intents": [
+          "email_sendemail",
+          "email_query",
+          "email_addcontact"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "expected_actionable": true,
+        "actionable_match": true,
+        "total_ms": 113.78
+      },
+      {
+        "id": "ch_12_structured_tokens",
+        "category": "structured_tokens",
+        "input_text": "شوف التحديث الجديد في https://masrinlp.eg/release أو راسل @support_team #MasriNLP بميزانية 1500 جنيه 🚀",
+        "expected_lang": "mixed_arabic_english",
+        "detected_lang": "arabic_script",
+        "lang_match": false,
+        "normalized_text": "شوف التحديث الجديد في https://masrinlp.eg/release أو راسل @support_team #MasriNLP بميزانية 1500 جنيه 🚀",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "OBJECTIVE",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.914904,
+        "expected_intent": null,
+        "pred_intent": "social_post",
+        "top3_intents": [
+          "social_post",
+          "social_query",
+          "news_query"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "expected_actionable": null,
+        "actionable_match": null,
+        "total_ms": 12.68
+      },
+      {
+        "id": "ch_13_ambiguous_may_en",
+        "category": "ambiguous_tokens",
+        "input_text": "We may reschedule the sprint review to next Thursday",
+        "expected_lang": "english",
+        "detected_lang": "english",
+        "lang_match": true,
+        "normalized_text": "We may reschedule the sprint review to next Thursday",
+        "lost_protected_tokens": [],
+        "expected_sentiment": null,
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.789222,
+        "expected_intent": null,
+        "pred_intent": "play_podcasts",
+        "top3_intents": [
+          "play_podcasts",
+          "play_audiobook",
+          "play_radio"
+        ],
+        "intent_model_status": "unsupported_language",
+        "scope_status": "possible_out_of_scope",
+        "is_actionable_candidate": false,
+        "expected_actionable": false,
+        "actionable_match": true,
+        "total_ms": 10.73
+      },
+      {
+        "id": "ch_14_ambiguous_in_franco",
+        "category": "ambiguous_tokens",
+        "input_text": "may el shorba de so5na awy w el akla 7elwa",
+        "expected_lang": "franco",
+        "detected_lang": "franco",
+        "lang_match": true,
+        "normalized_text": "may الشربة دي صخنة أوي و الاكلة حلوة",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "POSITIVE",
+        "pred_sentiment": "POSITIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.469834,
+        "expected_intent": null,
+        "pred_intent": "iot_coffee",
+        "top3_intents": [
+          "iot_coffee",
+          "cooking_recipe",
+          "takeaway_order"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "expected_actionable": false,
+        "actionable_match": false,
+        "total_ms": 366.85
+      },
+      {
+        "id": "ch_15_non_actionable_decline",
+        "category": "non_actionable",
+        "input_text": "مش عايزك تضبط أي منبه دلوقتي أنا صاحي لوحدي",
+        "expected_lang": "arabic",
+        "detected_lang": "arabic_script",
+        "lang_match": false,
+        "normalized_text": "مش عايزك تضبط أي منبه دلوقتي أنا صاحي لوحدي",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "OBJECTIVE",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.635815,
+        "expected_intent": null,
+        "pred_intent": "alarm_remove",
+        "top3_intents": [
+          "alarm_remove",
+          "alarm_set",
+          "alarm_query"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "expected_actionable": false,
+        "actionable_match": false,
+        "total_ms": 12.84
+      },
+      {
+        "id": "ch_16_non_actionable_franco",
+        "category": "non_actionable",
+        "input_text": "msh 3ayez tazbot el alarm el sa3a 7 ana sa7y badry",
+        "expected_lang": "mixed_franco_english",
+        "detected_lang": "mixed_franco_english",
+        "lang_match": true,
+        "normalized_text": "مش عايز تزبط الـ alarm الساعة 7 أنا صحى بدرى",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "OBJECTIVE",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.74745,
+        "expected_intent": null,
+        "pred_intent": "alarm_set",
+        "top3_intents": [
+          "alarm_set",
+          "alarm_remove",
+          "alarm_query"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "expected_actionable": false,
+        "actionable_match": false,
+        "total_ms": 162.59
+      },
+      {
+        "id": "ch_17_ood_banking",
+        "category": "unsupported_domain",
+        "input_text": "حولي 5000 جنيه من حساب التوفير لبطاقة الائتمان بتاعتي",
+        "expected_lang": "arabic",
+        "detected_lang": "arabic_script",
+        "lang_match": false,
+        "normalized_text": "حولي 5000 جنيه من حساب التوفير لبطاقة الائتمان بتاعتي",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "OBJECTIVE",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.910063,
+        "expected_intent": null,
+        "pred_intent": "social_post",
+        "top3_intents": [
+          "social_post",
+          "email_sendemail",
+          "qa_currency"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "expected_actionable": false,
+        "actionable_match": false,
+        "total_ms": 11.85
+      },
+      {
+        "id": "ch_18_ood_medical",
+        "category": "unsupported_domain",
+        "input_text": "عندي صداع شديد ودوخة أقدر آخد مضاد حيوي إيه؟",
+        "expected_lang": "arabic",
+        "detected_lang": "arabic_script",
+        "lang_match": false,
+        "normalized_text": "عندي صداع شديد ودوخة أقدر آخد مضاد حيوي إيه؟",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "NEGATIVE",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.732287,
+        "expected_intent": null,
+        "pred_intent": "general_quirky",
+        "top3_intents": [
+          "general_quirky",
+          "weather_query",
+          "news_query"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "expected_actionable": false,
+        "actionable_match": false,
+        "total_ms": 11.83
+      },
+      {
+        "id": "ch_19_multi_intent_ar",
+        "category": "multi_intent",
+        "input_text": "اطفي نور الصالة وضبط المنبه الساعة 6 وشغل الراديو",
+        "expected_lang": "arabic",
+        "detected_lang": "arabic_script",
+        "lang_match": false,
+        "normalized_text": "اطفي نور الصالة وضبط المنبه الساعة 6 وشغل الراديو",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "OBJECTIVE",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.849478,
+        "expected_intent": null,
+        "pred_intent": "alarm_remove",
+        "top3_intents": [
+          "alarm_remove",
+          "iot_hue_lightoff",
+          "alarm_set"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "expected_actionable": false,
+        "actionable_match": false,
+        "total_ms": 12.64
+      },
+      {
+        "id": "ch_20_multi_intent_franco",
+        "category": "multi_intent",
+        "input_text": "etfa el lights w zabot el alarm el sa3a 6 w shagal el music",
+        "expected_lang": "mixed_franco_english",
+        "detected_lang": "mixed_franco_english",
+        "lang_match": true,
+        "normalized_text": "اتفى الـ lights وزبوط الـ alarm الساعة 6 وشجال الـ music",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "OBJECTIVE",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.694631,
+        "expected_intent": null,
+        "pred_intent": "iot_hue_lighton",
+        "top3_intents": [
+          "iot_hue_lighton",
+          "iot_hue_lightoff",
+          "iot_hue_lightup"
+        ],
+        "intent_model_status": "low_confidence",
+        "scope_status": "possible_multi_intent",
+        "is_actionable_candidate": true,
+        "expected_actionable": false,
+        "actionable_match": false,
+        "total_ms": 123.33
+      },
+      {
+        "id": "ch_21_malformed_elongation",
+        "category": "long_and_malformed",
+        "input_text": "anaaaaa   mshhhh fahemmmm 7agaaaa   khalesssss!!!! 😡",
+        "expected_lang": "franco",
+        "detected_lang": "franco",
+        "lang_match": true,
+        "normalized_text": "أنا مش فاهم حاجة خالص! 😡",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "NEGATIVE",
+        "pred_sentiment": "NEGATIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.187192,
+        "expected_intent": null,
+        "pred_intent": "general_quirky",
+        "top3_intents": [
+          "general_quirky",
+          "qa_definition",
+          "audio_volume_mute"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "non_actionable_candidate",
+        "is_actionable_candidate": false,
+        "expected_actionable": false,
+        "actionable_match": true,
+        "total_ms": 243.26
+      },
+      {
+        "id": "ch_22_weather_ar_pair",
+        "category": "oracle_pair_weather",
+        "input_text": "الجو في إسكندرية هيبقى ممطر بكرة الصبح ولا لأ؟",
+        "expected_lang": "arabic",
+        "detected_lang": "arabic_script",
+        "lang_match": false,
+        "normalized_text": "الجو في إسكندرية هيبقى ممطر بكرة الصبح ولا لأ؟",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "OBJECTIVE",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.793184,
+        "expected_intent": "weather_query",
+        "pred_intent": "weather_query",
+        "top3_intents": [
+          "weather_query",
+          "datetime_convert",
+          "general_quirky"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "expected_actionable": true,
+        "actionable_match": true,
+        "total_ms": 12.44
+      },
+      {
+        "id": "ch_23_weather_franco_pair",
+        "category": "oracle_pair_weather",
+        "input_text": "el gaw fe eskenderia hayeb2a momter bokra el sob7 wala la?",
+        "expected_lang": "franco",
+        "detected_lang": "franco",
+        "lang_match": true,
+        "normalized_text": "الجو في اسكندريا هيبقى ممتر بكرة الصبح ولا لا?",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "OBJECTIVE",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.808704,
+        "expected_intent": "weather_query",
+        "pred_intent": "weather_query",
+        "top3_intents": [
+          "weather_query",
+          "recommendation_events",
+          "general_quirky"
+        ],
+        "intent_model_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "expected_actionable": true,
+        "actionable_match": true,
+        "total_ms": 493.84
+      },
+      {
+        "id": "ch_24_long_paragraph_cs",
+        "category": "long_and_malformed",
+        "input_text": "بصراحة الأبديت الأخير بتاع الـ mobile app خلّى الواجهة سريعة ومنظمة بس لسه فيه bug غريبة لما بفتح صفحة الـ checkout والـ payment بيتأخر شوية، ياريت فريق الـ engineering يراجع السيرفر في https://status.masrinlp.eg قبل بكرة الساعة 10 الصبح لأن العملاء بيشتكوا من البطء ده.",
+        "expected_lang": "mixed_arabic_english",
+        "detected_lang": "mixed_arabic_english",
+        "lang_match": true,
+        "normalized_text": "بصراحة الأبديت الأخير بتاع الـ mobile app خلّى الواجهة سريعة ومنظمة بس لسه فيه bug غريبة لما بفتح صفحة الـ checkout والـ payment بيتأخر شوية، ياريت فريق الـ engineering يراجع السيرفر في https://status.masrinlp.eg قبل بكرة الساعة 10 الصبح لأن العملاء بيشتكوا من البطء ده.",
+        "lost_protected_tokens": [],
+        "expected_sentiment": "MIXED",
+        "pred_sentiment": "OBJECTIVE",
+        "sentiment_status": "confident",
+        "sentiment_margin": 0.387097,
+        "expected_intent": null,
+        "pred_intent": "social_post",
+        "top3_intents": [
+          "social_post",
+          "email_sendemail",
+          "iot_wemo_on"
+        ],
+        "intent_model_status": "low_confidence",
+        "scope_status": "uncertain",
+        "is_actionable_candidate": false,
+        "expected_actionable": false,
+        "actionable_match": true,
+        "total_ms": 13.91
+      }
+    ]
+  },
+  "phase06_dev_64_live_recheck": {
+    "disclosure": "Authored Phase 06 development benchmark (disjoint from Phase 03-05 & locked tests); NOT independent test data.",
+    "n": 64,
+    "sentence_language_accuracy": 0.640625,
+    "english_preservation_rate": 0.985185,
+    "structured_preservation_rate": 1.0,
+    "sentiment_accuracy": 0.825397,
+    "sentiment_macro_f1": 0.552778,
+    "intent_in_scope_accuracy": 0.678571,
+    "special_false_acceptance_rate": 0.2
+  },
+  "historical_dev_benchmarks_summary": {
+    "phase03_dev_92": {
+      "example_count": 92,
+      "sentence_language_accuracy": 0.967391,
+      "sentence_language_correct": 89,
+      "model_routing_accuracy": 0.956522,
+      "tokenization_mismatch_count": 0,
+      "tokenization_mismatches": [],
+      "token_level_detection": {
+        "total_tokens": 539,
+        "correct_tokens": 524,
+        "accuracy": 0.972171,
+        "macro_f1_over_gold_labels": 0.931231,
+        "per_category": {
+          "AMBIGUOUS": {
+            "support": 3,
+            "tp": 3,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6667
+          },
+          "ARABIC_SCRIPT": {
+            "support": 114,
+            "tp": 114,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "EMAIL": {
+            "support": 3,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "EMOJI": {
+            "support": 3,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "ENGLISH": {
+            "support": 125,
+            "tp": 117,
+            "fp": 0,
+            "fn": 8,
+            "precision": 1.0,
+            "recall": 0.936,
+            "f1": 0.9669
+          },
+          "FRANCO": {
+            "support": 236,
+            "tp": 229,
+            "fp": 6,
+            "fn": 7,
+            "precision": 0.9745,
+            "recall": 0.9703,
+            "f1": 0.9724
+          },
+          "HASHTAG": {
+            "support": 2,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "MENTION": {
+            "support": 2,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "MIXED_TOKEN": {
+            "support": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "NUMBER": {
+            "support": 14,
+            "tp": 14,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "PUNCTUATION": {
+            "support": 29,
+            "tp": 29,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "UNKNOWN": {
+            "support": 3,
+            "tp": 3,
+            "fp": 6,
+            "fn": 0,
+            "precision": 0.3333,
+            "recall": 1.0,
+            "f1": 0.5
+          },
+          "URL": {
+            "support": 4,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "english_token_preservation": {
+        "total": 125,
+        "raw_byt5_preserved": 38,
+        "raw_byt5_rate": 0.304,
+        "enhanced_pipeline_preserved": 120,
+        "enhanced_pipeline_rate": 0.96,
+        "failures": [
+          {
+            "id": "english_04",
+            "token": "Friday",
+            "input_text": "We have a project deadline on Friday.",
+            "normalized_text": "We have a project deadline on فريداي."
+          },
+          {
+            "id": "english_08",
+            "token": "tonight",
+            "input_text": "They may deploy the new database tonight.",
+            "normalized_text": "They may deploy the new database تنيج."
+          },
+          {
+            "id": "cs_afe_02",
+            "token": "results",
+            "input_text": "انا خلصت الـ report بس msh mota2aked men el results",
+            "normalized_text": "أنا خلصت الـ report بس مش متأكد men الرسولتس"
+          },
+          {
+            "id": "cs_afe_10",
+            "token": "delay",
+            "input_text": "يا جماعة sorry على el delay ده",
+            "normalized_text": "يا جماعة sorry على الدلاي ده"
+          },
+          {
+            "id": "num_08",
+            "token": "coffee",
+            "input_text": "3ayza 2 coffee w 3 tea",
+            "normalized_text": "عايزة 2 كوفي و 3 tea"
+          }
+        ]
+      },
+      "structured_token_preservation": {
+        "total": 28,
+        "raw_byt5_preserved": 26,
+        "raw_byt5_rate": 0.928571,
+        "enhanced_pipeline_preserved": 28,
+        "enhanced_pipeline_rate": 1.0,
+        "failures": []
+      },
+      "normalization_and_text_quality": {
+        "raw_byt5_vs_reference": {
+          "samples": 84,
+          "cer": 0.3941,
+          "wer": 0.612827,
+          "exact_match": 0.119048
+        },
+        "code_switching_only_vs_reference": {
+          "samples": 84,
+          "cer": 0.068692,
+          "wer": 0.244656,
+          "exact_match": 0.297619
+        },
+        "enhanced_normalized_vs_reference": {
+          "samples": 84,
+          "cer": 0.028181,
+          "wer": 0.068884,
+          "exact_match": 0.761905
+        },
+        "by_category": {
+          "ambiguous_tokens": {
+            "raw_byt5": {
+              "samples": 5,
+              "cer": 0.514706,
+              "wer": 0.75,
+              "exact_match": 0.0
+            },
+            "enhanced_pipeline": {
+              "samples": 5,
+              "cer": 0.014706,
+              "wer": 0.0625,
+              "exact_match": 0.8
+            }
+          },
+          "arabic_franco_english": {
+            "raw_byt5": {
+              "samples": 10,
+              "cer": 0.292958,
+              "wer": 0.405797,
+              "exact_match": 0.2
+            },
+            "enhanced_pipeline": {
+              "samples": 10,
+              "cer": 0.078873,
+              "wer": 0.144928,
+              "exact_match": 0.5
+            }
+          },
+          "franco_english": {
+            "raw_byt5": {
+              "samples": 12,
+              "cer": 0.407285,
+              "wer": 0.677966,
+              "exact_match": 0.0
+            },
+            "enhanced_pipeline": {
+              "samples": 12,
+              "cer": 0.036424,
+              "wer": 0.101695,
+              "exact_match": 0.666667
+            }
+          },
+          "long_and_malformed": {
+            "raw_byt5": {
+              "samples": 4,
+              "cer": 0.287671,
+              "wer": 0.529412,
+              "exact_match": 0.0
+            },
+            "enhanced_pipeline": {
+              "samples": 4,
+              "cer": 0.0,
+              "wer": 0.0,
+              "exact_match": 1.0
+            }
+          },
+          "negation": {
+            "raw_byt5": {
+              "samples": 6,
+              "cer": 0.218543,
+              "wer": 0.393939,
+              "exact_match": 0.0
+            },
+            "enhanced_pipeline": {
+              "samples": 6,
+              "cer": 0.013245,
+              "wer": 0.060606,
+              "exact_match": 0.666667
+            }
+          },
+          "numeric_values": {
+            "raw_byt5": {
+              "samples": 5,
+              "cer": 0.201389,
+              "wer": 0.307692,
+              "exact_match": 0.2
+            },
+            "enhanced_pipeline": {
+              "samples": 5,
+              "cer": 0.0,
+              "wer": 0.0,
+              "exact_match": 1.0
+            }
+          },
+          "pure_egyptian_arabic": {
+            "raw_byt5": {
+              "samples": 10,
+              "cer": 0.117391,
+              "wer": 0.5,
+              "exact_match": 0.1
+            },
+            "enhanced_pipeline": {
+              "samples": 10,
+              "cer": 0.0,
+              "wer": 0.0,
+              "exact_match": 1.0
+            }
+          },
+          "pure_english": {
+            "raw_byt5": {
+              "samples": 8,
+              "cer": 0.844311,
+              "wer": 1.472727,
+              "exact_match": 0.375
+            },
+            "enhanced_pipeline": {
+              "samples": 8,
+              "cer": 0.038922,
+              "wer": 0.036364,
+              "exact_match": 0.75
+            }
+          },
+          "pure_franco": {
+            "raw_byt5": {
+              "samples": 12,
+              "cer": 0.094595,
+              "wer": 0.404255,
+              "exact_match": 0.166667
+            },
+            "enhanced_pipeline": {
+              "samples": 12,
+              "cer": 0.027027,
+              "wer": 0.106383,
+              "exact_match": 0.75
+            }
+          },
+          "repeated_characters": {
+            "raw_byt5": {
+              "samples": 5,
+              "cer": 1.945652,
+              "wer": 0.526316,
+              "exact_match": 0.0
+            },
+            "enhanced_pipeline": {
+              "samples": 5,
+              "cer": 0.01087,
+              "wer": 0.052632,
+              "exact_match": 0.8
+            }
+          },
+          "urls_and_emails": {
+            "raw_byt5": {
+              "samples": 7,
+              "cer": 0.136667,
+              "wer": 0.441176,
+              "exact_match": 0.142857
+            },
+            "enhanced_pipeline": {
+              "samples": 7,
+              "cer": 0.006667,
+              "wer": 0.058824,
+              "exact_match": 0.714286
+            }
+          }
+        }
+      },
+      "errors": {
+        "sentence_language_errors": [
+          {
+            "id": "english_04",
+            "category": "pure_english",
+            "input_text": "We have a project deadline on Friday.",
+            "expected": "english",
+            "predicted": "mixed_franco_english"
+          },
+          {
+            "id": "english_08",
+            "category": "pure_english",
+            "input_text": "They may deploy the new database tonight.",
+            "expected": "english",
+            "predicted": "mixed_franco_english"
+          },
+          {
+            "id": "num_08",
+            "category": "numeric_values",
+            "input_text": "3ayza 2 coffee w 3 tea",
+            "expected": "mixed_franco_english",
+            "predicted": "franco"
+          }
+        ],
+        "token_classification_errors": [
+          {
+            "id": "english_04",
+            "token": "Friday",
+            "expected": "ENGLISH",
+            "predicted": "FRANCO",
+            "input_text": "We have a project deadline on Friday."
+          },
+          {
+            "id": "english_08",
+            "token": "tonight",
+            "expected": "ENGLISH",
+            "predicted": "FRANCO",
+            "input_text": "They may deploy the new database tonight."
+          },
+          {
+            "id": "cs_fe_08",
+            "token": "GitHub",
+            "expected": "ENGLISH",
+            "predicted": "FRANCO",
+            "input_text": "lazem n3mel upload lel code 3ala GitHub"
+          },
+          {
+            "id": "cs_afe_02",
+            "token": "men",
+            "expected": "FRANCO",
+            "predicted": "AMBIGUOUS",
+            "input_text": "انا خلصت الـ report بس msh mota2aked men el results"
+          },
+          {
+            "id": "cs_afe_02",
+            "token": "results",
+            "expected": "ENGLISH",
+            "predicted": "FRANCO",
+            "input_text": "انا خلصت الـ report بس msh mota2aked men el results"
+          },
+          {
+            "id": "cs_afe_05",
+            "token": "tamam",
+            "expected": "FRANCO",
+            "predicted": "UNKNOWN",
+            "input_text": "الموديل sha8al tamam على الـ GPU"
+          },
+          {
+            "id": "cs_afe_10",
+            "token": "delay",
+            "expected": "ENGLISH",
+            "predicted": "FRANCO",
+            "input_text": "يا جماعة sorry على el delay ده"
+          },
+          {
+            "id": "num_01",
+            "token": "b",
+            "expected": "FRANCO",
+            "predicted": "UNKNOWN",
+            "input_text": "el order b 250.50 EGP w hayewsal 12/08/2026"
+          },
+          {
+            "id": "num_02",
+            "token": "discount",
+            "expected": "ENGLISH",
+            "predicted": "UNKNOWN",
+            "input_text": "el discount 35% l2awel 100 user"
+          },
+          {
+            "id": "num_08",
+            "token": "coffee",
+            "expected": "ENGLISH",
+            "predicted": "FRANCO",
+            "input_text": "3ayza 2 coffee w 3 tea"
+          },
+          {
+            "id": "num_08",
+            "token": "tea",
+            "expected": "ENGLISH",
+            "predicted": "UNKNOWN",
+            "input_text": "3ayza 2 coffee w 3 tea"
+          },
+          {
+            "id": "long_03",
+            "token": "men",
+            "expected": "FRANCO",
+            "predicted": "AMBIGUOUS",
+            "input_text": "ana msh 3aref a3mel eh fel moshkela de la2eny 7awelt akter men marra aroo7 el gam3a w as2al el nas henak bas kol marra by2ololy estana le bokra w kaman el system wa2ef w msh sha8al khalas w ana ma3andish wa2t akter men keda 3ashan el deadline 2orayeb gedan"
+          },
+          {
+            "id": "long_03",
+            "token": "estana",
+            "expected": "FRANCO",
+            "predicted": "UNKNOWN",
+            "input_text": "ana msh 3aref a3mel eh fel moshkela de la2eny 7awelt akter men marra aroo7 el gam3a w as2al el nas henak bas kol marra by2ololy estana le bokra w kaman el system wa2ef w msh sha8al khalas w ana ma3andish wa2t akter men keda 3ashan el deadline 2orayeb gedan"
+          },
+          {
+            "id": "long_03",
+            "token": "le",
+            "expected": "FRANCO",
+            "predicted": "UNKNOWN",
+            "input_text": "ana msh 3aref a3mel eh fel moshkela de la2eny 7awelt akter men marra aroo7 el gam3a w as2al el nas henak bas kol marra by2ololy estana le bokra w kaman el system wa2ef w msh sha8al khalas w ana ma3andish wa2t akter men keda 3ashan el deadline 2orayeb gedan"
+          },
+          {
+            "id": "long_03",
+            "token": "men",
+            "expected": "FRANCO",
+            "predicted": "AMBIGUOUS",
+            "input_text": "ana msh 3aref a3mel eh fel moshkela de la2eny 7awelt akter men marra aroo7 el gam3a w as2al el nas henak bas kol marra by2ololy estana le bokra w kaman el system wa2ef w msh sha8al khalas w ana ma3andish wa2t akter men keda 3ashan el deadline 2orayeb gedan"
+          }
+        ],
+        "normalization_mismatches": [
+          {
+            "id": "franco_09",
+            "category": "pure_franco",
+            "input_text": "ezayak ya sa7by el7amdulillah kheir",
+            "reference": "إزيك يا صاحبي الحمد لله خير",
+            "raw_byt5": "ازيك يا صحبى الحمد لله خير",
+            "code_switching": "ازيك يا صحبى الحمد لله خير",
+            "normalized": "ازيك يا صحبى الحمد لله خير"
+          },
+          {
+            "id": "franco_10",
+            "category": "pure_franco",
+            "input_text": "el gaw bard awy enaharda",
+            "reference": "الجو برد أوي النهاردة",
+            "raw_byt5": "الجو برد اوى انهاردة",
+            "code_switching": "الجو برد اوى انهاردة",
+            "normalized": "الجو برد أوي انهاردة"
+          },
+          {
+            "id": "franco_11",
+            "category": "pure_franco",
+            "input_text": "yalla bena nroo7 nakol koshary",
+            "reference": "يلا بينا نروح ناكل كشري",
+            "raw_byt5": "يلا بنا نروح ناكل كشرى",
+            "code_switching": "يلا بنا نروح ناكل كشرى",
+            "normalized": "يلا بنا نروح ناكل كشرى"
+          },
+          {
+            "id": "english_04",
+            "category": "pure_english",
+            "input_text": "We have a project deadline on Friday.",
+            "reference": "We have a project deadline on Friday.",
+            "raw_byt5": "و هي أن أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو .",
+            "code_switching": "We have a project deadline on فريداي.",
+            "normalized": "We have a project deadline on فريداي."
+          },
+          {
+            "id": "english_08",
+            "category": "pure_english",
+            "input_text": "They may deploy the new database tonight.",
+            "reference": "They may deploy the new database tonight.",
+            "raw_byt5": "تي ماي ديبلوي الناقص تونسيت.",
+            "code_switching": "They may deploy the new database تنيج.",
+            "normalized": "They may deploy the new database تنيج."
+          },
+          {
+            "id": "cs_fe_05",
+            "category": "franco_english",
+            "input_text": "el backend slow gedan enaharda",
+            "reference": "الـ backend slow جدا النهاردة",
+            "raw_byt5": "البكند سلو جدا انهاردة",
+            "code_switching": "الـ backend slow جدا انهاردة",
+            "normalized": "الـ backend slow جدا انهاردة"
+          },
+          {
+            "id": "cs_fe_09",
+            "category": "franco_english",
+            "input_text": "el laptop mesh byef7am el wifi",
+            "reference": "الـ laptop مش بيفهم الـ wifi",
+            "raw_byt5": "اللابتوب مش بيفحم الويفي",
+            "code_switching": "الـ laptop مش بيفحم الـ wifi",
+            "normalized": "الـ laptop مش بيفحم الـ wifi"
+          },
+          {
+            "id": "cs_fe_10",
+            "category": "franco_english",
+            "input_text": "a3mel restart wel issue hayet7al",
+            "reference": "أعمل restart والمشكلة هتتحل",
+            "raw_byt5": "اعمل رسترت والاسسوي هيتحل",
+            "code_switching": "اعمل restart والـ issue هيتحل",
+            "normalized": "أعمل restart والـ issue هيتحل"
+          },
+          {
+            "id": "cs_fe_12",
+            "category": "franco_english",
+            "input_text": "please sa3edny fel task da",
+            "reference": "please ساعدني في الـ task ده",
+            "raw_byt5": "بلاس ساعدنى فى التاسك ده",
+            "code_switching": "please ساعدنى في الـ task ده",
+            "normalized": "please ساعدنى في الـ task ده"
+          },
+          {
+            "id": "cs_afe_02",
+            "category": "arabic_franco_english",
+            "input_text": "انا خلصت الـ report بس msh mota2aked men el results",
+            "reference": "أنا خلصت الـ report بس مش متأكد من الـ results",
+            "raw_byt5": "انا جلصت الـ report بس مش متأكد من الرسولتس",
+            "code_switching": "انا خلصت الـ report بس مش متأكد men الرسولتس",
+            "normalized": "أنا خلصت الـ report بس مش متأكد men الرسولتس"
+          },
+          {
+            "id": "cs_afe_03",
+            "category": "arabic_franco_english",
+            "input_text": "عايزه ابعت email لـ ahmed بس el internet fa9el",
+            "reference": "عايزة أبعت email لـ ahmed بس الـ internet فاصل",
+            "raw_byt5": "عايزه ابعت ايميل لـ احمد بس الانترنت فاعل",
+            "code_switching": "عايزه ابعت email لـ ahmed بس الـ internet فاعل",
+            "normalized": "عايزة ابعت email ل ahmed بس الـ internet فاعل"
+          },
+          {
+            "id": "cs_afe_05",
+            "category": "arabic_franco_english",
+            "input_text": "الموديل sha8al tamam على الـ GPU",
+            "reference": "الموديل شغال تمام على الـ GPU",
+            "raw_byt5": "الموديل شغال تمام على الـ GPU",
+            "code_switching": "الموديل شغال tamam على الـ GPU",
+            "normalized": "الموديل شغال tamam على الـ GPU"
+          },
+          {
+            "id": "cs_afe_07",
+            "category": "arabic_franco_english",
+            "input_text": "momken تبعتلى الـ link بتاع el presentation?",
+            "reference": "ممكن تبعتلي الـ link بتاع الـ presentation?",
+            "raw_byt5": "ممكن تبعتلى الـ link بتاع البريسنتاتيون؟",
+            "code_switching": "ممكن تبعتلى الـ link بتاع الـ presentation?",
+            "normalized": "ممكن تبعتلى الـ link بتاع الـ presentation?"
+          },
+          {
+            "id": "cs_afe_10",
+            "category": "arabic_franco_english",
+            "input_text": "يا جماعة sorry على el delay ده",
+            "reference": "يا جماعة sorry على الـ delay ده",
+            "raw_byt5": "يا جماعة sorry على الدلاي ده",
+            "code_switching": "يا جماعة sorry على الدلاي ده",
+            "normalized": "يا جماعة sorry على الدلاي ده"
+          },
+          {
+            "id": "struct_02",
+            "category": "urls_and_emails",
+            "input_text": "eb3atly el file 3ala sara.ahmed@mnu.edu.eg please!",
+            "reference": "ابعتلي الـ file على sara.ahmed@mnu.edu.eg please!",
+            "raw_byt5": "ابعتلى الفيل على سارة.عحمد@mnu.edu.eg please!",
+            "code_switching": "ابعتلى الـ file على sara.ahmed@mnu.edu.eg please!",
+            "normalized": "ابعتلى الـ file على sara.ahmed@mnu.edu.eg please!"
+          },
+          {
+            "id": "struct_04",
+            "category": "urls_and_emails",
+            "input_text": "@ahmed_ali shoft el post da? #MasriNLP #مصر",
+            "reference": "@ahmed_ali شوفت الـ post ده? #MasriNLP #مصر",
+            "raw_byt5": "@ahmed_ali شوفت البوست ده؟ #MasriNLP #مصر",
+            "code_switching": "@ahmed_ali شفت الـ post ده? #MasriNLP #مصر",
+            "normalized": "@ahmed_ali شفت الـ post ده? #MasriNLP #مصر"
+          },
+          {
+            "id": "neg_03",
+            "category": "negation",
+            "input_text": "مفيش حاجه شغاله من الصبح",
+            "reference": "مفيش حاجة شغالة من الصبح",
+            "raw_byt5": "مفيش حاجه شغاله من الصباح",
+            "code_switching": "مفيش حاجه شغاله من الصبح",
+            "normalized": "مفيش حاجة شغاله من الصبح"
+          },
+          {
+            "id": "neg_05",
+            "category": "negation",
+            "input_text": "la2 ana mesh raye7 el shoghl",
+            "reference": "لا أنا مش رايح الشغل",
+            "raw_byt5": "لأ أنا مش رايح الشغل",
+            "code_switching": "لأ أنا مش رايح الشغل",
+            "normalized": "لأ أنا مش رايح الشغل"
+          },
+          {
+            "id": "rep_01",
+            "category": "repeated_characters",
+            "input_text": "anaaaa 3ayzaaa anaaam",
+            "reference": "أنا عايزة أنام",
+            "raw_byt5": "اناااا عايزاااا اناام",
+            "code_switching": "انا عايزة انام",
+            "normalized": "أنا عايزة انام"
+          },
+          {
+            "id": "amb_03",
+            "category": "ambiguous_tokens",
+            "input_text": "ana we enta fel gam3a",
+            "reference": "أنا وإنت في الجامعة",
+            "raw_byt5": "انا وانت فى الجامعة",
+            "code_switching": "انا وانت فى الجامعة",
+            "normalized": "أنا وأنت في الجامعة"
+          }
+        ]
+      }
+    },
+    "phase06_before_after_phase03": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "total_vram_mib": 6143.5,
+  "free_vram_before_mib": 4649.0,
+  "allocated_before_mib": 0.0,
+  "base_model_dir": "models/pretrained/arabertv02_twitter",
+  "total_parameters": 135196420,
+  "trainable_parameters": 135196420,
+  "label2id_verified": {
+    "POSITIVE": 0,
+    "NEGATIVE": 1,
+    "MIXED": 2,
+    "OBJECTIVE": 3
+  },
+  "config": {
+    "max_length": 128,
+    "micro_batch_size": 8,
+    "gradient_accumulation_steps": 4,
+    "effective_batch_size": 32,
+    "precision": "fp16",
+    "optimizer": "AdamW",
+    "learning_rate": 2e-05,
+    "gradient_checkpointing": false
+  },
+  "real_astd_batch_check": {
+    "batch_shape": [
+      8,
+      33
+    ],
+    "loss": 1.317444,
+    "total_grad_norm": 6.6506,
+    "encoder_grad_norm_sum": 6.6245,
+    "classifier_head_grad_norm_sum": 0.5351,
+    "encoder_nonzero_finite_grads": true,
+    "head_nonzero_finite_grads": true,
+    "peak_allocated_mib": 2603.44,
+    "peak_reserved_mib": 2834.0
+  },
+  "worst_case_eff32_seq128_check": {
+    "losses_per_microbatch": [
+      1.337524,
+      1.352783,
+      1.424438,
+      1.374023
+    ],
+    "total_grad_norm": 4.8525,
+    "all_grads_finite": true,
+    "all_params_finite": true,
+    "elapsed_s": 0.665,
+    "peak_allocated_mib": 2718.23,
+    "peak_reserved_mib": 2978.0,
+    "headroom_mib": 1671.0
+  },
+  "cleanup": {
+    "allocated_after_mib": 1075.19,
+    "reserved_after_mib": 1282.0
+  },
+  "feasible_without_checkpointing": true
+}

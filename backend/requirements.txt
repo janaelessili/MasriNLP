@@ -1,0 +1,7 @@
+# MasriNLP Phase 07 FastAPI Backend dependencies (pinned to verified .venv versions)
+# Core ML runtime already installed in .venv: torch==2.5.1+cu121, transformers==4.57.1
+fastapi==0.167.0
+uvicorn==0.56.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+httpx==0.29.0

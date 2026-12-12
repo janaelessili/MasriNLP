@@ -1,0 +1,131 @@
+{
+  "naive_vs_unified_12_probes": {
+    "num_requests": 12,
+    "naive_byt5_invocations": 18,
+    "unified_byt5_invocations": 6,
+    "byt5_call_reduction_pct": 66.67,
+    "naive_total_ms": 2505.77,
+    "unified_total_ms": 2151.21,
+    "speedup_factor": 1.16
+  },
+  "cuda_engine": {
+    "byt5_loaded_after_arabic_only_cold_request": false,
+    "arabic_only_cold_ms": 617.09,
+    "franco_cold_ms": 1015.93,
+    "warm_overall_ms": {
+      "count": 24,
+      "mean": 182.66,
+      "median": 91.63,
+      "p95": 444.74,
+      "min": 10.59,
+      "max": 479.82
+    },
+    "warm_arabic_english_no_byt5_ms": {
+      "count": 12,
+      "mean": 11.33,
+      "median": 11.13,
+      "p95": 12.27,
+      "min": 10.59,
+      "max": 12.93
+    },
+    "warm_franco_with_byt5_ms": {
+      "count": 12,
+      "mean": 353.99,
+      "median": 426.38,
+      "p95": 471.45,
+      "min": 170.33,
+      "max": 479.82
+    },
+    "vram_mib": {
+      "total_vram_mib": 6143.5,
+      "free_after_all3_mib": 1917.0,
+      "allocated_mib": 2189.09,
+      "reserved_mib": 2360.0,
+      "peak_allocated_mib": 2199.15,
+      "peak_reserved_mib": 2360.0
+    },
+    "ram_before_mib": {
+      "process_rss_mib": 4232.88,
+      "process_peak_rss_mib": 6075.21,
+      "system_total_ram_mib": 16109.12,
+      "system_avail_ram_mib": 3236.6,
+      "cuda_available": true,
+      "cuda_allocated_mib": 8.12,
+      "cuda_reserved_mib": 20.0,
+      "cuda_free_mib": 4257.0,
+      "cuda_total_mib": 6143.5
+    },
+    "ram_after_all3_mib": {
+      "process_rss_mib": 4249.52,
+      "process_peak_rss_mib": 6075.21,
+      "system_total_ram_mib": 16109.12,
+      "system_avail_ram_mib": 3219.02,
+      "cuda_available": true,
+      "cuda_allocated_mib": 2189.09,
+      "cuda_reserved_mib": 2360.0,
+      "cuda_free_mib": 1917.0,
+      "cuda_total_mib": 6143.5
+    }
+  },
+  "concurrency_test": {
+    "worker_threads": 8,
+    "num_requests": 16,
+    "unique_request_ids": 16,
+    "all_non_simulated": true,
+    "wall_time_ms": 2257.67,
+    "latency_ms": {
+      "count": 16,
+      "mean": 678.64,
+      "median": 214.93,
+      "p95": 2238.22,
+      "min": 34.37,
+      "max": 2244.36
+    },
+    "peak_active_requests": 4,
+    "max_concurrent_limit": 4,
+    "registry_load_counts": {
+      "pipeline_legacy": 0,
+      "pipeline_improved": 1,
+      "sentiment": 1,
+      "intent": 1
+    }
+  },
+  "cpu_engine": {
+    "cold_first_franco_ms": 1973.43,
+    "warm_overall_ms": {
+      "count": 12,
+      "mean": 692.04,
+      "median": 355.55,
+      "p95": 1687.31,
+      "min": 46.3,
+      "max": 1873.84
+    },
+    "warm_arabic_english_no_byt5_ms": {
+      "count": 6,
+      "mean": 50.83,
+      "median": 48.8,
+      "p95": 56.12,
+      "min": 46.3,
+      "max": 57.77
+    },
+    "warm_franco_with_byt5_ms": {
+      "count": 6,
+      "mean": 1333.24,
+      "median": 1537.18,
+      "p95": 1687.31,
+      "min": 653.34,
+      "max": 1873.84
+    },
+    "ram_mib": {
+      "process_rss_mib": 6051.5,
+      "process_peak_rss_mib": 6075.21,
+      "system_total_ram_mib": 16109.12,
+      "system_avail_ram_mib": 1403.21,
+      "cuda_available": true,
+      "cuda_allocated_mib": 73.12,
+      "cuda_reserved_mib": 100.0,
+      "cuda_free_mib": 4113.0,
+      "cuda_total_mib": 6143.5
+    }
+  }
+}

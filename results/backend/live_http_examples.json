@@ -1,0 +1,2846 @@
+{
+  "health": {
+    "status_code": 200,
+    "http_latency_ms": 19.32,
+    "headers": {
+      "x-request-id": "145be0f7-f504-4ee8-944d-10ba5fe12527",
+      "x-process-time-ms": "0.58"
+    },
+    "body": {
+      "status": "ok",
+      "service": "masrinlp-api",
+      "version": "1.0.0",
+      "schema_version": "1.0.0",
+      "uptime_s": 2.27
+    }
+  },
+  "ready_initial": {
+    "status_code": 200,
+    "http_latency_ms": 4.06,
+    "headers": {
+      "x-request-id": "da2036f1-b413-482f-8e83-78a13d7af101",
+      "x-process-time-ms": "1.23"
+    },
+    "body": {
+      "ready": true,
+      "initialization_state": "ready",
+      "cuda_available": true,
+      "active_requests": 0,
+      "max_concurrent_requests": 4,
+      "queued_requests": 0,
+      "max_queued_requests": 4,
+      "components": {
+        "byt5_transliteration": {
+          "name": "byt5_short_expanded_v1",
+          "task": "transliteration",
+          "state": "unloaded_lazy",
+          "artifacts_present": true,
+          "device": null,
+          "load_count": 0,
+          "error": null
+        },
+        "sentiment_transformer": {
+          "name": "arabert_twitter_sentiment",
+          "task": "sentiment",
+          "state": "unloaded_lazy",
+          "artifacts_present": true,
+          "device": null,
+          "load_count": 0,
+          "error": null
+        },
+        "sentiment_classical": {
+          "name": "lr_char_C1.0_cwbalanced",
+          "task": "sentiment",
+          "state": "unloaded_lazy",
+          "artifacts_present": true,
+          "device": null,
+          "load_count": 0,
+          "error": null
+        },
+        "intent_transformer": {
+          "name": "arabert_intent_sqrt_inverse_freq",
+          "task": "intent",
+          "state": "unloaded_lazy",
+          "artifacts_present": true,
+          "device": null,
+          "load_count": 0,
+          "error": null
+        },
+        "intent_classical": {
+          "name": "lr_word_char_C3.0_balanced",
+          "task": "intent",
+          "state": "unloaded_lazy",
+          "artifacts_present": true,
+          "device": null,
+          "load_count": 0,
+          "error": null
+        }
+      },
+      "warnings": []
+    }
+  },
+  "ready_after_first_arabic": {
+    "status_code": 200,
+    "http_latency_ms": 21.78,
+    "headers": {
+      "x-request-id": "e5c1194e-a546-4c44-80b8-c157f9e0bcef",
+      "x-process-time-ms": "0.88"
+    },
+    "body": {
+      "ready": true,
+      "initialization_state": "ready",
+      "cuda_available": true,
+      "active_requests": 0,
+      "max_concurrent_requests": 4,
+      "queued_requests": 0,
+      "max_queued_requests": 4,
+      "components": {
+        "byt5_transliteration": {
+          "name": "byt5_short_expanded_v1",
+          "task": "transliteration",
+          "state": "unloaded_lazy",
+          "artifacts_present": true,
+          "device": null,
+          "load_count": 0,
+          "error": null
+        },
+        "sentiment_transformer": {
+          "name": "arabert_twitter_sentiment",
+          "task": "sentiment",
+          "state": "loaded",
+          "artifacts_present": true,
+          "device": "cuda",
+          "load_count": 1,
+          "error": null
+        },
+        "sentiment_classical": {
+          "name": "lr_char_C1.0_cwbalanced",
+          "task": "sentiment",
+          "state": "unloaded_lazy",
+          "artifacts_present": true,
+          "device": null,
+          "load_count": 0,
+          "error": null
+        },
+        "intent_transformer": {
+          "name": "arabert_intent_sqrt_inverse_freq",
+          "task": "intent",
+          "state": "loaded",
+          "artifacts_present": true,
+          "device": "cuda",
+          "load_count": 1,
+          "error": null
+        },
+        "intent_classical": {
+          "name": "lr_word_char_C3.0_balanced",
+          "task": "intent",
+          "state": "unloaded_lazy",
+          "artifacts_present": true,
+          "device": null,
+          "load_count": 0,
+          "error": null
+        }
+      },
+      "warnings": []
+    }
+  },
+  "models_initial": {
+    "schema_version": "1.0.0",
+    "engine_initialized": true,
+    "models": [
+      {
+        "model_key": "byt5_transliteration",
+        "task": "transliteration",
+        "architecture": "google/byt5-small (FP32 fine-tuned)",
+        "backend": "transformer",
+        "state": "unloaded_lazy",
+        "artifacts_present": true,
+        "device": null,
+        "load_count": 0,
+        "validated_metrics": {
+          "CER": 0.094898,
+          "WER": 0.371339,
+          "Exact_Match": 0.098109,
+          "EOS_rate": 0.999409
+        },
+        "notes": "Lazily loaded on first FRANCO span; skipped automatically on pure Arabic/English."
+      },
+      {
+        "model_key": "sentiment_transformer",
+        "task": "sentiment",
+        "architecture": "aubmindlab/bert-base-arabertv02-twitter",
+        "backend": "transformer",
+        "state": "unloaded_lazy",
+        "artifacts_present": true,
+        "device": null,
+        "load_count": 0,
+        "validated_metrics": {
+          "accuracy": 0.737212,
+          "macro_f1": 0.605893,
+          "weighted_f1": 0.741242
+        },
+        "notes": "4-class ASTD classifier (`exp_b_weighted_ce`, MIXED preserved separate from OBJECTIVE). Uncalibrated softmax."
+      },
+      {
+        "model_key": "sentiment_classical",
+        "task": "sentiment",
+        "architecture": "Char N-gram TF-IDF + Balanced Logistic Regression",
+        "backend": "classical",
+        "state": "unloaded_lazy",
+        "artifacts_present": true,
+        "device": null,
+        "load_count": 0,
+        "validated_metrics": {
+          "accuracy": 0.597793,
+          "macro_f1": 0.43776,
+          "weighted_f1": 0.62293
+        },
+        "notes": "Fast CPU classical baseline preserved for comparison."
+      },
+      {
+        "model_key": "intent_transformer",
+        "task": "intent",
+        "architecture": "aubmindlab/bert-base-arabertv02-twitter",
+        "backend": "transformer",
+        "state": "unloaded_lazy",
+        "artifacts_present": true,
+        "device": null,
+        "load_count": 0,
+        "validated_metrics": {
+          "accuracy": 0.821938,
+          "macro_f1": 0.768737,
+          "weighted_f1": 0.818364,
+          "top3_accuracy": 0.934088
+        },
+        "notes": "MASSIVE ar-SA 60-intent classifier (`arabert_intent_sqrt_inverse_freq`); 0 val support on music_dislikeness."
+      },
+      {
+        "model_key": "intent_classical",
+        "task": "intent",
+        "architecture": "Word+Char TF-IDF + Balanced Logistic Regression",
+        "backend": "classical",
+        "state": "unloaded_lazy",
+        "artifacts_present": true,
+        "device": null,
+        "load_count": 0,
+        "validated_metrics": {
+          "accuracy": 0.786522,
+          "macro_f1": 0.769822,
+          "weighted_f1": 0.78882,
+          "top3_accuracy": 0.918347
+        },
+        "notes": "CPU classical baseline holding slight unweighted Macro F1 margin (0.7698 vs 0.7687)."
+      }
+    ],
+    "resources": {
+      "pipeline_stats": {},
+      "fallback_count": 0,
+      "resources": {
+        "process_rss_mib": 529.42,
+        "process_peak_rss_mib": 529.42,
+        "system_total_ram_mib": 16109.12,
+        "system_avail_ram_mib": 7326.82,
+        "cuda_available": true,
+        "cuda_allocated_mib": 0.0,
+        "cuda_reserved_mib": 0.0,
+        "cuda_free_mib": 4649.0,
+        "cuda_total_mib": 6143.5,
+        "active_requests": 0,
+        "peak_active_requests": 0,
+        "max_concurrent_requests": 4
+      }
+    }
+  },
+  "capabilities": {
+    "schema_version": "1.0.0",
+    "supported_tasks": [
+      "language_detection",
+      "transliteration",
+      "normalization",
+      "sentiment",
+      "intent",
+      "full"
+    ],
+    "supported_pipeline_profiles": [
+      "improved",
+      "legacy"
+    ],
+    "supported_devices": [
+      "auto",
+      "cpu",
+      "cuda"
+    ],
+    "supported_sentiment_backends": [
+      "auto",
+      "transformer",
+      "classical"
+    ],
+    "supported_intent_backends": [
+      "auto",
+      "transformer",
+      "classical"
+    ],
+    "max_input_chars": 2000,
+    "max_request_bytes": 32768,
+    "max_concurrent_requests": 4,
+    "sentiment_labels": [
+      "POSITIVE",
+      "NEGATIVE",
+      "MIXED",
+      "OBJECTIVE"
+    ],
+    "intent_count": 60,
+    "scenario_count": 18,
+    "prediction_statuses": [
+      "confident",
+      "low_confidence",
+      "ambiguous",
+      "unsupported_language"
+    ],
+    "actionability_statuses": [
+      "in_scope_candidate",
+      "uncertain",
+      "ambiguous",
+      "possible_out_of_scope",
+      "possible_multi_intent",
+      "non_actionable_candidate"
+    ],
+    "execute_external_actions": false,
+    "scores_calibrated": false,
+    "caveats": [
+      "English-only sentiment performance is not validated on the ASTD Arabic training distribution.",
+      "Intent scores (`softmax_probability`) are uncalibrated and do not guarantee reliable open-world OOD rejection.",
+      "Arabic script detection alone does not prove Egyptian dialect identity.",
+      "MASSIVE `ar-SA` training data reflects Saudi localization; descriptive non-actionable statements remain challenging."
+    ]
+  },
+  "intents_summary": {
+    "total_intents": 60,
+    "total_scenarios": 18
+  },
+  "single_pass_analyze_byt5_increment": 1,
+  "examples": [
+    {
+      "label": "ex_01_arabic_positive",
+      "endpoint": "/api/v1/analyze",
+      "request": {
+        "text": "انا مبسوطة أوي بالنتيجة"
+      },
+      "response": {
+        "status_code": 200,
+        "http_latency_ms": 6259.22,
+        "headers": {
+          "x-request-id": "1a9538f0-bf6d-4a81-b554-d3665c1118ce",
+          "x-process-time-ms": "6242.65"
+        },
+        "body": {
+          "request_id": "dcaa0960-6a1a-4bc8-bf85-ef9a0211eb7a",
+          "schema_version": "1.0.0",
+          "pipeline_profile": "improved",
+          "original_text": "انا مبسوطة أوي بالنتيجة",
+          "detected_language": "arabic_script",
+          "language_spans": [
+            {
+              "text": "انا",
+              "start": 0,
+              "end": 3,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "مبسوطة",
+              "start": 4,
+              "end": 10,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "أوي",
+              "start": 11,
+              "end": 14,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "بالنتيجة",
+              "start": 15,
+              "end": 23,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            }
+          ],
+          "raw_transliteration": "",
+          "code_switching_output": "انا مبسوطة أوي بالنتيجة",
+          "normalized_text": "أنا مبسوطة أوي بالنتيجة",
+          "protected_tokens": [],
+          "sentiment": {
+            "original_text": "انا مبسوطة أوي بالنتيجة",
+            "processed_text": "أنا مبسوطة أوي بالنتيجة",
+            "sentiment": "POSITIVE",
+            "model_name": "exp_b_weighted_ce",
+            "class_scores": {
+              "POSITIVE": 0.845155,
+              "NEGATIVE": 0.025766,
+              "MIXED": 0.025626,
+              "OBJECTIVE": 0.103452
+            },
+            "score_type": "softmax_probability",
+            "warnings": [],
+            "processing_time_ms": 4295.61,
+            "is_simulation": false,
+            "status": "completed"
+          },
+          "intent": {
+            "status": "completed",
+            "intent": "general_quirky",
+            "intent_arabic": "محادثة عامة أو تعليق عابر",
+            "intent_english": "General Small Talk",
+            "scenario": "general",
+            "processed_text": "أنا مبسوطة أوي بالنتيجة",
+            "class_scores": {
+              "general_quirky": 0.801878,
+              "news_query": 0.018853,
+              "calendar_query": 0.014143,
+              "calendar_remove": 0.007645,
+              "social_query": 0.007355,
+              "lists_query": 0.006714,
+              "qa_factoid": 0.006657,
+              "social_post": 0.006268,
+              "general_greet": 0.006068,
+              "weather_query": 0.00572,
+              "recommendation_events": 0.005624,
+              "transport_traffic": 0.005258,
+              "email_query": 0.005083,
+              "audio_volume_mute": 0.004172,
+              "lists_createoradd": 0.003841,
+              "calendar_set": 0.003827,
+              "recommendation_movies": 0.0038,
+              "email_sendemail": 0.003626,
+              "iot_hue_lightup": 0.003621,
+              "qa_definition": 0.003562,
+              "email_querycontact": 0.003526,
+              "general_joke": 0.003525,
+              "iot_hue_lightchange": 0.00334,
+              "iot_hue_lightdim": 0.003022,
+              "iot_hue_lightoff": 0.002871,
+              "qa_maths": 0.002839,
+              "qa_currency": 0.002513,
+              "lists_remove": 0.002386,
+              "transport_taxi": 0.002354,
+              "music_query": 0.002281,
+              "play_game": 0.002189,
+              "qa_stock": 0.002183,
+              "music_dislikeness": 0.00214,
+              "play_music": 0.002099,
+              "iot_coffee": 0.002056,
+              "iot_cleaning": 0.002032,
+              "play_audiobook": 0.001978,
+              "iot_hue_lighton": 0.001938,
+              "datetime_query": 0.00189,
+              "iot_wemo_on": 0.001784,
+              "alarm_query": 0.001767,
+              "music_likeness": 0.001752,
+              "transport_query": 0.001677,
+              "alarm_set": 0.001594,
+              "alarm_remove": 0.001522,
+              "recommendation_locations": 0.001458,
+              "cooking_recipe": 0.001449,
+              "audio_volume_up": 0.001439,
+              "audio_volume_down": 0.001436,
+              "email_addcontact": 0.001428,
+              "play_radio": 0.001418,
+              "music_settings": 0.001383,
+              "datetime_convert": 0.001339,
+              "takeaway_query": 0.00123,
+              "play_podcasts": 0.00119,
+              "takeaway_order": 0.001178,
+              "iot_wemo_off": 0.001066,
+              "cooking_query": 0.00104,
+              "audio_volume_other": 0.001032,
+              "transport_ticket": 0.000941
+            },
+            "score_type": "softmax_probability",
+            "model_name": "arabert_intent_sqrt_inverse_freq",
+            "is_simulation": false
+          },
+          "scenario": "general",
+          "top_intents": [
+            {
+              "rank": 1,
+              "intent": "general_quirky",
+              "intent_id": 12,
+              "intent_english": "General Small Talk",
+              "intent_arabic": "محادثة عامة أو تعليق عابر",
+              "scenario": "general",
+              "score": 0.801878
+            },
+            {
+              "rank": 2,
+              "intent": "news_query",
+              "intent_id": 22,
+              "intent_english": "News Headlines Query",
+              "intent_arabic": "استعلام عن الأخبار",
+              "scenario": "news",
+              "score": 0.018853
+            },
+            {
+              "rank": 3,
+              "intent": "calendar_query",
+              "intent_id": 32,
+              "intent_english": "Query Calendar Events",
+              "intent_arabic": "استعلام عن المواعيد والتقويم",
+              "scenario": "calendar",
+              "score": 0.014143
+            }
+          ],
+          "prediction_status": {
+            "status": "completed",
+            "model_prediction_status": "confident",
+            "scope_status": "non_actionable_candidate",
+            "is_actionable_candidate": false,
+            "scope_evidence": [
+              "general_non_tool_scenario"
+            ],
+            "scope_warnings": [
+              "Input resembles conversational chitchat or commentary without an executable single assistant command."
+            ]
+          },
+          "task_statuses": {
+            "language_detection": "completed",
+            "transliteration": "completed (no_franco_input)",
+            "normalization": "completed",
+            "sentiment": "completed",
+            "intent": "completed"
+          },
+          "warnings": [
+            "Arabic script detected with Egyptian lexical markers; script alone does not prove dialect.",
+            "Input resembles conversational chitchat or commentary without an executable single assistant command."
+          ],
+          "models_used": {
+            "transliteration": null,
+            "sentiment": "exp_b_weighted_ce",
+            "intent": "arabert_intent_sqrt_inverse_freq"
+          },
+          "devices_used": {
+            "transliteration": null,
+            "sentiment": "cuda",
+            "intent": "cuda"
+          },
+          "fallback_events": [],
+          "timing_breakdown_ms": {
+            "language_detection": 0.14,
+            "transliteration_and_code_switching": 0.24,
+            "normalization": 0.0,
+            "sentiment": 5795.78,
+            "intent": 441.29
+          },
+          "total_processing_time_ms": 6238.67,
+          "is_simulation": false
+        }
+      }
+    },
+    {
+      "label": "ex_02_franco_translit",
+      "endpoint": "/api/v1/transliterate",
+      "request": {
+        "text": "ana msh fahma 7aga"
+      },
+      "response": {
+        "status_code": 200,
+        "http_latency_ms": 316.46,
+        "headers": {
+          "x-request-id": "e1c5cff6-7081-477c-b653-cf4bbce70bf8",
+          "x-process-time-ms": "223.68"
+        },
+        "body": {
+          "request_id": "6d3e3e0b-9a0b-4467-ae34-fe563aa79fc6",
+          "schema_version": "1.0.0",
+          "pipeline_profile": "improved",
+          "original_text": "ana msh fahma 7aga",
+          "detected_language": "franco",
+          "language_spans": [
+            {
+              "text": "ana",
+              "start": 0,
+              "end": 3,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "msh",
+              "start": 4,
+              "end": 7,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "fahma",
+              "start": 8,
+              "end": 13,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "7aga",
+              "start": 14,
+              "end": 18,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "arabizi_digit_convention",
+                "franco_lexicon_match"
+              ]
+            }
+          ],
+          "raw_transliteration": "انا مش فاهمة حاجة",
+          "code_switching_output": "انا مش فاهمة حاجة",
+          "normalized_text": "أنا مش فاهمة حاجة",
+          "protected_tokens": [],
+          "sentiment": {
+            "status": "skipped",
+            "reason": "Task 'sentiment' not requested"
+          },
+          "intent": {
+            "status": "skipped",
+            "reason": "Task 'intent' not requested"
+          },
+          "scenario": "skipped",
+          "top_intents": [],
+          "prediction_status": {
+            "status": "skipped",
+            "reason": "Task 'intent' not requested"
+          },
+          "task_statuses": {
+            "language_detection": "completed",
+            "transliteration": "completed",
+            "normalization": "completed (dependency)",
+            "sentiment": "skipped",
+            "intent": "skipped"
+          },
+          "warnings": [],
+          "models_used": {
+            "transliteration": "byt5_short_expanded_v1",
+            "sentiment": null,
+            "intent": null
+          },
+          "devices_used": {
+            "transliteration": "cuda",
+            "sentiment": null,
+            "intent": null
+          },
+          "fallback_events": [],
+          "timing_breakdown_ms": {
+            "language_detection": 0.09,
+            "transliteration_and_code_switching": 201.86,
+            "normalization": 0.0,
+            "sentiment": 0.0,
+            "intent": 0.0
+          },
+          "total_processing_time_ms": 202.03,
+          "is_simulation": false
+        }
+      }
+    },
+    {
+      "label": "ex_03_franco_cs_meeting",
+      "endpoint": "/api/v1/analyze",
+      "request": {
+        "text": "ana 3andy meeting bokra"
+      },
+      "response": {
+        "status_code": 200,
+        "http_latency_ms": 393.55,
+        "headers": {
+          "x-request-id": "37506a8f-1c90-4e54-9bfe-23a79935e060",
+          "x-process-time-ms": "386.96"
+        },
+        "body": {
+          "request_id": "4392dd0f-610e-451e-a76b-46dfbc357583",
+          "schema_version": "1.0.0",
+          "pipeline_profile": "improved",
+          "original_text": "ana 3andy meeting bokra",
+          "detected_language": "mixed_franco_english",
+          "language_spans": [
+            {
+              "text": "ana",
+              "start": 0,
+              "end": 3,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "3andy",
+              "start": 4,
+              "end": 9,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "arabizi_digit_convention",
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "meeting",
+              "start": 10,
+              "end": 17,
+              "category": "ENGLISH",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "english_lexicon_match"
+              ]
+            },
+            {
+              "text": "bokra",
+              "start": 18,
+              "end": 23,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "franco_lexicon_match"
+              ]
+            }
+          ],
+          "raw_transliteration": "انا عندى ميتنج بكره",
+          "code_switching_output": "انا عندى meeting بكرة",
+          "normalized_text": "أنا عندي meeting بكرة",
+          "protected_tokens": [
+            {
+              "text": "meeting",
+              "start": 10,
+              "end": 17,
+              "category": "ENGLISH"
+            }
+          ],
+          "sentiment": {
+            "original_text": "ana 3andy meeting bokra",
+            "processed_text": "أنا عندي meeting بكرة",
+            "sentiment": "OBJECTIVE",
+            "model_name": "exp_b_weighted_ce",
+            "class_scores": {
+              "POSITIVE": 0.041849,
+              "NEGATIVE": 0.030868,
+              "MIXED": 0.028434,
+              "OBJECTIVE": 0.898849
+            },
+            "score_type": "softmax_probability",
+            "warnings": [],
+            "processing_time_ms": 8.17,
+            "is_simulation": false,
+            "status": "completed"
+          },
+          "intent": {
+            "status": "completed",
+            "intent": "calendar_query",
+            "intent_arabic": "استعلام عن المواعيد والتقويم",
+            "intent_english": "Query Calendar Events",
+            "scenario": "calendar",
+            "processed_text": "أنا عندي meeting بكرة",
+            "class_scores": {
+              "calendar_query": 0.895511,
+              "general_quirky": 0.028233,
+              "calendar_set": 0.011102,
+              "recommendation_events": 0.006066,
+              "alarm_query": 0.005309,
+              "lists_query": 0.004051,
+              "news_query": 0.003878,
+              "calendar_remove": 0.00342,
+              "weather_query": 0.002742,
+              "datetime_query": 0.00246,
+              "general_greet": 0.00245,
+              "transport_traffic": 0.002203,
+              "recommendation_movies": 0.002066,
+              "transport_query": 0.001273,
+              "transport_ticket": 0.00124,
+              "qa_definition": 0.001195,
+              "qa_factoid": 0.001081,
+              "email_query": 0.001008,
+              "alarm_set": 0.000978,
+              "lists_createoradd": 0.000916,
+              "email_querycontact": 0.000875,
+              "takeaway_query": 0.000874,
+              "music_dislikeness": 0.000868,
+              "qa_maths": 0.000837,
+              "music_query": 0.00082,
+              "recommendation_locations": 0.00081,
+              "lists_remove": 0.000797,
+              "iot_hue_lightoff": 0.000764,
+              "play_music": 0.000735,
+              "play_game": 0.000728,
+              "audio_volume_mute": 0.000708,
+              "social_query": 0.000707,
+              "iot_hue_lightdim": 0.000691,
+              "cooking_recipe": 0.000663,
+              "iot_hue_lightup": 0.000655,
+              "audio_volume_up": 0.000652,
+              "play_podcasts": 0.000649,
+              "transport_taxi": 0.000645,
+              "qa_stock": 0.000619,
+              "cooking_query": 0.000593,
+              "alarm_remove": 0.000588,
+              "play_audiobook": 0.000556,
+              "iot_wemo_on": 0.000547,
+              "iot_coffee": 0.000516,
+              "general_joke": 0.000515,
+              "music_settings": 0.000511,
+              "email_sendemail": 0.000501,
+              "iot_cleaning": 0.000469,
+              "social_post": 0.000417,
+              "iot_hue_lightchange": 0.0004,
+              "email_addcontact": 0.000392,
+              "music_likeness": 0.00039,
+              "iot_hue_lighton": 0.000355,
+              "audio_volume_down": 0.000344,
+              "qa_currency": 0.00033,
+              "takeaway_order": 0.000291,
+              "play_radio": 0.000268,
+              "iot_wemo_off": 0.000267,
+              "audio_volume_other": 0.000237,
+              "datetime_convert": 0.000232
+            },
+            "score_type": "softmax_probability",
+            "model_name": "arabert_intent_sqrt_inverse_freq",
+            "is_simulation": false
+          },
+          "scenario": "calendar",
+          "top_intents": [
+            {
+              "rank": 1,
+              "intent": "calendar_query",
+              "intent_id": 32,
+              "intent_english": "Query Calendar Events",
+              "intent_arabic": "استعلام عن المواعيد والتقويم",
+              "scenario": "calendar",
+              "score": 0.895511
+            },
+            {
+              "rank": 2,
+              "intent": "general_quirky",
+              "intent_id": 12,
+              "intent_english": "General Small Talk",
+              "intent_arabic": "محادثة عامة أو تعليق عابر",
+              "scenario": "general",
+              "score": 0.028233
+            },
+            {
+              "rank": 3,
+              "intent": "calendar_set",
+              "intent_id": 50,
+              "intent_english": "Add Calendar Event or Reminder",
+              "intent_arabic": "إضافة موعد أو تذكير في التقويم",
+              "scenario": "calendar",
+              "score": 0.011102
+            }
+          ],
+          "prediction_status": {
+            "status": "completed",
+            "model_prediction_status": "confident",
+            "scope_status": "in_scope_candidate",
+            "is_actionable_candidate": true,
+            "scope_evidence": [
+              "actionable_single_intent_cues"
+            ],
+            "scope_warnings": []
+          },
+          "task_statuses": {
+            "language_detection": "completed",
+            "transliteration": "completed",
+            "normalization": "completed",
+            "sentiment": "completed",
+            "intent": "completed"
+          },
+          "warnings": [],
+          "models_used": {
+            "transliteration": "byt5_short_expanded_v1",
+            "sentiment": "exp_b_weighted_ce",
+            "intent": "arabert_intent_sqrt_inverse_freq"
+          },
+          "devices_used": {
+            "transliteration": "cuda",
+            "sentiment": "cuda",
+            "intent": "cuda"
+          },
+          "fallback_events": [],
+          "timing_breakdown_ms": {
+            "language_detection": 0.08,
+            "transliteration_and_code_switching": 368.55,
+            "normalization": 0.0,
+            "sentiment": 8.2,
+            "intent": 7.98
+          },
+          "total_processing_time_ms": 384.9,
+          "is_simulation": false
+        }
+      }
+    },
+    {
+      "label": "ex_04_franco_alarm",
+      "endpoint": "/api/v1/analyze",
+      "request": {
+        "text": "zabot el alarm el sa3a 8"
+      },
+      "response": {
+        "status_code": 200,
+        "http_latency_ms": 399.67,
+        "headers": {
+          "x-request-id": "3694f218-ecf3-475d-826e-1de3435ab773",
+          "x-process-time-ms": "389.07"
+        },
+        "body": {
+          "request_id": "38f69e6d-9bb0-451d-8ed1-6b3051d67e2d",
+          "schema_version": "1.0.0",
+          "pipeline_profile": "improved",
+          "original_text": "zabot el alarm el sa3a 8",
+          "detected_language": "mixed_franco_english",
+          "language_spans": [
+            {
+              "text": "zabot",
+              "start": 0,
+              "end": 5,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "el",
+              "start": 6,
+              "end": 8,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "alarm",
+              "start": 9,
+              "end": 14,
+              "category": "ENGLISH",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "english_lexicon_match"
+              ]
+            },
+            {
+              "text": "el",
+              "start": 15,
+              "end": 17,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "sa3a",
+              "start": 18,
+              "end": 22,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "arabizi_digit_convention",
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "8",
+              "start": 23,
+              "end": 24,
+              "category": "NUMBER",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "structural_number_pattern"
+              ]
+            }
+          ],
+          "raw_transliteration": "زبوط الألارم الساعة 8",
+          "code_switching_output": "زبوط الـ alarm الساعة 8",
+          "normalized_text": "زبوط الـ alarm الساعة 8",
+          "protected_tokens": [
+            {
+              "text": "alarm",
+              "start": 9,
+              "end": 14,
+              "category": "ENGLISH"
+            },
+            {
+              "text": "8",
+              "start": 23,
+              "end": 24,
+              "category": "NUMBER"
+            }
+          ],
+          "sentiment": {
+            "original_text": "zabot el alarm el sa3a 8",
+            "processed_text": "زبوط ال alarm الساعة 8",
+            "sentiment": "OBJECTIVE",
+            "model_name": "exp_b_weighted_ce",
+            "class_scores": {
+              "POSITIVE": 0.013747,
+              "NEGATIVE": 0.017669,
+              "MIXED": 0.009605,
+              "OBJECTIVE": 0.958978
+            },
+            "score_type": "softmax_probability",
+            "warnings": [],
+            "processing_time_ms": 8.87,
+            "is_simulation": false,
+            "status": "completed"
+          },
+          "intent": {
+            "status": "completed",
+            "intent": "alarm_set",
+            "intent_arabic": "ضبط منبه",
+            "intent_english": "Set Alarm",
+            "scenario": "alarm",
+            "processed_text": "زبوط ال alarm الساعة 8",
+            "class_scores": {
+              "alarm_set": 0.790395,
+              "calendar_set": 0.033423,
+              "alarm_remove": 0.009674,
+              "iot_wemo_on": 0.007919,
+              "iot_coffee": 0.007244,
+              "transport_taxi": 0.006921,
+              "takeaway_order": 0.006769,
+              "alarm_query": 0.006626,
+              "iot_cleaning": 0.00588,
+              "transport_ticket": 0.005225,
+              "play_radio": 0.005181,
+              "transport_query": 0.0049,
+              "iot_hue_lighton": 0.004538,
+              "general_greet": 0.004534,
+              "datetime_convert": 0.004518,
+              "play_podcasts": 0.003881,
+              "takeaway_query": 0.003878,
+              "play_music": 0.003838,
+              "calendar_query": 0.003449,
+              "iot_hue_lightoff": 0.003403,
+              "recommendation_locations": 0.003369,
+              "play_audiobook": 0.003044,
+              "cooking_query": 0.003038,
+              "email_addcontact": 0.002939,
+              "music_dislikeness": 0.00274,
+              "news_query": 0.00272,
+              "play_game": 0.002634,
+              "audio_volume_down": 0.002605,
+              "music_settings": 0.002588,
+              "transport_traffic": 0.002558,
+              "email_querycontact": 0.002429,
+              "music_query": 0.002367,
+              "audio_volume_up": 0.002343,
+              "email_sendemail": 0.00228,
+              "qa_currency": 0.002246,
+              "weather_query": 0.002221,
+              "lists_query": 0.00217,
+              "datetime_query": 0.002075,
+              "audio_volume_mute": 0.002019,
+              "iot_hue_lightup": 0.002001,
+              "music_likeness": 0.001951,
+              "iot_hue_lightchange": 0.001877,
+              "email_query": 0.001806,
+              "cooking_recipe": 0.001804,
+              "qa_maths": 0.001663,
+              "calendar_remove": 0.001535,
+              "audio_volume_other": 0.001502,
+              "lists_createoradd": 0.001477,
+              "general_quirky": 0.001468,
+              "lists_remove": 0.001456,
+              "iot_wemo_off": 0.001432,
+              "recommendation_movies": 0.00143,
+              "iot_hue_lightdim": 0.001268,
+              "qa_definition": 0.001227,
+              "qa_stock": 0.001192,
+              "general_joke": 0.001111,
+              "recommendation_events": 0.001039,
+              "social_query": 0.000893,
+              "qa_factoid": 0.000808,
+              "social_post": 0.00048
+            },
+            "score_type": "softmax_probability",
+            "model_name": "arabert_intent_sqrt_inverse_freq",
+            "is_simulation": false
+          },
+          "scenario": "alarm",
+          "top_intents": [
+            {
+              "rank": 1,
+              "intent": "alarm_set",
+              "intent_id": 48,
+              "intent_english": "Set Alarm",
+              "intent_arabic": "ضبط منبه",
+              "scenario": "alarm",
+              "score": 0.790395
+            },
+            {
+              "rank": 2,
+              "intent": "calendar_set",
+              "intent_id": 50,
+              "intent_english": "Add Calendar Event or Reminder",
+              "intent_arabic": "إضافة موعد أو تذكير في التقويم",
+              "scenario": "calendar",
+              "score": 0.033423
+            },
+            {
+              "rank": 3,
+              "intent": "alarm_remove",
+              "intent_id": 52,
+              "intent_english": "Cancel or Remove Alarm",
+              "intent_arabic": "إلغاء أو حذف منبه",
+              "scenario": "alarm",
+              "score": 0.009674
+            }
+          ],
+          "prediction_status": {
+            "status": "completed",
+            "model_prediction_status": "confident",
+            "scope_status": "in_scope_candidate",
+            "is_actionable_candidate": true,
+            "scope_evidence": [
+              "actionable_single_intent_cues"
+            ],
+            "scope_warnings": []
+          },
+          "task_statuses": {
+            "language_detection": "completed",
+            "transliteration": "completed",
+            "normalization": "completed",
+            "sentiment": "completed",
+            "intent": "completed"
+          },
+          "warnings": [],
+          "models_used": {
+            "transliteration": "byt5_short_expanded_v1",
+            "sentiment": "exp_b_weighted_ce",
+            "intent": "arabert_intent_sqrt_inverse_freq"
+          },
+          "devices_used": {
+            "transliteration": "cuda",
+            "sentiment": "cuda",
+            "intent": "cuda"
+          },
+          "fallback_events": [],
+          "timing_breakdown_ms": {
+            "language_detection": 0.07,
+            "transliteration_and_code_switching": 370.99,
+            "normalization": 0.0,
+            "sentiment": 8.9,
+            "intent": 7.68
+          },
+          "total_processing_time_ms": 387.7,
+          "is_simulation": false
+        }
+      }
+    },
+    {
+      "label": "ex_05_franco_app_down",
+      "endpoint": "/api/v1/analyze",
+      "request": {
+        "text": "el app msh sha8al"
+      },
+      "response": {
+        "status_code": 200,
+        "http_latency_ms": 310.72,
+        "headers": {
+          "x-request-id": "8867df62-d1d8-4b43-abc2-30c6710043e8",
+          "x-process-time-ms": "285.82"
+        },
+        "body": {
+          "request_id": "addfd014-de99-44a9-9362-de9ea3367b5d",
+          "schema_version": "1.0.0",
+          "pipeline_profile": "improved",
+          "original_text": "el app msh sha8al",
+          "detected_language": "mixed_franco_english",
+          "language_spans": [
+            {
+              "text": "el",
+              "start": 0,
+              "end": 2,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "app",
+              "start": 3,
+              "end": 6,
+              "category": "ENGLISH",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "english_lexicon_match"
+              ]
+            },
+            {
+              "text": "msh",
+              "start": 7,
+              "end": 10,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "sha8al",
+              "start": 11,
+              "end": 17,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "arabizi_digit_convention",
+                "franco_lexicon_match"
+              ]
+            }
+          ],
+          "raw_transliteration": "الاب مش شغال",
+          "code_switching_output": "الـ app مش شغال",
+          "normalized_text": "الـ app مش شغال",
+          "protected_tokens": [
+            {
+              "text": "app",
+              "start": 3,
+              "end": 6,
+              "category": "ENGLISH"
+            }
+          ],
+          "sentiment": {
+            "original_text": "el app msh sha8al",
+            "processed_text": "ال app مش شغال",
+            "sentiment": "OBJECTIVE",
+            "model_name": "exp_b_weighted_ce",
+            "class_scores": {
+              "POSITIVE": 0.019927,
+              "NEGATIVE": 0.240727,
+              "MIXED": 0.029694,
+              "OBJECTIVE": 0.709652
+            },
+            "score_type": "softmax_probability",
+            "warnings": [],
+            "processing_time_ms": 5.96,
+            "is_simulation": false,
+            "status": "completed"
+          },
+          "intent": {
+            "status": "completed",
+            "intent": "iot_wemo_off",
+            "intent_arabic": "إطفاء المقبس الذكي",
+            "intent_english": "Turn Off Smart Plug",
+            "scenario": "iot",
+            "processed_text": "ال app مش شغال",
+            "class_scores": {
+              "iot_wemo_off": 0.131629,
+              "audio_volume_mute": 0.081365,
+              "alarm_remove": 0.067088,
+              "email_querycontact": 0.065776,
+              "iot_wemo_on": 0.057682,
+              "lists_remove": 0.055596,
+              "email_query": 0.033014,
+              "audio_volume_other": 0.032338,
+              "social_post": 0.023163,
+              "social_query": 0.021944,
+              "iot_hue_lighton": 0.019512,
+              "email_addcontact": 0.01822,
+              "lists_createoradd": 0.016623,
+              "iot_hue_lightoff": 0.016107,
+              "audio_volume_down": 0.015846,
+              "email_sendemail": 0.015189,
+              "calendar_remove": 0.014794,
+              "transport_taxi": 0.014609,
+              "music_settings": 0.012857,
+              "iot_hue_lightdim": 0.012745,
+              "recommendation_events": 0.011115,
+              "play_radio": 0.010844,
+              "iot_coffee": 0.010799,
+              "transport_traffic": 0.010409,
+              "takeaway_query": 0.010027,
+              "datetime_convert": 0.00976,
+              "alarm_query": 0.00931,
+              "news_query": 0.009137,
+              "music_dislikeness": 0.008712,
+              "audio_volume_up": 0.008557,
+              "lists_query": 0.008234,
+              "transport_query": 0.008075,
+              "general_quirky": 0.007906,
+              "qa_factoid": 0.007823,
+              "music_query": 0.007785,
+              "qa_definition": 0.007648,
+              "play_podcasts": 0.007495,
+              "play_audiobook": 0.007395,
+              "iot_cleaning": 0.007159,
+              "play_game": 0.006592,
+              "qa_stock": 0.006224,
+              "cooking_query": 0.006224,
+              "iot_hue_lightup": 0.006167,
+              "transport_ticket": 0.005927,
+              "recommendation_movies": 0.005875,
+              "music_likeness": 0.005785,
+              "weather_query": 0.005745,
+              "cooking_recipe": 0.005611,
+              "general_joke": 0.005554,
+              "takeaway_order": 0.005378,
+              "qa_maths": 0.004939,
+              "iot_hue_lightchange": 0.00491,
+              "qa_currency": 0.004891,
+              "recommendation_locations": 0.004637,
+              "general_greet": 0.004571,
+              "alarm_set": 0.004319,
+              "play_music": 0.003935,
+              "datetime_query": 0.003317,
+              "calendar_query": 0.003201,
+              "calendar_set": 0.001913
+            },
+            "score_type": "softmax_probability",
+            "model_name": "arabert_intent_sqrt_inverse_freq",
+            "is_simulation": false
+          },
+          "scenario": "iot",
+          "top_intents": [
+            {
+              "rank": 1,
+              "intent": "iot_wemo_off",
+              "intent_id": 8,
+              "intent_english": "Turn Off Smart Plug",
+              "intent_arabic": "إطفاء المقبس الذكي",
+              "scenario": "iot",
+              "score": 0.131629
+            },
+            {
+              "rank": 2,
+              "intent": "audio_volume_mute",
+              "intent_id": 46,
+              "intent_english": "Mute Audio",
+              "intent_arabic": "كتم الصوت",
+              "scenario": "audio",
+              "score": 0.081365
+            },
+            {
+              "rank": 3,
+              "intent": "alarm_remove",
+              "intent_id": 52,
+              "intent_english": "Cancel or Remove Alarm",
+              "intent_arabic": "إلغاء أو حذف منبه",
+              "scenario": "alarm",
+              "score": 0.067088
+            }
+          ],
+          "prediction_status": {
+            "status": "completed",
+            "model_prediction_status": "low_confidence",
+            "scope_status": "ambiguous",
+            "is_actionable_candidate": false,
+            "scope_evidence": [
+              "small_score_margin:0.0503<0.10"
+            ],
+            "scope_warnings": [
+              "Top-2 candidate intents have a narrow score margin; request may be ambiguous."
+            ]
+          },
+          "task_statuses": {
+            "language_detection": "completed",
+            "transliteration": "completed",
+            "normalization": "completed",
+            "sentiment": "completed",
+            "intent": "completed"
+          },
+          "warnings": [
+            "Low top softmax score (0.132 < 0.40); request may be outside the 60 MASSIVE intents or underspecified (uncalibrated score).",
+            "Top-2 candidate intents have a narrow score margin; request may be ambiguous."
+          ],
+          "models_used": {
+            "transliteration": "byt5_short_expanded_v1",
+            "sentiment": "exp_b_weighted_ce",
+            "intent": "arabert_intent_sqrt_inverse_freq"
+          },
+          "devices_used": {
+            "transliteration": "cuda",
+            "sentiment": "cuda",
+            "intent": "cuda"
+          },
+          "fallback_events": [],
+          "timing_breakdown_ms": {
+            "language_detection": 0.06,
+            "transliteration_and_code_switching": 271.9,
+            "normalization": 0.0,
+            "sentiment": 6.05,
+            "intent": 6.36
+          },
+          "total_processing_time_ms": 284.45,
+          "is_simulation": false
+        }
+      }
+    },
+    {
+      "label": "ex_06_arabic_mixed_sent",
+      "endpoint": "/api/v1/sentiment",
+      "request": {
+        "text": "الموبايل حلو بس البطارية ضعيفة"
+      },
+      "response": {
+        "status_code": 200,
+        "http_latency_ms": 20.64,
+        "headers": {
+          "x-request-id": "ffeb2c52-8e4d-415d-8219-09ec204400ed",
+          "x-process-time-ms": "13.64"
+        },
+        "body": {
+          "request_id": "2cc4d88c-6f43-412c-8609-0d339a51a39b",
+          "schema_version": "1.0.0",
+          "pipeline_profile": "improved",
+          "original_text": "الموبايل حلو بس البطارية ضعيفة",
+          "detected_language": "arabic_script",
+          "language_spans": [
+            {
+              "text": "الموبايل",
+              "start": 0,
+              "end": 8,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "حلو",
+              "start": 9,
+              "end": 12,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "بس",
+              "start": 13,
+              "end": 15,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "البطارية",
+              "start": 16,
+              "end": 24,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "ضعيفة",
+              "start": 25,
+              "end": 30,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            }
+          ],
+          "raw_transliteration": "",
+          "code_switching_output": "الموبايل حلو بس البطارية ضعيفة",
+          "normalized_text": "الموبايل حلو بس البطارية ضعيفة",
+          "protected_tokens": [],
+          "sentiment": {
+            "original_text": "الموبايل حلو بس البطارية ضعيفة",
+            "processed_text": "الموبايل حلو بس البطارية ضعيفة",
+            "sentiment": "OBJECTIVE",
+            "model_name": "exp_b_weighted_ce",
+            "class_scores": {
+              "POSITIVE": 0.215739,
+              "NEGATIVE": 0.263452,
+              "MIXED": 0.249859,
+              "OBJECTIVE": 0.270951
+            },
+            "score_type": "softmax_probability",
+            "warnings": [],
+            "processing_time_ms": 8.66,
+            "is_simulation": false,
+            "status": "completed"
+          },
+          "intent": {
+            "status": "skipped",
+            "reason": "Task 'intent' not requested"
+          },
+          "scenario": "skipped",
+          "top_intents": [],
+          "prediction_status": {
+            "status": "skipped",
+            "reason": "Task 'intent' not requested"
+          },
+          "task_statuses": {
+            "language_detection": "completed",
+            "transliteration": "skipped",
+            "normalization": "completed (dependency)",
+            "sentiment": "completed",
+            "intent": "skipped"
+          },
+          "warnings": [
+            "Arabic script detected; Egyptian dialect cannot be reliably inferred from Arabic script alone."
+          ],
+          "models_used": {
+            "transliteration": null,
+            "sentiment": "exp_b_weighted_ce",
+            "intent": null
+          },
+          "devices_used": {
+            "transliteration": null,
+            "sentiment": "cuda",
+            "intent": null
+          },
+          "fallback_events": [],
+          "timing_breakdown_ms": {
+            "language_detection": 0.06,
+            "transliteration_and_code_switching": 0.06,
+            "normalization": 0.0,
+            "sentiment": 8.68,
+            "intent": 0.0
+          },
+          "total_processing_time_ms": 8.86,
+          "is_simulation": false
+        }
+      }
+    },
+    {
+      "label": "ex_07_english_cancel",
+      "endpoint": "/api/v1/intent",
+      "request": {
+        "text": "Please cancel my meeting tomorrow."
+      },
+      "response": {
+        "status_code": 200,
+        "http_latency_ms": 55.63,
+        "headers": {
+          "x-request-id": "818894c0-3806-4d31-91b3-5a294e5151fc",
+          "x-process-time-ms": "49.79"
+        },
+        "body": {
+          "request_id": "be0a06c7-fbe7-4e73-ad71-3e41545cdcfc",
+          "schema_version": "1.0.0",
+          "pipeline_profile": "improved",
+          "original_text": "Please cancel my meeting tomorrow.",
+          "detected_language": "english",
+          "language_spans": [
+            {
+              "text": "Please",
+              "start": 0,
+              "end": 6,
+              "category": "ENGLISH",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "english_lexicon_match"
+              ]
+            },
+            {
+              "text": "cancel",
+              "start": 7,
+              "end": 13,
+              "category": "ENGLISH",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "english_lexicon_match"
+              ]
+            },
+            {
+              "text": "my",
+              "start": 14,
+              "end": 16,
+              "category": "ENGLISH",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "english_lexicon_match"
+              ]
+            },
+            {
+              "text": "meeting",
+              "start": 17,
+              "end": 24,
+              "category": "ENGLISH",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "english_lexicon_match"
+              ]
+            },
+            {
+              "text": "tomorrow",
+              "start": 25,
+              "end": 33,
+              "category": "ENGLISH",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "english_lexicon_match"
+              ]
+            },
+            {
+              "text": ".",
+              "start": 33,
+              "end": 34,
+              "category": "PUNCTUATION",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "structural_punct_pattern"
+              ]
+            }
+          ],
+          "raw_transliteration": "",
+          "code_switching_output": "Please cancel my meeting tomorrow.",
+          "normalized_text": "Please cancel my meeting tomorrow.",
+          "protected_tokens": [
+            {
+              "text": "Please",
+              "start": 0,
+              "end": 6,
+              "category": "ENGLISH"
+            },
+            {
+              "text": "cancel",
+              "start": 7,
+              "end": 13,
+              "category": "ENGLISH"
+            },
+            {
+              "text": "my",
+              "start": 14,
+              "end": 16,
+              "category": "ENGLISH"
+            },
+            {
+              "text": "meeting",
+              "start": 17,
+              "end": 24,
+              "category": "ENGLISH"
+            },
+            {
+              "text": "tomorrow",
+              "start": 25,
+              "end": 33,
+              "category": "ENGLISH"
+            }
+          ],
+          "sentiment": {
+            "status": "skipped",
+            "reason": "Task 'sentiment' not requested"
+          },
+          "intent": {
+            "status": "completed",
+            "intent": "play_audiobook",
+            "intent_arabic": "تشغيل كتاب صوتي",
+            "intent_english": "Play Audiobook",
+            "scenario": "play",
+            "processed_text": "Please cancel my meeting tomorrow .",
+            "class_scores": {
+              "play_audiobook": 0.360401,
+              "play_podcasts": 0.165855,
+              "play_music": 0.109134,
+              "play_radio": 0.108116,
+              "music_settings": 0.040182,
+              "iot_wemo_on": 0.013865,
+              "iot_cleaning": 0.012931,
+              "audio_volume_up": 0.012576,
+              "play_game": 0.011921,
+              "audio_volume_down": 0.011065,
+              "music_query": 0.010572,
+              "music_likeness": 0.007421,
+              "music_dislikeness": 0.006843,
+              "audio_volume_other": 0.006014,
+              "iot_hue_lighton": 0.005446,
+              "audio_volume_mute": 0.005169,
+              "lists_query": 0.005051,
+              "iot_hue_lightup": 0.004561,
+              "cooking_recipe": 0.004454,
+              "email_addcontact": 0.004302,
+              "cooking_query": 0.004286,
+              "iot_hue_lightchange": 0.00428,
+              "recommendation_movies": 0.003889,
+              "qa_definition": 0.003475,
+              "lists_remove": 0.003252,
+              "transport_traffic": 0.003151,
+              "email_query": 0.003137,
+              "alarm_set": 0.003107,
+              "general_quirky": 0.003056,
+              "general_joke": 0.003046,
+              "datetime_convert": 0.003037,
+              "qa_maths": 0.002912,
+              "iot_hue_lightdim": 0.002721,
+              "iot_wemo_off": 0.00258,
+              "takeaway_query": 0.002577,
+              "news_query": 0.00254,
+              "recommendation_locations": 0.002488,
+              "datetime_query": 0.002374,
+              "takeaway_order": 0.002368,
+              "general_greet": 0.002361,
+              "iot_coffee": 0.002298,
+              "lists_createoradd": 0.00223,
+              "qa_factoid": 0.00215,
+              "transport_ticket": 0.002136,
+              "social_query": 0.00211,
+              "alarm_query": 0.00206,
+              "transport_taxi": 0.001938,
+              "email_querycontact": 0.001892,
+              "calendar_remove": 0.001854,
+              "transport_query": 0.00183,
+              "iot_hue_lightoff": 0.0017,
+              "alarm_remove": 0.001581,
+              "qa_currency": 0.001568,
+              "email_sendemail": 0.00154,
+              "social_post": 0.001318,
+              "recommendation_events": 0.001285,
+              "qa_stock": 0.001254,
+              "calendar_query": 0.00123,
+              "weather_query": 0.000938,
+              "calendar_set": 0.000575
+            },
+            "score_type": "softmax_probability",
+            "model_name": "arabert_intent_sqrt_inverse_freq",
+            "is_simulation": false
+          },
+          "scenario": "play",
+          "top_intents": [
+            {
+              "rank": 1,
+              "intent": "play_audiobook",
+              "intent_id": 20,
+              "intent_english": "Play Audiobook",
+              "intent_arabic": "تشغيل كتاب صوتي",
+              "scenario": "play",
+              "score": 0.360401
+            },
+            {
+              "rank": 2,
+              "intent": "play_podcasts",
+              "intent_id": 58,
+              "intent_english": "Play Podcast Episode",
+              "intent_arabic": "تشغيل بودكاست",
+              "scenario": "play",
+              "score": 0.165855
+            },
+            {
+              "rank": 3,
+              "intent": "play_music",
+              "intent_id": 45,
+              "intent_english": "Play Music or Song",
+              "intent_arabic": "تشغيل موسيقى أو أغنية",
+              "scenario": "play",
+              "score": 0.109134
+            }
+          ],
+          "prediction_status": {
+            "status": "completed",
+            "model_prediction_status": "unsupported_language",
+            "scope_status": "possible_out_of_scope",
+            "is_actionable_candidate": false,
+            "scope_evidence": [
+              "detected_language:english"
+            ],
+            "scope_warnings": [
+              "Unsupported or non-Arabic language profile 'english'; MASSIVE model trained on ar-SA only."
+            ]
+          },
+          "task_statuses": {
+            "language_detection": "completed",
+            "transliteration": "skipped",
+            "normalization": "completed (dependency)",
+            "sentiment": "skipped",
+            "intent": "completed"
+          },
+          "warnings": [
+            "Input appears to be English-only; the MASSIVE intent classifier is trained on Arabic (ar-SA) and English-only intent classification is not validated.",
+            "Unsupported or non-Arabic language profile 'english'; MASSIVE model trained on ar-SA only."
+          ],
+          "models_used": {
+            "transliteration": null,
+            "sentiment": null,
+            "intent": "arabert_intent_sqrt_inverse_freq"
+          },
+          "devices_used": {
+            "transliteration": null,
+            "sentiment": null,
+            "intent": "cuda"
+          },
+          "fallback_events": [],
+          "timing_breakdown_ms": {
+            "language_detection": 0.15,
+            "transliteration_and_code_switching": 0.69,
+            "normalization": 0.0,
+            "sentiment": 0.0,
+            "intent": 11.49
+          },
+          "total_processing_time_ms": 12.44,
+          "is_simulation": false
+        }
+      }
+    },
+    {
+      "label": "ex_08_structured_url_email_num",
+      "endpoint": "/api/v1/analyze",
+      "request": {
+        "text": "eb3at el file 3ala sara@masrinlp.eg aw https://masrinlp.eg/v1 el sa3a 9"
+      },
+      "response": {
+        "status_code": 200,
+        "http_latency_ms": 721.4,
+        "headers": {
+          "x-request-id": "90c0ad3a-ca5f-4b40-ad7f-ff0c28398c68",
+          "x-process-time-ms": "715.58"
+        },
+        "body": {
+          "request_id": "1b0fe215-4b02-4ea4-acb3-6c2aca32a693",
+          "schema_version": "1.0.0",
+          "pipeline_profile": "improved",
+          "original_text": "eb3at el file 3ala sara@masrinlp.eg aw https://masrinlp.eg/v1 el sa3a 9",
+          "detected_language": "mixed_franco_english",
+          "language_spans": [
+            {
+              "text": "eb3at",
+              "start": 0,
+              "end": 5,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "arabizi_digit_convention",
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "el",
+              "start": 6,
+              "end": 8,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "file",
+              "start": 9,
+              "end": 13,
+              "category": "ENGLISH",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "english_lexicon_match"
+              ]
+            },
+            {
+              "text": "3ala",
+              "start": 14,
+              "end": 18,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "arabizi_digit_convention",
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "sara@masrinlp.eg",
+              "start": 19,
+              "end": 35,
+              "category": "EMAIL",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "structural_email_pattern"
+              ]
+            },
+            {
+              "text": "aw",
+              "start": 36,
+              "end": 38,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "https://masrinlp.eg/v1",
+              "start": 39,
+              "end": 61,
+              "category": "URL",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "structural_url_pattern"
+              ]
+            },
+            {
+              "text": "el",
+              "start": 62,
+              "end": 64,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "sa3a",
+              "start": 65,
+              "end": 69,
+              "category": "FRANCO",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "arabizi_digit_convention",
+                "franco_lexicon_match"
+              ]
+            },
+            {
+              "text": "9",
+              "start": 70,
+              "end": 71,
+              "category": "NUMBER",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "structural_number_pattern"
+              ]
+            }
+          ],
+          "raw_transliteration": "ابعت الفيل على سرا مصريلي.eg او https://masrinlp.eg/v1 الساعة 9",
+          "code_switching_output": "ابعت الـ file على sara@masrinlp.eg او https://masrinlp.eg/v1 الساعة 9",
+          "normalized_text": "ابعت الـ file على sara@masrinlp.eg أو https://masrinlp.eg/v1 الساعة 9",
+          "protected_tokens": [
+            {
+              "text": "file",
+              "start": 9,
+              "end": 13,
+              "category": "ENGLISH"
+            },
+            {
+              "text": "sara@masrinlp.eg",
+              "start": 19,
+              "end": 35,
+              "category": "EMAIL"
+            },
+            {
+              "text": "https://masrinlp.eg/v1",
+              "start": 39,
+              "end": 61,
+              "category": "URL"
+            },
+            {
+              "text": "9",
+              "start": 70,
+              "end": 71,
+              "category": "NUMBER"
+            }
+          ],
+          "sentiment": {
+            "original_text": "eb3at el file 3ala sara@masrinlp.eg aw https://masrinlp.eg/v1 el sa3a 9",
+            "processed_text": "ابعت ال file على [بريد] أو [رابط] الساعة 9",
+            "sentiment": "OBJECTIVE",
+            "model_name": "exp_b_weighted_ce",
+            "class_scores": {
+              "POSITIVE": 0.0163,
+              "NEGATIVE": 0.018485,
+              "MIXED": 0.014872,
+              "OBJECTIVE": 0.950344
+            },
+            "score_type": "softmax_probability",
+            "warnings": [],
+            "processing_time_ms": 5.5,
+            "is_simulation": false,
+            "status": "completed"
+          },
+          "intent": {
+            "status": "completed",
+            "intent": "email_sendemail",
+            "intent_arabic": "إرسال بريد إلكتروني",
+            "intent_english": "Send Email",
+            "scenario": "email",
+            "processed_text": "ابعت ال file على [بريد] أو [رابط] الساعة 9",
+            "class_scores": {
+              "email_sendemail": 0.963003,
+              "email_query": 0.005786,
+              "email_addcontact": 0.002405,
+              "social_post": 0.002111,
+              "calendar_set": 0.001082,
+              "alarm_set": 0.001005,
+              "email_querycontact": 0.000993,
+              "qa_currency": 0.000993,
+              "music_likeness": 0.000941,
+              "iot_wemo_on": 0.000868,
+              "transport_ticket": 0.000858,
+              "audio_volume_up": 0.00079,
+              "play_game": 0.000673,
+              "alarm_remove": 0.000673,
+              "datetime_query": 0.000661,
+              "datetime_convert": 0.000626,
+              "general_quirky": 0.000591,
+              "takeaway_order": 0.000589,
+              "qa_factoid": 0.00058,
+              "iot_hue_lightchange": 0.000546,
+              "news_query": 0.000539,
+              "qa_maths": 0.000536,
+              "transport_query": 0.00052,
+              "lists_createoradd": 0.000477,
+              "weather_query": 0.000473,
+              "transport_taxi": 0.00046,
+              "recommendation_events": 0.000456,
+              "music_query": 0.000456,
+              "general_joke": 0.000456,
+              "calendar_query": 0.000453,
+              "play_radio": 0.000428,
+              "general_greet": 0.000422,
+              "iot_hue_lighton": 0.000411,
+              "social_query": 0.000396,
+              "cooking_query": 0.000394,
+              "iot_wemo_off": 0.00039,
+              "play_music": 0.000382,
+              "qa_stock": 0.00038,
+              "lists_remove": 0.000374,
+              "iot_hue_lightdim": 0.000369,
+              "qa_definition": 0.000366,
+              "recommendation_locations": 0.000354,
+              "audio_volume_down": 0.000346,
+              "music_dislikeness": 0.000344,
+              "takeaway_query": 0.000334,
+              "iot_hue_lightup": 0.000315,
+              "iot_cleaning": 0.00031,
+              "lists_query": 0.000309,
+              "music_settings": 0.000297,
+              "calendar_remove": 0.000293,
+              "iot_coffee": 0.000284,
+              "play_podcasts": 0.00026,
+              "iot_hue_lightoff": 0.000248,
+              "audio_volume_other": 0.000234,
+              "transport_traffic": 0.000231,
+              "play_audiobook": 0.000202,
+              "cooking_recipe": 0.000196,
+              "audio_volume_mute": 0.000181,
+              "recommendation_movies": 0.000177,
+              "alarm_query": 0.00017
+            },
+            "score_type": "softmax_probability",
+            "model_name": "arabert_intent_sqrt_inverse_freq",
+            "is_simulation": false
+          },
+          "scenario": "email",
+          "top_intents": [
+            {
+              "rank": 1,
+              "intent": "email_sendemail",
+              "intent_id": 33,
+              "intent_english": "Send Email",
+              "intent_arabic": "إرسال بريد إلكتروني",
+              "scenario": "email",
+              "score": 0.963003
+            },
+            {
+              "rank": 2,
+              "intent": "email_query",
+              "intent_id": 44,
+              "intent_english": "Check or Search Emails",
+              "intent_arabic": "قراءة أو البحث في البريد",
+              "scenario": "email",
+              "score": 0.005786
+            },
+            {
+              "rank": 3,
+              "intent": "email_addcontact",
+              "intent_id": 15,
+              "intent_english": "Add Email Contact",
+              "intent_arabic": "إضافة جهة اتصال بريدية",
+              "scenario": "email",
+              "score": 0.002405
+            }
+          ],
+          "prediction_status": {
+            "status": "completed",
+            "model_prediction_status": "confident",
+            "scope_status": "in_scope_candidate",
+            "is_actionable_candidate": true,
+            "scope_evidence": [
+              "actionable_single_intent_cues"
+            ],
+            "scope_warnings": []
+          },
+          "task_statuses": {
+            "language_detection": "completed",
+            "transliteration": "completed",
+            "normalization": "completed",
+            "sentiment": "completed",
+            "intent": "completed"
+          },
+          "warnings": [],
+          "models_used": {
+            "transliteration": "byt5_short_expanded_v1",
+            "sentiment": "exp_b_weighted_ce",
+            "intent": "arabert_intent_sqrt_inverse_freq"
+          },
+          "devices_used": {
+            "transliteration": "cuda",
+            "sentiment": "cuda",
+            "intent": "cuda"
+          },
+          "fallback_events": [],
+          "timing_breakdown_ms": {
+            "language_detection": 0.07,
+            "transliteration_and_code_switching": 703.11,
+            "normalization": 0.0,
+            "sentiment": 5.58,
+            "intent": 5.34
+          },
+          "total_processing_time_ms": 714.19,
+          "is_simulation": false
+        }
+      }
+    },
+    {
+      "label": "ex_09_negated_non_actionable",
+      "endpoint": "/api/v1/intent",
+      "request": {
+        "text": "الجو وحش النهاردة بس أنا مش بسأل على توقعات الطقس دلوقتي"
+      },
+      "response": {
+        "status_code": 200,
+        "http_latency_ms": 14.47,
+        "headers": {
+          "x-request-id": "d4fb13f7-765f-4ca3-91a5-1c11a6d0a0b6",
+          "x-process-time-ms": "7.59"
+        },
+        "body": {
+          "request_id": "029d4fc0-eb74-4932-8047-551194ddfc23",
+          "schema_version": "1.0.0",
+          "pipeline_profile": "improved",
+          "original_text": "الجو وحش النهاردة بس أنا مش بسأل على توقعات الطقس دلوقتي",
+          "detected_language": "arabic_script",
+          "language_spans": [
+            {
+              "text": "الجو",
+              "start": 0,
+              "end": 4,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "وحش",
+              "start": 5,
+              "end": 8,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "النهاردة",
+              "start": 9,
+              "end": 17,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "بس",
+              "start": 18,
+              "end": 20,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "أنا",
+              "start": 21,
+              "end": 24,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "مش",
+              "start": 25,
+              "end": 27,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "بسأل",
+              "start": 28,
+              "end": 32,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "على",
+              "start": 33,
+              "end": 36,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "توقعات",
+              "start": 37,
+              "end": 43,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "الطقس",
+              "start": 44,
+              "end": 49,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "دلوقتي",
+              "start": 50,
+              "end": 56,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            }
+          ],
+          "raw_transliteration": "",
+          "code_switching_output": "الجو وحش النهاردة بس أنا مش بسأل على توقعات الطقس دلوقتي",
+          "normalized_text": "الجو وحش النهاردة بس أنا مش بسأل على توقعات الطقس دلوقتي",
+          "protected_tokens": [],
+          "sentiment": {
+            "status": "skipped",
+            "reason": "Task 'sentiment' not requested"
+          },
+          "intent": {
+            "status": "completed",
+            "intent": "weather_query",
+            "intent_arabic": "استعلام عن حالة الطقس",
+            "intent_english": "Weather Forecast Query",
+            "scenario": "weather",
+            "processed_text": "الجو وحش النهاردة بس أنا مش بسأل على توقعات الطقس دلوقتي",
+            "class_scores": {
+              "weather_query": 0.969243,
+              "general_quirky": 0.00324,
+              "iot_hue_lightdim": 0.001573,
+              "datetime_convert": 0.001471,
+              "news_query": 0.001449,
+              "iot_hue_lightchange": 0.001129,
+              "iot_hue_lightup": 0.000914,
+              "alarm_query": 0.000755,
+              "lists_remove": 0.000671,
+              "calendar_set": 0.000665,
+              "qa_definition": 0.000663,
+              "qa_stock": 0.000656,
+              "calendar_remove": 0.000648,
+              "qa_factoid": 0.000588,
+              "alarm_set": 0.00058,
+              "play_game": 0.000574,
+              "recommendation_events": 0.000569,
+              "iot_coffee": 0.000549,
+              "alarm_remove": 0.000547,
+              "takeaway_order": 0.000519,
+              "recommendation_locations": 0.0005,
+              "audio_volume_other": 0.000479,
+              "general_greet": 0.000436,
+              "cooking_recipe": 0.000436,
+              "qa_currency": 0.000433,
+              "transport_taxi": 0.00043,
+              "music_dislikeness": 0.000422,
+              "audio_volume_mute": 0.000418,
+              "recommendation_movies": 0.000408,
+              "qa_maths": 0.000386,
+              "play_radio": 0.000379,
+              "iot_hue_lighton": 0.000361,
+              "social_post": 0.000354,
+              "datetime_query": 0.000352,
+              "iot_hue_lightoff": 0.000346,
+              "calendar_query": 0.000337,
+              "email_addcontact": 0.000337,
+              "email_sendemail": 0.000336,
+              "audio_volume_up": 0.000333,
+              "audio_volume_down": 0.000328,
+              "transport_query": 0.000321,
+              "general_joke": 0.00032,
+              "transport_traffic": 0.000307,
+              "iot_wemo_off": 0.000305,
+              "iot_wemo_on": 0.000304,
+              "email_querycontact": 0.000304,
+              "play_music": 0.000301,
+              "cooking_query": 0.000297,
+              "takeaway_query": 0.000292,
+              "email_query": 0.00027,
+              "transport_ticket": 0.000269,
+              "iot_cleaning": 0.000247,
+              "music_query": 0.000246,
+              "social_query": 0.000224,
+              "music_likeness": 0.000216,
+              "lists_query": 0.000216,
+              "lists_createoradd": 0.000203,
+              "play_audiobook": 0.000202,
+              "music_settings": 0.000201,
+              "play_podcasts": 0.000138
+            },
+            "score_type": "softmax_probability",
+            "model_name": "arabert_intent_sqrt_inverse_freq",
+            "is_simulation": false
+          },
+          "scenario": "weather",
+          "top_intents": [
+            {
+              "rank": 1,
+              "intent": "weather_query",
+              "intent_id": 13,
+              "intent_english": "Weather Forecast Query",
+              "intent_arabic": "استعلام عن حالة الطقس",
+              "scenario": "weather",
+              "score": 0.969243
+            },
+            {
+              "rank": 2,
+              "intent": "general_quirky",
+              "intent_id": 12,
+              "intent_english": "General Small Talk",
+              "intent_arabic": "محادثة عامة أو تعليق عابر",
+              "scenario": "general",
+              "score": 0.00324
+            },
+            {
+              "rank": 3,
+              "intent": "iot_hue_lightdim",
+              "intent_id": 31,
+              "intent_english": "Dim Smart Lights",
+              "intent_arabic": "خفض سطوع الإضاءة",
+              "scenario": "iot",
+              "score": 0.001573
+            }
+          ],
+          "prediction_status": {
+            "status": "completed",
+            "model_prediction_status": "confident",
+            "scope_status": "non_actionable_candidate",
+            "is_actionable_candidate": false,
+            "scope_evidence": [
+              "contrastive_non_request_negation"
+            ],
+            "scope_warnings": [
+              "Statement expresses a sentiment/comment or explicitly declines an assistant request (`non_actionable_candidate`)."
+            ]
+          },
+          "task_statuses": {
+            "language_detection": "completed",
+            "transliteration": "skipped",
+            "normalization": "completed (dependency)",
+            "sentiment": "skipped",
+            "intent": "completed"
+          },
+          "warnings": [
+            "Arabic script detected with Egyptian lexical markers; script alone does not prove dialect.",
+            "Statement expresses a sentiment/comment or explicitly declines an assistant request (`non_actionable_candidate`)."
+          ],
+          "models_used": {
+            "transliteration": null,
+            "sentiment": null,
+            "intent": "arabert_intent_sqrt_inverse_freq"
+          },
+          "devices_used": {
+            "transliteration": null,
+            "sentiment": null,
+            "intent": "cuda"
+          },
+          "fallback_events": [],
+          "timing_breakdown_ms": {
+            "language_detection": 0.08,
+            "transliteration_and_code_switching": 0.09,
+            "normalization": 0.0,
+            "sentiment": 0.0,
+            "intent": 6.08
+          },
+          "total_processing_time_ms": 6.29,
+          "is_simulation": false
+        }
+      }
+    },
+    {
+      "label": "ex_10_unsupported_ood_bank",
+      "endpoint": "/api/v1/intent",
+      "request": {
+        "text": "عايز أحول 2000 جنيه من حسابي البنكي لكريدت كارد تاني"
+      },
+      "response": {
+        "status_code": 200,
+        "http_latency_ms": 9.18,
+        "headers": {
+          "x-request-id": "1bc10beb-f335-493d-b64d-0606ef34df8c",
+          "x-process-time-ms": "7.09"
+        },
+        "body": {
+          "request_id": "c23661b4-e0be-4263-b7e6-4876ab23dd60",
+          "schema_version": "1.0.0",
+          "pipeline_profile": "improved",
+          "original_text": "عايز أحول 2000 جنيه من حسابي البنكي لكريدت كارد تاني",
+          "detected_language": "arabic_script",
+          "language_spans": [
+            {
+              "text": "عايز",
+              "start": 0,
+              "end": 4,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "أحول",
+              "start": 5,
+              "end": 9,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "2000",
+              "start": 10,
+              "end": 14,
+              "category": "NUMBER",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "structural_number_pattern"
+              ]
+            },
+            {
+              "text": "جنيه",
+              "start": 15,
+              "end": 19,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "من",
+              "start": 20,
+              "end": 22,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "حسابي",
+              "start": 23,
+              "end": 28,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "البنكي",
+              "start": 29,
+              "end": 35,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "لكريدت",
+              "start": 36,
+              "end": 42,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "كارد",
+              "start": 43,
+              "end": 47,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            },
+            {
+              "text": "تاني",
+              "start": 48,
+              "end": 52,
+              "category": "ARABIC_SCRIPT",
+              "is_uncertain": false,
+              "possible_categories": [],
+              "evidence": [
+                "unicode_arabic_script",
+                "script_only_not_dialect_proof"
+              ]
+            }
+          ],
+          "raw_transliteration": "",
+          "code_switching_output": "عايز أحول 2000 جنيه من حسابي البنكي لكريدت كارد تاني",
+          "normalized_text": "عايز أحول 2000 جنيه من حسابي البنكي لكريدت كارد تاني",
+          "protected_tokens": [
+            {
+              "text": "2000",
+              "start": 10,
+              "end": 14,
+              "category": "NUMBER"
+            }
+          ],
+          "sentiment": {
+            "status": "skipped",
+            "reason": "Task 'sentiment' not requested"
+          },
+          "intent": {
+            "status": "completed",
+            "intent": "email_sendemail",
+            "intent_arabic": "إرسال بريد إلكتروني",
+            "intent_english": "Send Email",
+            "scenario": "email",
+            "processed_text": "عايز أحول 2000 جنيه من حسابي البنكي لكريدت كارد تاني",
+            "class_scores": {
+              "email_sendemail": 0.248284,
+              "social_post": 0.161364,
+              "qa_currency": 0.110706,
+              "email_addcontact": 0.064308,
+              "general_quirky": 0.031436,
+              "qa_maths": 0.020601,
+              "weather_query": 0.017159,
+              "qa_stock": 0.015886,
+              "calendar_set": 0.014472,
+              "transport_taxi": 0.013433,
+              "iot_hue_lightchange": 0.012914,
+              "calendar_remove": 0.011986,
+              "iot_wemo_on": 0.011603,
+              "play_game": 0.011457,
+              "transport_ticket": 0.010917,
+              "lists_remove": 0.01073,
+              "recommendation_events": 0.01058,
+              "alarm_remove": 0.010195,
+              "news_query": 0.00997,
+              "email_querycontact": 0.009902,
+              "general_joke": 0.00874,
+              "iot_cleaning": 0.007855,
+              "qa_definition": 0.007801,
+              "qa_factoid": 0.007653,
+              "social_query": 0.007553,
+              "datetime_convert": 0.007515,
+              "audio_volume_up": 0.007492,
+              "iot_wemo_off": 0.00638,
+              "play_radio": 0.006295,
+              "transport_query": 0.006228,
+              "iot_coffee": 0.006041,
+              "music_likeness": 0.005869,
+              "audio_volume_other": 0.005696,
+              "iot_hue_lighton": 0.005688,
+              "email_query": 0.005536,
+              "iot_hue_lightdim": 0.00544,
+              "lists_createoradd": 0.005423,
+              "general_greet": 0.005144,
+              "iot_hue_lightup": 0.005086,
+              "takeaway_order": 0.004874,
+              "cooking_query": 0.004535,
+              "play_music": 0.004526,
+              "alarm_set": 0.004503,
+              "recommendation_locations": 0.004296,
+              "cooking_recipe": 0.004058,
+              "audio_volume_down": 0.003813,
+              "datetime_query": 0.003784,
+              "music_query": 0.0036,
+              "music_dislikeness": 0.003284,
+              "iot_hue_lightoff": 0.003145,
+              "music_settings": 0.003008,
+              "calendar_query": 0.002975,
+              "play_audiobook": 0.002763,
+              "audio_volume_mute": 0.002612,
+              "alarm_query": 0.002444,
+              "lists_query": 0.002395,
+              "takeaway_query": 0.002149,
+              "play_podcasts": 0.002105,
+              "transport_traffic": 0.002001,
+              "recommendation_movies": 0.001793
+            },
+            "score_type": "softmax_probability",
+            "model_name": "arabert_intent_sqrt_inverse_freq",
+            "is_simulation": false
+          },
+          "scenario": "email",
+          "top_intents": [
+            {
+              "rank": 1,
+              "intent": "email_sendemail",
+              "intent_id": 33,
+              "intent_english": "Send Email",
+              "intent_arabic": "إرسال بريد إلكتروني",
+              "scenario": "email",
+              "score": 0.248284
+            },
+            {
+              "rank": 2,
+              "intent": "social_post",
+              "intent_id": 47,
+              "intent_english": "Publish Social Media Post",
+              "intent_arabic": "نشر منشور على التواصل",
+              "scenario": "social",
+              "score": 0.161364
+            },
+            {
+              "rank": 3,
+              "intent": "qa_currency",
+              "intent_id": 10,
+              "intent_english": "Currency Exchange & Conversion",
+              "intent_arabic": "تحويل واستعلام العملات",
+              "scenario": "qa",
+              "score": 0.110706
+            }
+          ],
+          "prediction_status": {
+            "status": "completed",
+            "model_prediction_status": "low_confidence",
+            "scope_status": "possible_out_of_scope",
+            "is_actionable_candidate": false,
+            "scope_evidence": [
+              "ood_banking_or_tax"
+            ],
+            "scope_warnings": [
+              "Input references a topic/task outside the 60-intent assistant taxonomy; closed-set top intent may not apply."
+            ]
+          },
+          "task_statuses": {
+            "language_detection": "completed",
+            "transliteration": "skipped",
+            "normalization": "completed (dependency)",
+            "sentiment": "skipped",
+            "intent": "completed"
+          },
+          "warnings": [
+            "Arabic script detected with Egyptian lexical markers; script alone does not prove dialect.",
+            "Low top softmax score (0.248 < 0.40); request may be outside the 60 MASSIVE intents or underspecified (uncalibrated score).",
+            "Input references a topic/task outside the 60-intent assistant taxonomy; closed-set top intent may not apply."
+          ],
+          "models_used": {
+            "transliteration": null,
+            "sentiment": null,
+            "intent": "arabert_intent_sqrt_inverse_freq"
+          },
+          "devices_used": {
+            "transliteration": null,
+            "sentiment": null,
+            "intent": "cuda"
+          },
+          "fallback_events": [],
+          "timing_breakdown_ms": {
+            "language_detection": 0.07,
+            "transliteration_and_code_switching": 0.1,
+            "normalization": 0.0,
+            "sentiment": 0.0,
+            "intent": 5.66
+          },
+          "total_processing_time_ms": 5.88,
+          "is_simulation": false
+        }
+      }
+    },
+    {
+      "label": "ex_11_empty_invalid",
+      "endpoint": "/api/v1/analyze",
+      "request": {
+        "text": ""
+      },
+      "response": {
+        "status_code": 422,
+        "http_latency_ms": 2.59,
+        "headers": {
+          "x-request-id": "79864e7a-cdd3-4123-a667-e6403054f36c",
+          "x-process-time-ms": "0.67"
+        },
+        "body": {
+          "error": "validation_error",
+          "message": "Request validation failed. Check field types, allowed options, and the 2,000-character limit.",
+          "status_code": 422,
+          "request_id": "79864e7a-cdd3-4123-a667-e6403054f36c",
+          "details": [
+            {
+              "loc": [
+                "body",
+                "text"
+              ],
+              "msg": "String should have at least 1 character",
+              "type": "string_too_short"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "label": "ex_12_oversized_invalid",
+      "endpoint": "/api/v1/analyze",
+      "request": {
+        "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "response": {
+        "status_code": 422,
+        "http_latency_ms": 2.59,
+        "headers": {
+          "x-request-id": "cd9cc97c-8578-43cb-a059-bd0b5404a7b4",
+          "x-process-time-ms": "0.51"
+        },
+        "body": {
+          "error": "validation_error",
+          "message": "Request validation failed. Check field types, allowed options, and the 2,000-character limit.",
+          "status_code": 422,
+          "request_id": "cd9cc97c-8578-43cb-a059-bd0b5404a7b4",
+          "details": [
+            {
+              "loc": [
+                "body",
+                "text"
+              ],
+              "msg": "Value error, Input text exceeds maximum length of 2000 characters (got 2005).",
+              "type": "value_error"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

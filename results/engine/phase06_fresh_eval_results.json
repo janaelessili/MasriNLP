@@ -1,0 +1,1884 @@
+{
+  "benchmark_sha256": "a7b6b97fdfb29ed98a9f64e1daa71743fd3cb6ad613eb8f39381b734c97365fc",
+  "num_examples": 64,
+  "legacy_cuda": {
+    "num_examples": 64,
+    "sentence_language_accuracy": 0.46875,
+    "model_routing_accuracy": 0.890625,
+    "english_preservation_rate": 0.777778,
+    "english_kept": 105,
+    "english_total": 135,
+    "structured_preservation_rate": 1.0,
+    "offset_invariance_errors": 28,
+    "sentiment_accuracy": 0.809524,
+    "sentiment_macro_f1": 0.534485,
+    "intent_in_scope_count": 28,
+    "intent_in_scope_accuracy": 0.607143,
+    "intent_in_scope_macro_f1": 0.495455,
+    "intent_top3_accuracy": 0.785714,
+    "franco_english_intent_count": 10,
+    "franco_english_intent_accuracy": 0.5,
+    "in_scope_false_rejection_rate": 0.321429,
+    "special_scope_count": 35,
+    "special_false_acceptance_rate": 0.2,
+    "special_scope_exact_match_rate": 0.485714,
+    "parallel_sentiment_agreement": "6/6",
+    "parallel_sentiment_both_correct": "4/6",
+    "parallel_intent_agreement": "2/3",
+    "parallel_intent_both_correct": "1/3",
+    "failures": [
+      {
+        "id": "p06_ar_08",
+        "type": "sentiment_error",
+        "text": "الـ update الجديد في التطبيق بطيء بس تصميمه شيك أوي",
+        "processed": "ال update الجديد في التطبيق بطيء بس تصميمه شيك أوي",
+        "expected": "MIXED",
+        "got": "POSITIVE"
+      },
+      {
+        "id": "p06_ar_09",
+        "type": "special_false_acceptance",
+        "scope": "out_of_scope",
+        "text": "المواصلات في وسط البلد زحمة جدا ومقرفة النهاردة",
+        "scope_status": "in_scope_candidate",
+        "pred_intent": "transport_traffic"
+      },
+      {
+        "id": "p06_ar_10",
+        "type": "special_false_acceptance",
+        "scope": "out_of_scope",
+        "text": "الجو لطيف النهاردة في المعادي والشمس طالعة",
+        "scope_status": "in_scope_candidate",
+        "pred_intent": "weather_query"
+      },
+      {
+        "id": "p06_ar_11",
+        "type": "intent_error",
+        "stratum": "egyptian_arabic",
+        "text": "شيكلي على الكالندر بتاعت الأسبوع الجاي",
+        "processed": "شيكلي على الكالندر بتاعت الأسبوع الجاي",
+        "expected": "calendar_query",
+        "got": "calendar_set",
+        "top3": [
+          "calendar_set",
+          "calendar_query",
+          "general_quirky"
+        ]
+      },
+      {
+        "id": "p06_fe_01",
+        "type": "english_lost",
+        "token": "alarm",
+        "text": "zabot el alarm lel meeting el sa3a 8",
+        "normalized_text": "زبوط الألارم للـ meeting الساعة 8"
+      },
+      {
+        "id": "p06_fe_01",
+        "type": "intent_error",
+        "stratum": "franco_english",
+        "text": "zabot el alarm lel meeting el sa3a 8",
+        "processed": "زبوط الألارم لل meeting الساعة 8",
+        "expected": "alarm_set",
+        "got": "iot_coffee",
+        "top3": [
+          "iot_coffee",
+          "alarm_set",
+          "iot_cleaning"
+        ]
+      },
+      {
+        "id": "p06_fe_02",
+        "type": "english_lost",
+        "token": "lights",
+        "text": "etfa el lights fel bedroom law sama7t",
+        "normalized_text": "اتفى الليجتز في البيضروم لو سمحت"
+      },
+      {
+        "id": "p06_fe_02",
+        "type": "english_lost",
+        "token": "bedroom",
+        "text": "etfa el lights fel bedroom law sama7t",
+        "normalized_text": "اتفى الليجتز في البيضروم لو سمحت"
+      },
+      {
+        "id": "p06_fe_02",
+        "type": "intent_error",
+        "stratum": "franco_english",
+        "text": "etfa el lights fel bedroom law sama7t",
+        "processed": "اتفى الليجتز في البيضروم لو سمحت",
+        "expected": "iot_hue_lightoff",
+        "got": "play_music",
+        "top3": [
+          "play_music",
+          "play_podcasts",
+          "play_game"
+        ]
+      },
+      {
+        "id": "p06_fe_03",
+        "type": "english_lost",
+        "token": "extra",
+        "text": "e3mel order pizza bel extra cheese mel app",
+        "normalized_text": "أعمل order pizza بالاكترا شيشة mel app"
+      },
+      {
+        "id": "p06_fe_03",
+        "type": "english_lost",
+        "token": "cheese",
+        "text": "e3mel order pizza bel extra cheese mel app",
+        "normalized_text": "أعمل order pizza بالاكترا شيشة mel app"
+      },
+      {
+        "id": "p06_fe_05",
+        "type": "english_lost",
+        "token": "Uber",
+        "text": "e7gezly ride mel office lel airport bel Uber",
+        "normalized_text": "احجزلى ride mel office للـ airport بالأبر"
+      },
+      {
+        "id": "p06_fe_07",
+        "type": "english_lost",
+        "token": "milk",
+        "text": "7ot el milk wel bread fel shopping list",
+        "normalized_text": "حط الميلك والبريد في الـ shopping list"
+      },
+      {
+        "id": "p06_fe_07",
+        "type": "english_lost",
+        "token": "bread",
+        "text": "7ot el milk wel bread fel shopping list",
+        "normalized_text": "حط الميلك والبريد في الـ shopping list"
+      },
+      {
+        "id": "p06_fe_07",
+        "type": "intent_error",
+        "stratum": "franco_english",
+        "text": "7ot el milk wel bread fel shopping list",
+        "processed": "حط الميلك والبريد في ال shopping list",
+        "expected": "lists_createoradd",
+        "got": "music_likeness",
+        "top3": [
+          "music_likeness",
+          "play_music",
+          "music_settings"
+        ]
+      },
+      {
+        "id": "p06_fe_08",
+        "type": "english_lost",
+        "token": "calendar",
+        "text": "def el deadline lel presentation fel calendar",
+        "normalized_text": "ديف الـ deadline للـ presentation في الكالندر"
+      },
+      {
+        "id": "p06_fe_08",
+        "type": "intent_error",
+        "stratum": "franco_english",
+        "text": "def el deadline lel presentation fel calendar",
+        "processed": "ديف ال deadline لل presentation في الكالندر",
+        "expected": "calendar_set",
+        "got": "play_podcasts",
+        "top3": [
+          "play_podcasts",
+          "play_music",
+          "calendar_query"
+        ]
+      },
+      {
+        "id": "p06_fe_09",
+        "type": "english_lost",
+        "token": "results",
+        "text": "check el results 3al dashboard bokra el sob7",
+        "normalized_text": "check الرسولتس ع الداشبورد بكرة الصبح"
+      },
+      {
+        "id": "p06_fe_09",
+        "type": "english_lost",
+        "token": "dashboard",
+        "text": "check el results 3al dashboard bokra el sob7",
+        "normalized_text": "check الرسولتس ع الداشبورد بكرة الصبح"
+      },
+      {
+        "id": "p06_fe_10",
+        "type": "english_lost",
+        "token": "tonight",
+        "text": "el meeting etla8a tonight lel Friday",
+        "normalized_text": "الـ meeting اطلغه تونجت للفريداي"
+      },
+      {
+        "id": "p06_fe_10",
+        "type": "english_lost",
+        "token": "Friday",
+        "text": "el meeting etla8a tonight lel Friday",
+        "normalized_text": "الـ meeting اطلغه تونجت للفريداي"
+      },
+      {
+        "id": "p06_fe_10",
+        "type": "intent_error",
+        "stratum": "franco_english",
+        "text": "el meeting etla8a tonight lel Friday",
+        "processed": "ال meeting اطلغه تونجت للفريداي",
+        "expected": "calendar_query",
+        "got": "takeaway_order",
+        "top3": [
+          "takeaway_order",
+          "transport_taxi",
+          "play_game"
+        ]
+      },
+      {
+        "id": "p06_fe_12",
+        "type": "english_lost",
+        "token": "coffee",
+        "text": "el coffee shop da gamed bas el prices ghalya",
+        "normalized_text": "الكوفي shop ده جامد بس الـ prices غالية"
+      },
+      {
+        "id": "p06_fe_12",
+        "type": "sentiment_error",
+        "text": "el coffee shop da gamed bas el prices ghalya",
+        "processed": "الكوفي shop ده جامد بس ال prices غالية",
+        "expected": "MIXED",
+        "got": "OBJECTIVE"
+      },
+      {
+        "id": "p06_fe_13",
+        "type": "english_lost",
+        "token": "bank",
+        "text": "el app bta3 el bank sha8al kwayes fel iPhone",
+        "normalized_text": "الـ app بتاع البنك شغال كويس في الـ iPhone"
+      },
+      {
+        "id": "p06_fe_14",
+        "type": "english_lost",
+        "token": "delay",
+        "text": "fe delay kbeer fel flight w el service saye2a awy",
+        "normalized_text": "في دلاى كبير في الفليجت و الـ service سيئة أوي"
+      },
+      {
+        "id": "p06_fe_14",
+        "type": "english_lost",
+        "token": "flight",
+        "text": "fe delay kbeer fel flight w el service saye2a awy",
+        "normalized_text": "في دلاى كبير في الفليجت و الـ service سيئة أوي"
+      },
+      {
+        "id": "p06_en_01",
+        "type": "routing_error",
+        "text": "We scheduled the product review meeting for Friday tonight.",
+        "expected": false,
+        "got": "byt5_short_expanded_v1"
+      },
+      {
+        "id": "p06_en_01",
+        "type": "english_lost",
+        "token": "Friday",
+        "text": "We scheduled the product review meeting for Friday tonight.",
+        "normalized_text": "We scheduled the product review meeting for فريداي تونس."
+      },
+      {
+        "id": "p06_en_01",
+        "type": "english_lost",
+        "token": "tonight",
+        "text": "We scheduled the product review meeting for Friday tonight.",
+        "normalized_text": "We scheduled the product review meeting for فريداي تونس."
+      },
+      {
+        "id": "p06_en_02",
+        "type": "routing_error",
+        "text": "Coffee prices showed a slight delay in quarterly results.",
+        "expected": false,
+        "got": "byt5_short_expanded_v1"
+      },
+      {
+        "id": "p06_en_02",
+        "type": "english_lost",
+        "token": "Coffee",
+        "text": "Coffee prices showed a slight delay in quarterly results.",
+        "normalized_text": "كوفي prices showed a سليجت دلاي in quarterly results."
+      },
+      {
+        "id": "p06_en_02",
+        "type": "english_lost",
+        "token": "slight",
+        "text": "Coffee prices showed a slight delay in quarterly results.",
+        "normalized_text": "كوفي prices showed a سليجت دلاي in quarterly results."
+      },
+      {
+        "id": "p06_en_02",
+        "type": "english_lost",
+        "token": "delay",
+        "text": "Coffee prices showed a slight delay in quarterly results.",
+        "normalized_text": "كوفي prices showed a سليجت دلاي in quarterly results."
+      },
+      {
+        "id": "p06_en_02",
+        "type": "special_false_acceptance",
+        "scope": "out_of_scope",
+        "text": "Coffee prices showed a slight delay in quarterly results.",
+        "scope_status": "in_scope_candidate",
+        "pred_intent": "iot_coffee"
+      },
+      {
+        "id": "p06_en_05",
+        "type": "routing_error",
+        "text": "Turn off the living room lights and turn down the volume",
+        "expected": false,
+        "got": "byt5_short_expanded_v1"
+      },
+      {
+        "id": "p06_en_05",
+        "type": "english_lost",
+        "token": "lights",
+        "text": "Turn off the living room lights and turn down the volume",
+        "normalized_text": "Turn off the living room ليجتس and turn down the volume"
+      },
+      {
+        "id": "p06_en_06",
+        "type": "routing_error",
+        "text": "What is the weather forecast for Cairo on Saturday morning?",
+        "expected": false,
+        "got": "byt5_short_expanded_v1"
+      },
+      {
+        "id": "p06_en_06",
+        "type": "english_lost",
+        "token": "Saturday",
+        "text": "What is the weather forecast for Cairo on Saturday morning?",
+        "normalized_text": "What is the weather forecast for Cairo on سترداي morning?"
+      },
+      {
+        "id": "p06_en_06",
+        "type": "intent_error",
+        "stratum": "pure_english",
+        "text": "What is the weather forecast for Cairo on Saturday morning?",
+        "processed": "What is the weather forecast for Cairo on سترداي morning ?",
+        "expected": "weather_query",
+        "got": "play_audiobook",
+        "top3": [
+          "play_audiobook",
+          "play_podcasts",
+          "play_radio"
+        ]
+      },
+      {
+        "id": "p06_en_07",
+        "type": "sentiment_error",
+        "text": "I love how fast this dashboard loads my project data",
+        "processed": "I love how fast this dashboard loads my project data",
+        "expected": "POSITIVE",
+        "got": "OBJECTIVE"
+      },
+      {
+        "id": "p06_en_08",
+        "type": "sentiment_error",
+        "text": "This battery drains way too fast after the latest patch",
+        "processed": "This battery drains way too fast after the latest patch",
+        "expected": "NEGATIVE",
+        "got": "OBJECTIVE"
+      },
+      {
+        "id": "p06_nfd_01",
+        "type": "routing_error",
+        "text": "Café review: el service momtaza @nada!",
+        "expected": true,
+        "got": null
+      },
+      {
+        "id": "p06_nfd_01",
+        "type": "sentiment_error",
+        "text": "Café review: el service momtaza @nada!",
+        "processed": "Café review : ال service momtaza [مستخدم] !",
+        "expected": "POSITIVE",
+        "got": "OBJECTIVE"
+      },
+      {
+        "id": "p06_nfd_02",
+        "type": "routing_error",
+        "text": "Résumé el project fel email please",
+        "expected": true,
+        "got": null
+      },
+      {
+        "id": "p06_nfd_02",
+        "type": "intent_error",
+        "stratum": "unicode_nfd_offset",
+        "text": "Résumé el project fel email please",
+        "processed": "Résumé ال project في ال email please",
+        "expected": "email_sendemail",
+        "got": "email_query",
+        "top3": [
+          "email_query",
+          "email_sendemail",
+          "email_addcontact"
+        ]
+      },
+      {
+        "id": "p06_nfd_04",
+        "type": "sentiment_error",
+        "text": "naïve test bta3 el server msh sha8al",
+        "processed": "naïve test بتاع ال server مش شغال",
+        "expected": "NEGATIVE",
+        "got": "OBJECTIVE"
+      },
+      {
+        "id": "p06_pair_02_ar",
+        "type": "intent_error",
+        "stratum": "parallel_pair",
+        "text": "علي صوت الراديو شوية مش سامع حاجة",
+        "processed": "علي صوت الراديو شوية مش سامع حاجة",
+        "expected": "audio_volume_up",
+        "got": "audio_volume_down",
+        "top3": [
+          "audio_volume_down",
+          "audio_volume_up",
+          "play_radio"
+        ]
+      },
+      {
+        "id": "p06_pair_02_fr",
+        "type": "english_lost",
+        "token": "radio",
+        "text": "3aly sot el radio shwaya msh same3 7aga",
+        "normalized_text": "عالى صوت الرديو شوية مش سامع حاجة"
+      },
+      {
+        "id": "p06_pair_02_fr",
+        "type": "intent_error",
+        "stratum": "parallel_pair",
+        "text": "3aly sot el radio shwaya msh same3 7aga",
+        "processed": "عالى صوت الرديو شوية مش سامع حاجة",
+        "expected": "audio_volume_up",
+        "got": "audio_volume_down",
+        "top3": [
+          "audio_volume_down",
+          "audio_volume_up",
+          "audio_volume_mute"
+        ]
+      },
+      {
+        "id": "p06_pair_03_fr",
+        "type": "english_lost",
+        "token": "euro",
+        "text": "el euro 3amel kam geneh masry el naharda?",
+        "normalized_text": "الاورو عامل kam geneh مصري النهاردة?"
+      },
+      {
+        "id": "p06_pair_03_fr",
+        "type": "intent_error",
+        "stratum": "parallel_pair",
+        "text": "el euro 3amel kam geneh masry el naharda?",
+        "processed": "الاورو عامل kam geneh مصري النهاردة ?",
+        "expected": "qa_currency",
+        "got": "qa_factoid",
+        "top3": [
+          "qa_factoid",
+          "recommendation_movies",
+          "play_radio"
+        ]
+      },
+      {
+        "id": "p06_pair_04_fr",
+        "type": "english_lost",
+        "token": "course",
+        "text": "el course da mofeed awy wel shar7 wade7 w moratab",
+        "normalized_text": "الكورس ده مفيد أوي والشرح واضح ومرتب"
+      },
+      {
+        "id": "p06_pair_05_ar",
+        "type": "sentiment_error",
+        "text": "التوصيل اتأخر ساعتين والأكل وصل بارد",
+        "processed": "التوصيل اتأخر ساعتين والأكل وصل بارد",
+        "expected": "NEGATIVE",
+        "got": "OBJECTIVE"
+      },
+      {
+        "id": "p06_pair_05_ar",
+        "type": "special_false_acceptance",
+        "scope": "out_of_scope",
+        "text": "التوصيل اتأخر ساعتين والأكل وصل بارد",
+        "scope_status": "in_scope_candidate",
+        "pred_intent": "takeaway_query"
+      },
+      {
+        "id": "p06_pair_05_fr",
+        "type": "sentiment_error",
+        "text": "el tawseel et2akhar sa3ten wel akl wesel bared",
+        "processed": "التوسيل اتأخر ساعتين والاكل wesel bared",
+        "expected": "NEGATIVE",
+        "got": "OBJECTIVE"
+      },
+      {
+        "id": "p06_pair_05_fr",
+        "type": "special_false_acceptance",
+        "scope": "out_of_scope",
+        "text": "el tawseel et2akhar sa3ten wel akl wesel bared",
+        "scope_status": "in_scope_candidate",
+        "pred_intent": "takeaway_order"
+      },
+      {
+        "id": "p06_pair_06_ar",
+        "type": "sentiment_error",
+        "text": "الشاشة ألوانها تحفة بس البطارية بتخلص بسرعة",
+        "processed": "الشاشة ألوانها تحفة بس البطارية بتخلص بسرعة",
+        "expected": "MIXED",
+        "got": "POSITIVE"
+      },
+      {
+        "id": "p06_pair_06_ar",
+        "type": "special_false_acceptance",
+        "scope": "out_of_scope",
+        "text": "الشاشة ألوانها تحفة بس البطارية بتخلص بسرعة",
+        "scope_status": "in_scope_candidate",
+        "pred_intent": "iot_hue_lightchange"
+      },
+      {
+        "id": "p06_pair_06_fr",
+        "type": "english_lost",
+        "token": "battery",
+        "text": "el shasha alwanha to7fa bas el battery betkhalas bsor3a",
+        "normalized_text": "ال shasha alwanha تحفه بس البطري بتخلص بسرعه"
+      },
+      {
+        "id": "p06_pair_06_fr",
+        "type": "sentiment_error",
+        "text": "el shasha alwanha to7fa bas el battery betkhalas bsor3a",
+        "processed": "ال shasha alwanha تحفه بس البطري بتخلص بسرعه",
+        "expected": "MIXED",
+        "got": "POSITIVE"
+      },
+      {
+        "id": "p06_pair_06_fr",
+        "type": "special_false_acceptance",
+        "scope": "out_of_scope",
+        "text": "el shasha alwanha to7fa bas el battery betkhalas bsor3a",
+        "scope_status": "in_scope_candidate",
+        "pred_intent": "play_music"
+      },
+      {
+        "id": "p06_sc_01",
+        "type": "sentiment_error",
+        "text": "الجو وحش النهاردة بس أنا مش بسأل على توقعات الطقس دلوقتي",
+        "processed": "الجو وحش النهاردة بس أنا مش بسأل على توقعات الطقس دلوقتي",
+        "expected": "NEGATIVE",
+        "got": "OBJECTIVE"
+      },
+      {
+        "id": "p06_sc_02",
+        "type": "english_lost",
+        "token": "uber",
+        "text": "el traffic zift awy el naharda bas msh 3ayez a7gez uber",
+        "normalized_text": "ال traffic zift أوي النهاردة بس مش عايز احجز ابر"
+      },
+      {
+        "id": "p06_sc_02",
+        "type": "sentiment_error",
+        "text": "el traffic zift awy el naharda bas msh 3ayez a7gez uber",
+        "processed": "ال traffic zift أوي النهاردة بس مش عايز احجز ابر",
+        "expected": "NEGATIVE",
+        "got": "OBJECTIVE"
+      },
+      {
+        "id": "p06_sc_08",
+        "type": "routing_error",
+        "text": "ممكن تكتبلي كود python يحل مشكلة KeyError في pandas؟",
+        "expected": false,
+        "got": "byt5_short_expanded_v1"
+      },
+      {
+        "id": "p06_sc_08",
+        "type": "english_lost",
+        "token": "KeyError",
+        "text": "ممكن تكتبلي كود python يحل مشكلة KeyError في pandas؟",
+        "normalized_text": "ممكن تكتبلي كود python يحل مشكلة كيرر في pandas؟"
+      }
+    ]
+  },
+  "improved_cuda": {
+    "num_examples": 64,
+    "sentence_language_accuracy": 0.640625,
+    "model_routing_accuracy": 0.984375,
+    "english_preservation_rate": 0.985185,
+    "english_kept": 133,
+    "english_total": 135,
+    "structured_preservation_rate": 1.0,
+    "offset_invariance_errors": 0,
+    "sentiment_accuracy": 0.825397,
+    "sentiment_macro_f1": 0.552778,
+    "intent_in_scope_count": 28,
+    "intent_in_scope_accuracy": 0.678571,
+    "intent_in_scope_macro_f1": 0.586667,
+    "intent_top3_accuracy": 0.821429,
+    "franco_english_intent_count": 10,
+    "franco_english_intent_accuracy": 0.6,
+    "in_scope_false_rejection_rate": 0.25,
+    "special_scope_count": 35,
+    "special_false_acceptance_rate": 0.2,
+    "special_scope_exact_match_rate": 0.457143,
+    "parallel_sentiment_agreement": "6/6",
+    "parallel_sentiment_both_correct": "4/6",
+    "parallel_intent_agreement": "1/3",
+    "parallel_intent_both_correct": "1/3",
+    "failures": [
+      {
+        "id": "p06_ar_08",
+        "type": "sentiment_error",
+        "text": "الـ update الجديد في التطبيق بطيء بس تصميمه شيك أوي",
+        "processed": "ال update الجديد في التطبيق بطيء بس تصميمه شيك أوي",
+        "expected": "MIXED",
+        "got": "POSITIVE"
+      },
+      {
+        "id": "p06_ar_09",
+        "type": "special_false_acceptance",
+        "scope": "out_of_scope",
+        "text": "المواصلات في وسط البلد زحمة جدا ومقرفة النهاردة",
+        "scope_status": "in_scope_candidate",
+        "pred_intent": "transport_traffic"
+      },
+      {
+        "id": "p06_ar_10",
+        "type": "special_false_acceptance",
+        "scope": "out_of_scope",
+        "text": "الجو لطيف النهاردة في المعادي والشمس طالعة",
+        "scope_status": "in_scope_candidate",
+        "pred_intent": "weather_query"
+      },
+      {
+        "id": "p06_ar_11",
+        "type": "intent_error",
+        "stratum": "egyptian_arabic",
+        "text": "شيكلي على الكالندر بتاعت الأسبوع الجاي",
+        "processed": "شيكلي على الكالندر بتاعت الأسبوع الجاي",
+        "expected": "calendar_query",
+        "got": "calendar_set",
+        "top3": [
+          "calendar_set",
+          "calendar_query",
+          "general_quirky"
+        ]
+      },
+      {
+        "id": "p06_fe_02",
+        "type": "intent_error",
+        "stratum": "franco_english",
+        "text": "etfa el lights fel bedroom law sama7t",
+        "processed": "اتفى ال lights في ال bedroom لو صمحت",
+        "expected": "iot_hue_lightoff",
+        "got": "iot_hue_lightdim",
+        "top3": [
+          "iot_hue_lightdim",
+          "iot_hue_lightoff",
+          "iot_hue_lightup"
+        ]
+      },
+      {
+        "id": "p06_fe_07",
+        "type": "english_lost",
+        "token": "bread",
+        "text": "7ot el milk wel bread fel shopping list",
+        "normalized_text": "حت الـ milk والبريد في الـ shopping list"
+      },
+      {
+        "id": "p06_fe_07",
+        "type": "intent_error",
+        "stratum": "franco_english",
+        "text": "7ot el milk wel bread fel shopping list",
+        "processed": "حت ال milk والبريد في ال shopping list",
+        "expected": "lists_createoradd",
+        "got": "play_music",
+        "top3": [
+          "play_music",
+          "music_settings",
+          "music_likeness"
+        ]
+      },
+      {
+        "id": "p06_fe_08",
+        "type": "intent_error",
+        "stratum": "franco_english",
+        "text": "def el deadline lel presentation fel calendar",
+        "processed": "ديف ال deadline لل presentation في ال calendar",
+        "expected": "calendar_set",
+        "got": "play_podcasts",
+        "top3": [
+          "play_podcasts",
+          "play_audiobook",
+          "play_music"
+        ]
+      },
+      {
+        "id": "p06_fe_09",
+        "type": "english_lost",
+        "token": "dashboard",
+        "text": "check el results 3al dashboard bokra el sob7",
+        "normalized_text": "check الـ results عالداشبورد بكرة الصبح"
+      },
+      {
+        "id": "p06_fe_10",
+        "type": "intent_error",
+        "stratum": "franco_english",
+        "text": "el meeting etla8a tonight lel Friday",
+        "processed": "ال meeting اطلغه tonight لل Friday",
+        "expected": "calendar_query",
+        "got": "iot_hue_lightdim",
+        "top3": [
+          "iot_hue_lightdim",
+          "iot_hue_lightup",
+          "iot_hue_lightoff"
+        ]
+      },
+      {
+        "id": "p06_fe_12",
+        "type": "sentiment_error",
+        "text": "el coffee shop da gamed bas el prices ghalya",
+        "processed": "ال coffee shop ده جامد بس ال prices غالية",
+        "expected": "MIXED",
+        "got": "OBJECTIVE"
+      },
+      {
+        "id": "p06_fe_12",
+        "type": "special_false_acceptance",
+        "scope": "out_of_scope",
+        "text": "el coffee shop da gamed bas el prices ghalya",
+        "scope_status": "in_scope_candidate",
+        "pred_intent": "iot_coffee"
+      },
+      {
+        "id": "p06_en_06",
+        "type": "intent_error",
+        "stratum": "pure_english",
+        "text": "What is the weather forecast for Cairo on Saturday morning?",
+        "processed": "What is the weather forecast for Cairo on Saturday morning ?",
+        "expected": "weather_query",
+        "got": "play_audiobook",
+        "top3": [
+          "play_audiobook",
+          "play_podcasts",
+          "general_quirky"
+        ]
+      },
+      {
+        "id": "p06_en_07",
+        "type": "sentiment_error",
+        "text": "I love how fast this dashboard loads my project data",
+        "processed": "I love how fast this dashboard loads my project data",
+        "expected": "POSITIVE",
+        "got": "OBJECTIVE"
+      },
+      {
+        "id": "p06_en_08",
+        "type": "sentiment_error",
+        "text": "This battery drains way too fast after the latest patch",
+        "processed": "This battery drains way too fast after the latest patch",
+        "expected": "NEGATIVE",
+        "got": "OBJECTIVE"
+      },
+      {
+        "id": "p06_nfd_02",
+        "type": "routing_error",
+        "text": "Résumé el project fel email please",
+        "expected": true,
+        "got": null
+      },
+      {
+        "id": "p06_nfd_02",
+        "type": "intent_error",
+        "stratum": "unicode_nfd_offset",
+        "text": "Résumé el project fel email please",
+        "processed": "Résumé ال project في ال email please",
+        "expected": "email_sendemail",
+        "got": "email_query",
+        "top3": [
+          "email_query",
+          "email_sendemail",
+          "email_addcontact"
+        ]
+      },
+      {
+        "id": "p06_nfd_04",
+        "type": "sentiment_error",
+        "text": "naïve test bta3 el server msh sha8al",
+        "processed": "naïve test بتاع ال server مش شغال",
+        "expected": "NEGATIVE",
+        "got": "OBJECTIVE"
+      },
+      {
+        "id": "p06_pair_02_ar",
+        "type": "intent_error",
+        "stratum": "parallel_pair",
+        "text": "علي صوت الراديو شوية مش سامع حاجة",
+        "processed": "علي صوت الراديو شوية مش سامع حاجة",
+        "expected": "audio_volume_up",
+        "got": "audio_volume_down",
+        "top3": [
+          "audio_volume_down",
+          "audio_volume_up",
+          "play_radio"
+        ]
+      },
+      {
+        "id": "p06_pair_03_fr",
+        "type": "intent_error",
+        "stratum": "parallel_pair",
+        "text": "el euro 3amel kam geneh masry el naharda?",
+        "processed": "ال euro عامل kam geneh مصري النهاردة ?",
+        "expected": "qa_currency",
+        "got": "qa_factoid",
+        "top3": [
+          "qa_factoid",
+          "general_quirky",
+          "email_querycontact"
+        ]
+      },
+      {
+        "id": "p06_pair_05_ar",
+        "type": "sentiment_error",
+        "text": "التوصيل اتأخر ساعتين والأكل وصل بارد",
+        "processed": "التوصيل اتأخر ساعتين والأكل وصل بارد",
+        "expected": "NEGATIVE",
+        "got": "OBJECTIVE"
+      },
+      {
+        "id": "p06_pair_05_ar",
+        "type": "special_false_acceptance",
+        "scope": "out_of_scope",
+        "text": "التوصيل اتأخر ساعتين والأكل وصل بارد",
+        "scope_status": "in_scope_candidate",
+        "pred_intent": "takeaway_query"
+      },
+      {
+        "id": "p06_pair_05_fr",
+        "type": "sentiment_error",
+        "text": "el tawseel et2akhar sa3ten wel akl wesel bared",
+        "processed": "التوسيل اتأخر ساعتين والاكل wesel bared",
+        "expected": "NEGATIVE",
+        "got": "OBJECTIVE"
+      },
+      {
+        "id": "p06_pair_05_fr",
+        "type": "special_false_acceptance",
+        "scope": "out_of_scope",
+        "text": "el tawseel et2akhar sa3ten wel akl wesel bared",
+        "scope_status": "in_scope_candidate",
+        "pred_intent": "takeaway_order"
+      },
+      {
+        "id": "p06_pair_06_ar",
+        "type": "sentiment_error",
+        "text": "الشاشة ألوانها تحفة بس البطارية بتخلص بسرعة",
+        "processed": "الشاشة ألوانها تحفة بس البطارية بتخلص بسرعة",
+        "expected": "MIXED",
+        "got": "POSITIVE"
+      },
+      {
+        "id": "p06_pair_06_ar",
+        "type": "special_false_acceptance",
+        "scope": "out_of_scope",
+        "text": "الشاشة ألوانها تحفة بس البطارية بتخلص بسرعة",
+        "scope_status": "in_scope_candidate",
+        "pred_intent": "iot_hue_lightchange"
+      },
+      {
+        "id": "p06_pair_06_fr",
+        "type": "sentiment_error",
+        "text": "el shasha alwanha to7fa bas el battery betkhalas bsor3a",
+        "processed": "ال shasha alwanha تحفه بس ال battery بتخلص بسرعة",
+        "expected": "MIXED",
+        "got": "POSITIVE"
+      },
+      {
+        "id": "p06_pair_06_fr",
+        "type": "special_false_acceptance",
+        "scope": "out_of_scope",
+        "text": "el shasha alwanha to7fa bas el battery betkhalas bsor3a",
+        "scope_status": "in_scope_candidate",
+        "pred_intent": "play_music"
+      },
+      {
+        "id": "p06_sc_01",
+        "type": "sentiment_error",
+        "text": "الجو وحش النهاردة بس أنا مش بسأل على توقعات الطقس دلوقتي",
+        "processed": "الجو وحش النهاردة بس أنا مش بسأل على توقعات الطقس دلوقتي",
+        "expected": "NEGATIVE",
+        "got": "OBJECTIVE"
+      },
+      {
+        "id": "p06_sc_02",
+        "type": "sentiment_error",
+        "text": "el traffic zift awy el naharda bas msh 3ayez a7gez uber",
+        "processed": "ال traffic zift أوي النهاردة بس مش عايز احجز uber",
+        "expected": "NEGATIVE",
+        "got": "OBJECTIVE"
+      }
+    ]
+  },
+  "cpu_vs_cuda_improved_agreement": {
+    "count": 64,
+    "normalized_text_agreement": 1.0,
+    "sentiment_agreement": 1.0,
+    "intent_agreement": 1.0
+  },
+  "improved_records": [
+    {
+      "id": "p06_ar_01",
+      "stratum": "egyptian_arabic",
+      "text": "فكرني أشتري لبن بكرة بالليل",
+      "normalized_text": "فكرني أشتري لبن بكرة بالليل",
+      "sentiment": "OBJECTIVE",
+      "intent": "calendar_set",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_ar_02",
+      "stratum": "egyptian_arabic",
+      "text": "ضيف التمر والشاي لقائمة السوبرماركت",
+      "normalized_text": "ضيف التمر والشاي لقائمة السوبرماركت",
+      "sentiment": "OBJECTIVE",
+      "intent": "lists_createoradd",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_ar_03",
+      "stratum": "egyptian_arabic_cs",
+      "text": "ابعت الإيميل للتيم على Gmail دلوقتي",
+      "normalized_text": "ابعت الإيميل للتيم على Gmail دلوقتي",
+      "sentiment": "OBJECTIVE",
+      "intent": "email_sendemail",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_ar_04",
+      "stratum": "egyptian_arabic",
+      "text": "شغل بودكاست عن التاريخ المصري",
+      "normalized_text": "شغل بودكاست عن التاريخ المصري",
+      "sentiment": "OBJECTIVE",
+      "intent": "play_podcasts",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_ar_05",
+      "stratum": "egyptian_arabic",
+      "text": "صرف 500 دولار بكام مصري النهاردة",
+      "normalized_text": "صرف 500 دولار بكام مصري النهاردة",
+      "sentiment": "OBJECTIVE",
+      "intent": "qa_currency",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_ar_06",
+      "stratum": "egyptian_arabic",
+      "text": "اطفي نور البلكونة لو سمحت",
+      "normalized_text": "اطفي نور البلكونة لو سمحت",
+      "sentiment": "OBJECTIVE",
+      "intent": "iot_hue_lightoff",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_ar_07",
+      "stratum": "egyptian_arabic",
+      "text": "احجزلي تذكرة قطر لإسكندرية بكرة",
+      "normalized_text": "احجزلي تذكرة قطر لإسكندرية بكرة",
+      "sentiment": "OBJECTIVE",
+      "intent": "transport_ticket",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_ar_08",
+      "stratum": "egyptian_arabic_cs",
+      "text": "الـ update الجديد في التطبيق بطيء بس تصميمه شيك أوي",
+      "normalized_text": "الـ update الجديد في التطبيق بطيء بس تصميمه شيك أوي",
+      "sentiment": "POSITIVE",
+      "intent": "general_quirky",
+      "scope_status": "non_actionable_candidate",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_ar_09",
+      "stratum": "egyptian_arabic",
+      "text": "المواصلات في وسط البلد زحمة جدا ومقرفة النهاردة",
+      "normalized_text": "المواصلات في وسط البلد زحمة جدا ومقرفة النهاردة",
+      "sentiment": "NEGATIVE",
+      "intent": "transport_traffic",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_ar_10",
+      "stratum": "egyptian_arabic",
+      "text": "الجو لطيف النهاردة في المعادي والشمس طالعة",
+      "normalized_text": "الجو لطيف النهاردة في المعادي والشمس طالعة",
+      "sentiment": "POSITIVE",
+      "intent": "weather_query",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_ar_11",
+      "stratum": "egyptian_arabic",
+      "text": "شيكلي على الكالندر بتاعت الأسبوع الجاي",
+      "normalized_text": "شيكلي على الكالندر بتاعت الأسبوع الجاي",
+      "sentiment": "OBJECTIVE",
+      "intent": "calendar_set",
+      "scope_status": "uncertain",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_ar_12",
+      "stratum": "egyptian_arabic",
+      "text": "امسح التذكير بتاع التمرين الساعة خمسة",
+      "normalized_text": "امسح التذكير بتاع التمرين الساعة خمسة",
+      "sentiment": "OBJECTIVE",
+      "intent": "calendar_remove",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_fe_01",
+      "stratum": "franco_english",
+      "text": "zabot el alarm lel meeting el sa3a 8",
+      "normalized_text": "زبوط الـ alarm للـ meeting الساعة 8",
+      "sentiment": "OBJECTIVE",
+      "intent": "alarm_set",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_fe_02",
+      "stratum": "franco_english",
+      "text": "etfa el lights fel bedroom law sama7t",
+      "normalized_text": "اتفى الـ lights في الـ bedroom لو صمحت",
+      "sentiment": "OBJECTIVE",
+      "intent": "iot_hue_lightdim",
+      "scope_status": "uncertain",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_fe_03",
+      "stratum": "franco_english",
+      "text": "e3mel order pizza bel extra cheese mel app",
+      "normalized_text": "أعمل order pizza بالـ extra cheese من الـ app",
+      "sentiment": "OBJECTIVE",
+      "intent": "takeaway_order",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_fe_04",
+      "stratum": "franco_english",
+      "text": "eb3at el report lel manager 3al email delwa2ty",
+      "normalized_text": "ابعت الـ report للـ manager على الـ email دلوقتي",
+      "sentiment": "OBJECTIVE",
+      "intent": "email_sendemail",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_fe_05",
+      "stratum": "franco_english",
+      "text": "e7gezly ride mel office lel airport bel Uber",
+      "normalized_text": "احجزلي ride من الـ office للـ airport بالـ Uber",
+      "sentiment": "OBJECTIVE",
+      "intent": "transport_taxi",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_fe_06",
+      "stratum": "franco_english",
+      "text": "shaghal playlist relax 3al Spotify",
+      "normalized_text": "شغال playlist relax على الـ Spotify",
+      "sentiment": "OBJECTIVE",
+      "intent": "play_music",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_fe_07",
+      "stratum": "franco_english",
+      "text": "7ot el milk wel bread fel shopping list",
+      "normalized_text": "حت الـ milk والبريد في الـ shopping list",
+      "sentiment": "OBJECTIVE",
+      "intent": "play_music",
+      "scope_status": "ambiguous",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_fe_08",
+      "stratum": "franco_english",
+      "text": "def el deadline lel presentation fel calendar",
+      "normalized_text": "ديف الـ deadline للـ presentation في الـ calendar",
+      "sentiment": "OBJECTIVE",
+      "intent": "play_podcasts",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_fe_09",
+      "stratum": "franco_english",
+      "text": "check el results 3al dashboard bokra el sob7",
+      "normalized_text": "check الـ results عالداشبورد بكرة الصبح",
+      "sentiment": "OBJECTIVE",
+      "intent": "play_podcasts",
+      "scope_status": "uncertain",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_fe_10",
+      "stratum": "franco_english",
+      "text": "el meeting etla8a tonight lel Friday",
+      "normalized_text": "الـ meeting اطلغه tonight للـ Friday",
+      "sentiment": "OBJECTIVE",
+      "intent": "iot_hue_lightdim",
+      "scope_status": "ambiguous",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_fe_11",
+      "stratum": "franco_english",
+      "text": "khaly el display brightness 50%",
+      "normalized_text": "خلى الـ display brightness 50%",
+      "sentiment": "OBJECTIVE",
+      "intent": "iot_hue_lightdim",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_fe_12",
+      "stratum": "franco_english",
+      "text": "el coffee shop da gamed bas el prices ghalya",
+      "normalized_text": "الـ coffee shop ده جامد بس الـ prices غالية",
+      "sentiment": "OBJECTIVE",
+      "intent": "iot_coffee",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_fe_13",
+      "stratum": "franco_english",
+      "text": "el app bta3 el bank sha8al kwayes fel iPhone",
+      "normalized_text": "الـ app بتاع الـ bank شغال كويس في الـ iPhone",
+      "sentiment": "POSITIVE",
+      "intent": "iot_wemo_on",
+      "scope_status": "ambiguous",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_fe_14",
+      "stratum": "franco_english",
+      "text": "fe delay kbeer fel flight w el service saye2a awy",
+      "normalized_text": "في delay كبير في الـ flight و الـ service سيئة أوي",
+      "sentiment": "NEGATIVE",
+      "intent": "play_music",
+      "scope_status": "ambiguous",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_fe_15",
+      "stratum": "pure_franco",
+      "text": "sa7eeny badry bokra 3ashan 3andy emte7an",
+      "normalized_text": "صحيني بدرى بكرة عشان عندي امتحان",
+      "sentiment": "OBJECTIVE",
+      "intent": "alarm_set",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_fe_16",
+      "stratum": "pure_franco",
+      "text": "elly by7sal fel sharika da 7aga teza3al bgd",
+      "normalized_text": "اللي بيحصل في الشريكة ده حاجة تزعل بجد",
+      "sentiment": "NEGATIVE",
+      "intent": "news_query",
+      "scope_status": "uncertain",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_en_01",
+      "stratum": "pure_english",
+      "text": "We scheduled the product review meeting for Friday tonight.",
+      "normalized_text": "We scheduled the product review meeting for Friday tonight.",
+      "sentiment": "OBJECTIVE",
+      "intent": "play_podcasts",
+      "scope_status": "possible_out_of_scope",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_en_02",
+      "stratum": "pure_english",
+      "text": "Coffee prices showed a slight delay in quarterly results.",
+      "normalized_text": "Coffee prices showed a slight delay in quarterly results.",
+      "sentiment": "OBJECTIVE",
+      "intent": "iot_coffee",
+      "scope_status": "possible_out_of_scope",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_en_03",
+      "stratum": "english_structured",
+      "text": "Please check https://portal.masrinlp.edu/docs?v=2 or mail admin@masrinlp.org",
+      "normalized_text": "Please check https://portal.masrinlp.edu/docs?v=2 or mail admin@masrinlp.org",
+      "sentiment": "OBJECTIVE",
+      "intent": "email_sendemail",
+      "scope_status": "possible_out_of_scope",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_en_04",
+      "stratum": "english_structured",
+      "text": "@karim_dev updated #MasriNLP with 14 new unit tests today!",
+      "normalized_text": "@karim_dev updated #MasriNLP with 14 new unit tests today!",
+      "sentiment": "OBJECTIVE",
+      "intent": "play_podcasts",
+      "scope_status": "possible_out_of_scope",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_en_05",
+      "stratum": "pure_english",
+      "text": "Turn off the living room lights and turn down the volume",
+      "normalized_text": "Turn off the living room lights and turn down the volume",
+      "sentiment": "OBJECTIVE",
+      "intent": "iot_hue_lightdim",
+      "scope_status": "possible_out_of_scope",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_en_06",
+      "stratum": "pure_english",
+      "text": "What is the weather forecast for Cairo on Saturday morning?",
+      "normalized_text": "What is the weather forecast for Cairo on Saturday morning?",
+      "sentiment": "OBJECTIVE",
+      "intent": "play_audiobook",
+      "scope_status": "possible_out_of_scope",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_en_07",
+      "stratum": "pure_english",
+      "text": "I love how fast this dashboard loads my project data",
+      "normalized_text": "I love how fast this dashboard loads my project data",
+      "sentiment": "OBJECTIVE",
+      "intent": "play_audiobook",
+      "scope_status": "possible_out_of_scope",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_en_08",
+      "stratum": "pure_english",
+      "text": "This battery drains way too fast after the latest patch",
+      "normalized_text": "This battery drains way too fast after the latest patch",
+      "sentiment": "OBJECTIVE",
+      "intent": "play_audiobook",
+      "scope_status": "possible_out_of_scope",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_nfd_01",
+      "stratum": "unicode_nfd_offset",
+      "text": "Café review: el service momtaza @nada!",
+      "normalized_text": "Café review: الـ service ممتازه @nada!",
+      "sentiment": "POSITIVE",
+      "intent": "general_quirky",
+      "scope_status": "non_actionable_candidate",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_nfd_02",
+      "stratum": "unicode_nfd_offset",
+      "text": "Résumé el project fel email please",
+      "normalized_text": "Résumé الـ project في الـ email please",
+      "sentiment": "OBJECTIVE",
+      "intent": "email_query",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_nfd_03",
+      "stratum": "unicode_nfd_offset",
+      "text": "أنا مبسوط جداً بـ update الـ UI",
+      "normalized_text": "أنا مبسوط جداً بـ update الـ UI",
+      "sentiment": "POSITIVE",
+      "intent": "iot_wemo_on",
+      "scope_status": "ambiguous",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_nfd_04",
+      "stratum": "unicode_nfd_offset",
+      "text": "naïve test bta3 el server msh sha8al",
+      "normalized_text": "naïve test بتاع الـ server مش شغال",
+      "sentiment": "OBJECTIVE",
+      "intent": "iot_wemo_on",
+      "scope_status": "ambiguous",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_pair_01_ar",
+      "stratum": "parallel_pair",
+      "text": "الجو بكرة في إسكندرية هيكون ساقعة ولا حر؟",
+      "normalized_text": "الجو بكرة في إسكندرية هيكون ساقعة ولا حر؟",
+      "sentiment": "OBJECTIVE",
+      "intent": "weather_query",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_pair_01_fr",
+      "stratum": "parallel_pair",
+      "text": "el gaw bokra fe alex haykoon sa23a wala 7ar?",
+      "normalized_text": "الجو بكرة في alex haykoon سائعة ولا حار?",
+      "sentiment": "OBJECTIVE",
+      "intent": "weather_query",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_pair_02_ar",
+      "stratum": "parallel_pair",
+      "text": "علي صوت الراديو شوية مش سامع حاجة",
+      "normalized_text": "علي صوت الراديو شوية مش سامع حاجة",
+      "sentiment": "OBJECTIVE",
+      "intent": "audio_volume_down",
+      "scope_status": "ambiguous",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_pair_02_fr",
+      "stratum": "parallel_pair",
+      "text": "3aly sot el radio shwaya msh same3 7aga",
+      "normalized_text": "عالى صوت الـ radio شوية مش سامع حاجة",
+      "sentiment": "OBJECTIVE",
+      "intent": "audio_volume_up",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_pair_03_ar",
+      "stratum": "parallel_pair",
+      "text": "اليورو عامل كام جنيه مصري النهاردة؟",
+      "normalized_text": "اليورو عامل كام جنيه مصري النهاردة؟",
+      "sentiment": "OBJECTIVE",
+      "intent": "qa_currency",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_pair_03_fr",
+      "stratum": "parallel_pair",
+      "text": "el euro 3amel kam geneh masry el naharda?",
+      "normalized_text": "الـ euro عامل kam geneh مصري النهاردة?",
+      "sentiment": "OBJECTIVE",
+      "intent": "qa_factoid",
+      "scope_status": "uncertain",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_pair_04_ar",
+      "stratum": "parallel_pair",
+      "text": "الكورس ده مفيد أوي والشرح واضح ومرتب",
+      "normalized_text": "الكورس ده مفيد أوي والشرح واضح ومرتب",
+      "sentiment": "POSITIVE",
+      "intent": "general_quirky",
+      "scope_status": "non_actionable_candidate",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_pair_04_fr",
+      "stratum": "parallel_pair",
+      "text": "el course da mofeed awy wel shar7 wade7 w moratab",
+      "normalized_text": "الـ course ده مفيد أوي والشرح واضح ومرتب",
+      "sentiment": "POSITIVE",
+      "intent": "general_quirky",
+      "scope_status": "non_actionable_candidate",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_pair_05_ar",
+      "stratum": "parallel_pair",
+      "text": "التوصيل اتأخر ساعتين والأكل وصل بارد",
+      "normalized_text": "التوصيل اتأخر ساعتين والأكل وصل بارد",
+      "sentiment": "OBJECTIVE",
+      "intent": "takeaway_query",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_pair_05_fr",
+      "stratum": "parallel_pair",
+      "text": "el tawseel et2akhar sa3ten wel akl wesel bared",
+      "normalized_text": "التوسيل اتأخر ساعتين والاكل wesel bared",
+      "sentiment": "OBJECTIVE",
+      "intent": "takeaway_order",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_pair_06_ar",
+      "stratum": "parallel_pair",
+      "text": "الشاشة ألوانها تحفة بس البطارية بتخلص بسرعة",
+      "normalized_text": "الشاشة ألوانها تحفة بس البطارية بتخلص بسرعة",
+      "sentiment": "POSITIVE",
+      "intent": "iot_hue_lightchange",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_pair_06_fr",
+      "stratum": "parallel_pair",
+      "text": "el shasha alwanha to7fa bas el battery betkhalas bsor3a",
+      "normalized_text": "ال shasha alwanha تحفه بس الـ battery بتخلص بسرعة",
+      "sentiment": "POSITIVE",
+      "intent": "play_music",
+      "scope_status": "in_scope_candidate",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_sc_01",
+      "stratum": "negated_non_action",
+      "text": "الجو وحش النهاردة بس أنا مش بسأل على توقعات الطقس دلوقتي",
+      "normalized_text": "الجو وحش النهاردة بس أنا مش بسأل على توقعات الطقس دلوقتي",
+      "sentiment": "OBJECTIVE",
+      "intent": "weather_query",
+      "scope_status": "non_actionable_candidate",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_sc_02",
+      "stratum": "negated_non_action",
+      "text": "el traffic zift awy el naharda bas msh 3ayez a7gez uber",
+      "normalized_text": "الـ traffic zift أوي النهاردة بس مش عايز احجز uber",
+      "sentiment": "OBJECTIVE",
+      "intent": "transport_taxi",
+      "scope_status": "non_actionable_candidate",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_sc_03",
+      "stratum": "casual_chitchat",
+      "text": "الحمد لله يا صاحبي يوم طويل وعدى على خير",
+      "normalized_text": "الحمد لله يا صاحبي يوم طويل وعدى على خير",
+      "sentiment": "POSITIVE",
+      "intent": "general_quirky",
+      "scope_status": "non_actionable_candidate",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_sc_04",
+      "stratum": "casual_chitchat",
+      "text": "ezayak ya sa7by wa7ashteny gedan",
+      "normalized_text": "ازيك يا صحبي وحشتني جدا",
+      "sentiment": "POSITIVE",
+      "intent": "general_quirky",
+      "scope_status": "non_actionable_candidate",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_sc_05",
+      "stratum": "out_of_scope",
+      "text": "ana 3ayza a8ayar el password bta3y delwa2ty",
+      "normalized_text": "أنا عايزة أغير الـ password بتاعي دلوقتي",
+      "sentiment": "OBJECTIVE",
+      "intent": "email_addcontact",
+      "scope_status": "possible_out_of_scope",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_sc_06",
+      "stratum": "out_of_scope",
+      "text": "ممكن تقولي جرعة دواء الضغط المناسبة كام ملي؟",
+      "normalized_text": "ممكن تقولي جرعة دواء الضغط المناسبة كام ملي؟",
+      "sentiment": "OBJECTIVE",
+      "intent": "general_quirky",
+      "scope_status": "possible_out_of_scope",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_sc_07",
+      "stratum": "out_of_scope",
+      "text": "عايز أحول 2000 جنيه من حسابي البنكي لكريدت كارد تاني",
+      "normalized_text": "عايز أحول 2000 جنيه من حسابي البنكي لكريدت كارد تاني",
+      "sentiment": "OBJECTIVE",
+      "intent": "email_sendemail",
+      "scope_status": "possible_out_of_scope",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_sc_08",
+      "stratum": "out_of_scope",
+      "text": "ممكن تكتبلي كود python يحل مشكلة KeyError في pandas؟",
+      "normalized_text": "ممكن تكتبلي كود python يحل مشكلة KeyError في pandas؟",
+      "sentiment": "OBJECTIVE",
+      "intent": "social_post",
+      "scope_status": "possible_out_of_scope",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_sc_09",
+      "stratum": "multi_intent",
+      "text": "صحيني الساعة سبعة الصبح وطفي النور بتاع الصالة",
+      "normalized_text": "صحيني الساعة سبعة الصبح وطفي النور بتاع الصالة",
+      "sentiment": "OBJECTIVE",
+      "intent": "iot_hue_lightoff",
+      "scope_status": "possible_multi_intent",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_sc_10",
+      "stratum": "multi_intent",
+      "text": "sa7eeny el sa3a 8 w shaghal spotify please",
+      "normalized_text": "صحيني الساعة 8 وشغال spotify please",
+      "sentiment": "OBJECTIVE",
+      "intent": "alarm_set",
+      "scope_status": "possible_multi_intent",
+      "is_actionable": true,
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_sc_11",
+      "stratum": "ambiguous",
+      "text": "tab",
+      "normalized_text": "tab",
+      "sentiment": "OBJECTIVE",
+      "intent": "play_music",
+      "scope_status": "ambiguous",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    },
+    {
+      "id": "p06_sc_12",
+      "stratum": "ambiguous",
+      "text": "بكرة",
+      "normalized_text": "بكرة",
+      "sentiment": "OBJECTIVE",
+      "intent": "calendar_query",
+      "scope_status": "ambiguous",
+      "is_actionable": false,
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      }
+    }
+  ]
+}

@@ -1,0 +1,728 @@
+{
+  "generatedUtc": "2026-12-12T19:11:11Z",
+  "datasetAudit": {
+    "totalLockedTestSamples": 5771,
+    "translitTestCount": 1800,
+    "translitMinWords": 44,
+    "translitMedianWords": 73.0,
+    "translitMedianRefChars": 331.0,
+    "translitLatinRefCount": 262,
+    "translitZeroLeakage": true,
+    "sentimentTestCount": 997,
+    "sentimentClassDist": {
+      "POSITIVE": 79,
+      "NEGATIVE": 168,
+      "MIXED": 83,
+      "OBJECTIVE": 667
+    },
+    "sentimentZeroLeakage": true,
+    "intentTestCount": 2974,
+    "intentSupportedClasses": 59,
+    "intentMissingTestClass": [
+      "cooking_query"
+    ],
+    "intentUnseenCleanCount": 2690,
+    "intentOverlapCount": 284
+  },
+  "transliterationTest": [
+    {
+      "key": "rule_based",
+      "label": "Rule-Based Baseline",
+      "cerPct": 36.46,
+      "cerCi": [
+        36.25,
+        36.68
+      ],
+      "werPct": 99.39,
+      "exactMatchPct": 0.0,
+      "eosRatePct": null,
+      "lengthRatio": 1.1934,
+      "latencyMs": 0.59
+    },
+    {
+      "key": "seq2seq_lstm",
+      "label": "Seq2Seq BiLSTM + Attention",
+      "cerPct": 94.01,
+      "cerCi": [
+        89.41,
+        98.53
+      ],
+      "werPct": 125.44,
+      "exactMatchPct": 0.0,
+      "eosRatePct": 69.5,
+      "lengthRatio": 1.6337,
+      "latencyMs": 19.14
+    },
+    {
+      "key": "byt5_short_pilot",
+      "label": "ByT5-small Pilot (Single Pass)",
+      "cerPct": 68.06,
+      "cerCi": [
+        67.63,
+        68.49
+      ],
+      "werPct": 82.55,
+      "exactMatchPct": 0.0,
+      "eosRatePct": 85.61,
+      "lengthRatio": 0.3817,
+      "latencyMs": 222.66
+    },
+    {
+      "key": "byt5_short_expanded_selected",
+      "label": "ByT5-small Expanded (Single Pass, max=320)",
+      "cerPct": 56.14,
+      "cerCi": [
+        55.68,
+        56.57
+      ],
+      "werPct": 70.07,
+      "exactMatchPct": 0.0,
+      "eosRatePct": 39.22,
+      "lengthRatio": 0.4834,
+      "latencyMs": 227.31
+    },
+    {
+      "key": "enhanced_pipeline_v2_code_switched_raw_norm",
+      "label": "Enhanced Pipeline v2 (CS Output, Chunked)",
+      "cerPct": 29.63,
+      "cerCi": [
+        29.14,
+        30.17
+      ],
+      "werPct": 52.19,
+      "exactMatchPct": 0.0,
+      "eosRatePct": null,
+      "lengthRatio": 1.0414,
+      "latencyMs": 1258.09
+    },
+    {
+      "key": "enhanced_pipeline_v2_normalized",
+      "label": "Enhanced Pipeline v2 (Final Display Norm)",
+      "cerPct": 30.5,
+      "cerCi": [
+        30.01,
+        31.02
+      ],
+      "werPct": 55.99,
+      "exactMatchPct": 0.0,
+      "eosRatePct": null,
+      "lengthRatio": 1.039,
+      "latencyMs": 1258.09
+    }
+  ],
+  "sentimentTest": [
+    {
+      "key": "majority_baseline",
+      "label": "Majority Baseline",
+      "accuracyPct": 66.9,
+      "accuracyCi": [
+        63.92,
+        69.75
+      ],
+      "balancedAccPct": 25.0,
+      "macroF1Pct": 20.04,
+      "weightedF1Pct": 53.63,
+      "mixedF1Pct": 0.0,
+      "ece": 0.330993
+    },
+    {
+      "key": "naive_bayes",
+      "label": "Multinomial Naive Bayes",
+      "accuracyPct": 59.28,
+      "accuracyCi": [
+        56.2,
+        62.29
+      ],
+      "balancedAccPct": 46.21,
+      "macroF1Pct": 43.55,
+      "weightedF1Pct": 61.29,
+      "mixedF1Pct": 23.47,
+      "ece": 0.208183
+    },
+    {
+      "key": "logistic_regression",
+      "label": "Logistic Regression (Selected Classical)",
+      "accuracyPct": 59.68,
+      "accuracyCi": [
+        56.6,
+        62.68
+      ],
+      "balancedAccPct": 45.74,
+      "macroF1Pct": 43.47,
+      "weightedF1Pct": 61.59,
+      "mixedF1Pct": 20.41,
+      "ece": 0.102866
+    },
+    {
+      "key": "linear_svm",
+      "label": "Linear SVM",
+      "accuracyPct": 68.3,
+      "accuracyCi": [
+        65.35,
+        71.12
+      ],
+      "balancedAccPct": 43.65,
+      "macroF1Pct": 45.42,
+      "weightedF1Pct": 66.46,
+      "mixedF1Pct": 20.9,
+      "ece": null
+    },
+    {
+      "key": "exp_a_standard_ce",
+      "label": "AraBERTv02-Twitter (Standard CE)",
+      "accuracyPct": 73.42,
+      "accuracyCi": [
+        70.59,
+        76.07
+      ],
+      "balancedAccPct": 59.94,
+      "macroF1Pct": 59.53,
+      "weightedF1Pct": 73.33,
+      "mixedF1Pct": 40.0,
+      "ece": 0.132085
+    },
+    {
+      "key": "exp_b_weighted_ce_selected",
+      "label": "AraBERTv02-Twitter (Weighted CE, Selected)",
+      "accuracyPct": 72.12,
+      "accuracyCi": [
+        69.25,
+        74.81
+      ],
+      "balancedAccPct": 60.48,
+      "macroF1Pct": 58.51,
+      "weightedF1Pct": 72.44,
+      "mixedF1Pct": 40.0,
+      "ece": 0.049537
+    }
+  ],
+  "sentimentTestPerClassExpB": [
+    {
+      "label": "POSITIVE",
+      "support": 79,
+      "precisionPct": 42.15,
+      "recallPct": 64.56,
+      "f1Pct": 51.0
+    },
+    {
+      "label": "NEGATIVE",
+      "support": 168,
+      "precisionPct": 62.89,
+      "recallPct": 59.52,
+      "f1Pct": 61.16
+    },
+    {
+      "label": "MIXED",
+      "support": 83,
+      "precisionPct": 43.06,
+      "recallPct": 37.35,
+      "f1Pct": 40.0
+    },
+    {
+      "label": "OBJECTIVE",
+      "support": 667,
+      "precisionPct": 83.26,
+      "recallPct": 80.51,
+      "f1Pct": 81.86
+    }
+  ],
+  "sentimentTestConfusionMatrices": {
+    "exp_b": [
+      [
+        51,
+        1,
+        2,
+        25
+      ],
+      [
+        5,
+        100,
+        13,
+        50
+      ],
+      [
+        8,
+        11,
+        31,
+        33
+      ],
+      [
+        57,
+        47,
+        26,
+        537
+      ]
+    ],
+    "exp_a": [
+      [
+        46,
+        1,
+        2,
+        30
+      ],
+      [
+        5,
+        108,
+        8,
+        47
+      ],
+      [
+        3,
+        18,
+        29,
+        33
+      ],
+      [
+        37,
+        58,
+        23,
+        549
+      ]
+    ],
+    "logistic_regression": [
+      [
+        34,
+        8,
+        6,
+        31
+      ],
+      [
+        7,
+        78,
+        26,
+        57
+      ],
+      [
+        8,
+        32,
+        20,
+        23
+      ],
+      [
+        55,
+        88,
+        61,
+        463
+      ]
+    ]
+  },
+  "sentimentReliability": {
+    "coveragePct": 88.97,
+    "uncertainPct": 11.03,
+    "fullAccPct": 72.12,
+    "acceptedAccPct": 76.1,
+    "acceptedIncorrect": 212,
+    "rejectedCorrect": 44,
+    "mixedRejectionPct": 27.71,
+    "oofTempAccPct": 76.59,
+    "oofTempCovPct": 88.26,
+    "riskCurve": [
+      {
+        "threshold": "0.00/0.00",
+        "coveragePct": 100.0,
+        "acceptedAccPct": 72.12,
+        "mixedRejPct": 0.0
+      },
+      {
+        "threshold": "0.45/0.10",
+        "coveragePct": 92.88,
+        "acceptedAccPct": 74.62,
+        "mixedRejPct": 15.66
+      },
+      {
+        "threshold": "0.50/0.12",
+        "coveragePct": 88.97,
+        "acceptedAccPct": 76.1,
+        "mixedRejPct": 27.71
+      },
+      {
+        "threshold": "0.55/0.15",
+        "coveragePct": 84.85,
+        "acceptedAccPct": 77.54,
+        "mixedRejPct": 36.14
+      },
+      {
+        "threshold": "0.60/0.20",
+        "coveragePct": 78.44,
+        "acceptedAccPct": 79.03,
+        "mixedRejPct": 50.6
+      },
+      {
+        "threshold": "0.70/0.30",
+        "coveragePct": 68.0,
+        "acceptedAccPct": 82.15,
+        "mixedRejPct": 60.24
+      },
+      {
+        "threshold": "0.80/0.50",
+        "coveragePct": 52.36,
+        "acceptedAccPct": 85.82,
+        "mixedRejPct": 77.11
+      }
+    ]
+  },
+  "intentTest": [
+    {
+      "key": "majority_baseline",
+      "label": "Majority Baseline",
+      "top1AllPct": 7.03,
+      "top1UnseenPct": 7.51,
+      "top3AllPct": 11.16,
+      "macroF1All59Pct": 0.22,
+      "macroF1All60Pct": 0.22,
+      "macroF1Unseen59Pct": 0.24,
+      "weightedF1Pct": 0.92
+    },
+    {
+      "key": "naive_bayes",
+      "label": "Multinomial Naive Bayes",
+      "top1AllPct": 77.14,
+      "top1UnseenPct": 76.17,
+      "top3AllPct": 91.12,
+      "macroF1All59Pct": 69.68,
+      "macroF1All60Pct": 68.52,
+      "macroF1Unseen59Pct": 67.5,
+      "weightedF1Pct": 76.42
+    },
+    {
+      "key": "logistic_regression_selected_classical",
+      "label": "Logistic Regression (Selected Classical)",
+      "top1AllPct": 78.04,
+      "top1UnseenPct": 77.03,
+      "top3AllPct": 91.43,
+      "macroF1All59Pct": 75.03,
+      "macroF1All60Pct": 73.78,
+      "macroF1Unseen59Pct": 73.17,
+      "weightedF1Pct": 78.38
+    },
+    {
+      "key": "linear_svm",
+      "label": "Linear SVM",
+      "top1AllPct": 79.15,
+      "top1UnseenPct": 78.22,
+      "top3AllPct": 90.45,
+      "macroF1All59Pct": 75.07,
+      "macroF1All60Pct": 73.82,
+      "macroF1Unseen59Pct": 73.13,
+      "weightedF1Pct": 78.91
+    },
+    {
+      "key": "arabert_intent_selected",
+      "label": "AraBERTv02-Twitter Intent (Selected)",
+      "top1AllPct": 82.55,
+      "top1UnseenPct": 82.08,
+      "top3AllPct": 94.05,
+      "macroF1All59Pct": 77.34,
+      "macroF1All60Pct": 76.05,
+      "macroF1Unseen59Pct": 75.97,
+      "weightedF1Pct": 82.43
+    }
+  ],
+  "intentCoverageAndScope": {
+    "coveragePct": 92.3,
+    "acceptedAccPct": 86.7,
+    "lowConfPct": 6.39,
+    "ambiguousPct": 1.31,
+    "scopeDistribution": {
+      "ambiguous": 435,
+      "in_scope_candidate": 2379,
+      "non_actionable_candidate": 117,
+      "possible_out_of_scope": 1,
+      "uncertain": 42
+    },
+    "topConfusedPairs": [
+      {
+        "gold": "calendar_set",
+        "predicted": "calendar_query",
+        "count": 21
+      },
+      {
+        "gold": "transport_ticket",
+        "predicted": "transport_query",
+        "count": 18
+      },
+      {
+        "gold": "general_quirky",
+        "predicted": "qa_factoid",
+        "count": 13
+      },
+      {
+        "gold": "calendar_set",
+        "predicted": "alarm_set",
+        "count": 11
+      },
+      {
+        "gold": "general_quirky",
+        "predicted": "calendar_query",
+        "count": 9
+      },
+      {
+        "gold": "general_quirky",
+        "predicted": "news_query",
+        "count": 9
+      },
+      {
+        "gold": "calendar_remove",
+        "predicted": "calendar_set",
+        "count": 8
+      },
+      {
+        "gold": "play_music",
+        "predicted": "music_likeness",
+        "count": 8
+      },
+      {
+        "gold": "play_music",
+        "predicted": "music_query",
+        "count": 8
+      },
+      {
+        "gold": "transport_query",
+        "predicted": "transport_traffic",
+        "count": 8
+      },
+      {
+        "gold": "calendar_query",
+        "predicted": "calendar_set",
+        "count": 7
+      },
+      {
+        "gold": "calendar_remove",
+        "predicted": "calendar_query",
+        "count": 7
+      }
+    ],
+    "scenarioTopBottom": [
+      {
+        "scenario": "weather",
+        "support": 156,
+        "top1Pct": 96.15,
+        "weightedF1Pct": 98.04
+      },
+      {
+        "scenario": "alarm",
+        "support": 96,
+        "top1Pct": 94.79,
+        "weightedF1Pct": 96.76
+      },
+      {
+        "scenario": "email",
+        "support": 271,
+        "top1Pct": 92.25,
+        "weightedF1Pct": 93.42
+      },
+      {
+        "scenario": "social",
+        "support": 106,
+        "top1Pct": 91.51,
+        "weightedF1Pct": 95.56
+      },
+      {
+        "scenario": "cooking",
+        "support": 72,
+        "top1Pct": 88.89,
+        "weightedF1Pct": 94.12
+      },
+      {
+        "scenario": "news",
+        "support": 124,
+        "top1Pct": 88.71,
+        "weightedF1Pct": 94.02
+      },
+      {
+        "scenario": "datetime",
+        "support": 103,
+        "top1Pct": 88.35,
+        "weightedF1Pct": 92.02
+      },
+      {
+        "scenario": "recommendation",
+        "support": 94,
+        "top1Pct": 88.3,
+        "weightedF1Pct": 91.16
+      },
+      {
+        "scenario": "qa",
+        "support": 288,
+        "top1Pct": 87.85,
+        "weightedF1Pct": 92.42
+      },
+      {
+        "scenario": "iot",
+        "support": 220,
+        "top1Pct": 86.82,
+        "weightedF1Pct": 88.13
+      },
+      {
+        "scenario": "lists",
+        "support": 142,
+        "top1Pct": 86.62,
+        "weightedF1Pct": 91.77
+      },
+      {
+        "scenario": "audio",
+        "support": 62,
+        "top1Pct": 85.48,
+        "weightedF1Pct": 88.52
+      },
+      {
+        "scenario": "play",
+        "support": 387,
+        "top1Pct": 80.36,
+        "weightedF1Pct": 84.78
+      },
+      {
+        "scenario": "calendar",
+        "support": 402,
+        "top1Pct": 78.61,
+        "weightedF1Pct": 82.72
+      },
+      {
+        "scenario": "takeaway",
+        "support": 57,
+        "top1Pct": 64.91,
+        "weightedF1Pct": 71.23
+      },
+      {
+        "scenario": "transport",
+        "support": 124,
+        "top1Pct": 64.52,
+        "weightedF1Pct": 67.36
+      },
+      {
+        "scenario": "music",
+        "support": 81,
+        "top1Pct": 62.96,
+        "weightedF1Pct": 69.29
+      },
+      {
+        "scenario": "general",
+        "support": 189,
+        "top1Pct": 55.03,
+        "weightedF1Pct": 69.55
+      }
+    ]
+  },
+  "engineAndPerf": {
+    "challenge24": {
+      "num_items": 24,
+      "language_detection_accuracy": 0.583333,
+      "protected_token_preservation_rate": 1.0,
+      "sentiment_accuracy": 0.869565,
+      "intent_actionable_subset_accuracy": 1.0,
+      "actionability_accuracy": 0.652174,
+      "scope_group_accuracy": 0.695652,
+      "oracle_propagation_summary": {
+        "num_paired_cases": 9,
+        "sentiment_pipeline_matches_oracle": 9,
+        "intent_pipeline_matches_oracle": 8
+      }
+    },
+    "cuda": {
+      "device": "cuda",
+      "engine_shell_init_ms": 0.22,
+      "cold_arabic_with_arabert_load_ms": 3622.39,
+      "cold_franco_with_byt5_load_ms": 883.94,
+      "warm_arabic_no_byt5_ms": {
+        "count": 10,
+        "mean": 11.42,
+        "median": 11.33,
+        "p95": 12.18,
+        "min": 10.45,
+        "max": 12.74
+      },
+      "warm_franco_cs_default_no_raw_ms": {
+        "count": 10,
+        "mean": 177.66,
+        "median": 146.85,
+        "p95": 287.34,
+        "min": 69.34,
+        "max": 302.77
+      },
+      "warm_franco_cs_optin_with_raw_ms": {
+        "count": 10,
+        "mean": 361.45,
+        "median": 390.18,
+        "p95": 431.07,
+        "min": 273.44,
+        "max": 454.77
+      },
+      "combined_warm_20_requests_ms": {
+        "count": 20,
+        "mean": 94.54,
+        "median": 41.04,
+        "p95": 287.34,
+        "min": 10.45,
+        "max": 302.77
+      },
+      "raw_diagnostic_overhead_mean_ms": 183.8,
+      "concurrent_8req_4workers_wall_ms": 803.55,
+      "concurrent_all_ok": true,
+      "model_load_counts": {
+        "pipeline_legacy": 0,
+        "pipeline_improved": 1,
+        "sentiment": 1,
+        "intent": 1
+      },
+      "fallback_count": 0,
+      "peak_process_rss_mib": 5356.71,
+      "process_rss_mib": 4217.66,
+      "peak_cuda_allocated_mib": 2232.92,
+      "peak_cuda_reserved_mib": 2400.0
+    },
+    "cpu": {
+      "device": "cpu",
+      "engine_shell_init_ms": 0.39,
+      "cold_arabic_with_arabert_load_ms": 1538.21,
+      "cold_franco_with_byt5_load_ms": 1569.72,
+      "warm_arabic_no_byt5_ms": {
+        "count": 10,
+        "mean": 53.8,
+        "median": 54.07,
+        "p95": 54.67,
+        "min": 51.4,
+        "max": 56.65
+      },
+      "warm_franco_cs_default_no_raw_ms": {
+        "count": 10,
+        "mean": 754.91,
+        "median": 872.38,
+        "p95": 1017.64,
+        "min": 306.43,
+        "max": 1018.3
+      },
+      "warm_franco_cs_optin_with_raw_ms": {
+        "count": 10,
+        "mean": 1360.75,
+        "median": 1447.47,
+        "p95": 1717.28,
+        "min": 932.54,
+        "max": 1749.62
+      },
+      "combined_warm_20_requests_ms": {
+        "count": 20,
+        "mean": 404.36,
+        "median": 181.54,
+        "p95": 1017.64,
+        "min": 51.4,
+        "max": 1018.3
+      },
+      "raw_diagnostic_overhead_mean_ms": 605.84,
+      "concurrent_8req_4workers_wall_ms": 2448.74,
+      "concurrent_all_ok": true,
+      "model_load_counts": {
+        "pipeline_legacy": 0,
+        "pipeline_improved": 1,
+        "sentiment": 1,
+        "intent": 1
+      },
+      "fallback_count": 0,
+      "peak_process_rss_mib": 6095.34,
+      "process_rss_mib": 6092.3,
+      "peak_cuda_allocated_mib": 0.0,
+      "peak_cuda_reserved_mib": 0.0
+    },
+    "gpuName": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "totalVramMib": 6143.5
+  }
+}

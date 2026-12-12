@@ -1,0 +1,43 @@
+{
+  "rule_based": {
+    "CER": 0.35862306368330465,
+    "WER": 0.9171637744034707,
+    "Exact_Match": 0.004728132387706856,
+    "Samples": 1692
+  },
+  "pilot": {
+    "CER": 0.17743201376936316,
+    "WER": 0.4941702819956616,
+    "Exact_Match": 0.03309692671394799,
+    "Samples": 1692,
+    "EOS_count": 1674,
+    "EOS_rate": 0.9893617021276596
+  },
+  "selected": {
+    "CER": 0.09489845094664372,
+    "WER": 0.37133947939262474,
+    "Exact_Match": 0.09810874704491726,
+    "Samples": 1692,
+    "EOS_count": 1691,
+    "EOS_rate": 0.9994089834515366
+  },
+  "selected_development": {
+    "epoch": 2,
+    "updates": 6206,
+    "train_loss": 0.15723771895088381,
+    "CER": 0.09001297016861219,
+    "WER": 0.36757693974859124,
+    "Exact_Match": 0.08984375,
+    "Samples": 256,
+    "EOS_count": 256,
+    "EOS_rate": 1.0
+  },
+  "selected_checkpoint": "/content/drive/MyDrive/MasriNLP/models/byt5_short_expanded_v1/best_step_6206_10787f62",
+  "train_samples": 12412,
+  "validation_samples": 1692,
+  "audit_reviewed": 40,
+  "audit_excluded": 2,
+  "test_loaded": false,
+  "improved_over_pilot_full_validation": true,
+  "data_quality": "heuristic_candidates_with_small_manual_audit"
+}

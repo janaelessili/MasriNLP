@@ -1,0 +1,4635 @@
+{
+  "benchmark_name": "masrinlp_phase03_dev_benchmark_v1",
+  "provenance": "manually_authored_dev_only",
+  "benchmark_sha256": "5267c2829e50f9e237bd6ced0c1cd29556f81eb3c797d6e973c3a275579e004d",
+  "locked_test_split_accessed": false,
+  "torch_version": "2.5.1+cu121",
+  "cuda_available": true,
+  "primary_scored_device": "cuda",
+  "cpu_cuda_exact_agreement": true,
+  "device_runs": {
+    "cpu": {
+      "device": "cpu",
+      "load_time_s": 1.107,
+      "warmup_ms": 858.82,
+      "all_items_latency_ms": {
+        "count": 92,
+        "mean": 336.14,
+        "median": 319.98,
+        "p95": 790.04,
+        "min": 0.06,
+        "max": 2667.13
+      },
+      "model_invoked_latency_ms": {
+        "count": 58,
+        "mean": 533.1,
+        "median": 468.26
+      },
+      "model_skipped_latency_ms": {
+        "count": 34,
+        "mean": 0.15
+      },
+      "gpu_memory": null,
+      "placeholder_probes": []
+    },
+    "cuda": {
+      "device": "cuda",
+      "load_time_s": 1.366,
+      "warmup_ms": 1252.77,
+      "all_items_latency_ms": {
+        "count": 92,
+        "mean": 97.15,
+        "median": 82.87,
+        "p95": 269.92,
+        "min": 0.05,
+        "max": 735.64
+      },
+      "model_invoked_latency_ms": {
+        "count": 58,
+        "mean": 154.04,
+        "median": 128.43
+      },
+      "model_skipped_latency_ms": {
+        "count": 34,
+        "mean": 0.12
+      },
+      "gpu_memory": {
+        "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "total_vram_mib": 6143.5,
+        "free_vram_mib": 2941.0,
+        "peak_allocated_mib": 1208.05,
+        "peak_reserved_mib": 1336.0
+      },
+      "placeholder_probes": [
+        {
+          "probe_input": "el __ENG_0__ msh sha8al",
+          "raw_byt5_output": "ال__ENG_0__ مش شغال",
+          "preserved_placeholder": true
+        },
+        {
+          "probe_input": "3ayza a3ml <PH0>",
+          "raw_byt5_output": "عايزة اعمل <PH0>",
+          "preserved_placeholder": true
+        },
+        {
+          "probe_input": "ana 3andy [ENG_0] bokra",
+          "raw_byt5_output": "انا عندى [ENG_0] بكره",
+          "preserved_placeholder": true
+        },
+        {
+          "probe_input": "eb3at 3ala __URL_0__ please",
+          "raw_byt5_output": "ابعت على __URL_0__ please",
+          "preserved_placeholder": true
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "example_count": 92,
+    "sentence_language_accuracy": 0.967391,
+    "sentence_language_correct": 89,
+    "model_routing_accuracy": 0.956522,
+    "tokenization_mismatch_count": 0,
+    "tokenization_mismatches": [],
+    "token_level_detection": {
+      "total_tokens": 539,
+      "correct_tokens": 524,
+      "accuracy": 0.972171,
+      "macro_f1_over_gold_labels": 0.931231,
+      "per_category": {
+        "AMBIGUOUS": {
+          "support": 3,
+          "tp": 3,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667
+        },
+        "ARABIC_SCRIPT": {
+          "support": 114,
+          "tp": 114,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "EMAIL": {
+          "support": 3,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "EMOJI": {
+          "support": 3,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ENGLISH": {
+          "support": 125,
+          "tp": 117,
+          "fp": 0,
+          "fn": 8,
+          "precision": 1.0,
+          "recall": 0.936,
+          "f1": 0.9669
+        },
+        "FRANCO": {
+          "support": 236,
+          "tp": 229,
+          "fp": 6,
+          "fn": 7,
+          "precision": 0.9745,
+          "recall": 0.9703,
+          "f1": 0.9724
+        },
+        "HASHTAG": {
+          "support": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "MENTION": {
+          "support": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "MIXED_TOKEN": {
+          "support": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "NUMBER": {
+          "support": 14,
+          "tp": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "PUNCTUATION": {
+          "support": 29,
+          "tp": 29,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "UNKNOWN": {
+          "support": 3,
+          "tp": 3,
+          "fp": 6,
+          "fn": 0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "URL": {
+          "support": 4,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      }
+    },
+    "english_token_preservation": {
+      "total": 125,
+      "raw_byt5_preserved": 38,
+      "raw_byt5_rate": 0.304,
+      "enhanced_pipeline_preserved": 120,
+      "enhanced_pipeline_rate": 0.96,
+      "failures": [
+        {
+          "id": "english_04",
+          "token": "Friday",
+          "input_text": "We have a project deadline on Friday.",
+          "normalized_text": "We have a project deadline on فريداي."
+        },
+        {
+          "id": "english_08",
+          "token": "tonight",
+          "input_text": "They may deploy the new database tonight.",
+          "normalized_text": "They may deploy the new database تنيج."
+        },
+        {
+          "id": "cs_afe_02",
+          "token": "results",
+          "input_text": "انا خلصت الـ report بس msh mota2aked men el results",
+          "normalized_text": "أنا خلصت الـ report بس مش متأكد men الرسولتس"
+        },
+        {
+          "id": "cs_afe_10",
+          "token": "delay",
+          "input_text": "يا جماعة sorry على el delay ده",
+          "normalized_text": "يا جماعة sorry على الدلاي ده"
+        },
+        {
+          "id": "num_08",
+          "token": "coffee",
+          "input_text": "3ayza 2 coffee w 3 tea",
+          "normalized_text": "عايزة 2 كوفي و 3 tea"
+        }
+      ]
+    },
+    "structured_token_preservation": {
+      "total": 28,
+      "raw_byt5_preserved": 26,
+      "raw_byt5_rate": 0.928571,
+      "enhanced_pipeline_preserved": 28,
+      "enhanced_pipeline_rate": 1.0,
+      "failures": []
+    },
+    "normalization_and_text_quality": {
+      "raw_byt5_vs_reference": {
+        "samples": 84,
+        "cer": 0.3941,
+        "wer": 0.612827,
+        "exact_match": 0.119048
+      },
+      "code_switching_only_vs_reference": {
+        "samples": 84,
+        "cer": 0.068692,
+        "wer": 0.244656,
+        "exact_match": 0.297619
+      },
+      "enhanced_normalized_vs_reference": {
+        "samples": 84,
+        "cer": 0.028181,
+        "wer": 0.068884,
+        "exact_match": 0.761905
+      },
+      "by_category": {
+        "ambiguous_tokens": {
+          "raw_byt5": {
+            "samples": 5,
+            "cer": 0.514706,
+            "wer": 0.75,
+            "exact_match": 0.0
+          },
+          "enhanced_pipeline": {
+            "samples": 5,
+            "cer": 0.014706,
+            "wer": 0.0625,
+            "exact_match": 0.8
+          }
+        },
+        "arabic_franco_english": {
+          "raw_byt5": {
+            "samples": 10,
+            "cer": 0.292958,
+            "wer": 0.405797,
+            "exact_match": 0.2
+          },
+          "enhanced_pipeline": {
+            "samples": 10,
+            "cer": 0.078873,
+            "wer": 0.144928,
+            "exact_match": 0.5
+          }
+        },
+        "franco_english": {
+          "raw_byt5": {
+            "samples": 12,
+            "cer": 0.407285,
+            "wer": 0.677966,
+            "exact_match": 0.0
+          },
+          "enhanced_pipeline": {
+            "samples": 12,
+            "cer": 0.036424,
+            "wer": 0.101695,
+            "exact_match": 0.666667
+          }
+        },
+        "long_and_malformed": {
+          "raw_byt5": {
+            "samples": 4,
+            "cer": 0.287671,
+            "wer": 0.529412,
+            "exact_match": 0.0
+          },
+          "enhanced_pipeline": {
+            "samples": 4,
+            "cer": 0.0,
+            "wer": 0.0,
+            "exact_match": 1.0
+          }
+        },
+        "negation": {
+          "raw_byt5": {
+            "samples": 6,
+            "cer": 0.218543,
+            "wer": 0.393939,
+            "exact_match": 0.0
+          },
+          "enhanced_pipeline": {
+            "samples": 6,
+            "cer": 0.013245,
+            "wer": 0.060606,
+            "exact_match": 0.666667
+          }
+        },
+        "numeric_values": {
+          "raw_byt5": {
+            "samples": 5,
+            "cer": 0.201389,
+            "wer": 0.307692,
+            "exact_match": 0.2
+          },
+          "enhanced_pipeline": {
+            "samples": 5,
+            "cer": 0.0,
+            "wer": 0.0,
+            "exact_match": 1.0
+          }
+        },
+        "pure_egyptian_arabic": {
+          "raw_byt5": {
+            "samples": 10,
+            "cer": 0.117391,
+            "wer": 0.5,
+            "exact_match": 0.1
+          },
+          "enhanced_pipeline": {
+            "samples": 10,
+            "cer": 0.0,
+            "wer": 0.0,
+            "exact_match": 1.0
+          }
+        },
+        "pure_english": {
+          "raw_byt5": {
+            "samples": 8,
+            "cer": 0.844311,
+            "wer": 1.472727,
+            "exact_match": 0.375
+          },
+          "enhanced_pipeline": {
+            "samples": 8,
+            "cer": 0.038922,
+            "wer": 0.036364,
+            "exact_match": 0.75
+          }
+        },
+        "pure_franco": {
+          "raw_byt5": {
+            "samples": 12,
+            "cer": 0.094595,
+            "wer": 0.404255,
+            "exact_match": 0.166667
+          },
+          "enhanced_pipeline": {
+            "samples": 12,
+            "cer": 0.027027,
+            "wer": 0.106383,
+            "exact_match": 0.75
+          }
+        },
+        "repeated_characters": {
+          "raw_byt5": {
+            "samples": 5,
+            "cer": 1.945652,
+            "wer": 0.526316,
+            "exact_match": 0.0
+          },
+          "enhanced_pipeline": {
+            "samples": 5,
+            "cer": 0.01087,
+            "wer": 0.052632,
+            "exact_match": 0.8
+          }
+        },
+        "urls_and_emails": {
+          "raw_byt5": {
+            "samples": 7,
+            "cer": 0.136667,
+            "wer": 0.441176,
+            "exact_match": 0.142857
+          },
+          "enhanced_pipeline": {
+            "samples": 7,
+            "cer": 0.006667,
+            "wer": 0.058824,
+            "exact_match": 0.714286
+          }
+        }
+      }
+    },
+    "errors": {
+      "sentence_language_errors": [
+        {
+          "id": "english_04",
+          "category": "pure_english",
+          "input_text": "We have a project deadline on Friday.",
+          "expected": "english",
+          "predicted": "mixed_franco_english"
+        },
+        {
+          "id": "english_08",
+          "category": "pure_english",
+          "input_text": "They may deploy the new database tonight.",
+          "expected": "english",
+          "predicted": "mixed_franco_english"
+        },
+        {
+          "id": "num_08",
+          "category": "numeric_values",
+          "input_text": "3ayza 2 coffee w 3 tea",
+          "expected": "mixed_franco_english",
+          "predicted": "franco"
+        }
+      ],
+      "token_classification_errors": [
+        {
+          "id": "english_04",
+          "token": "Friday",
+          "expected": "ENGLISH",
+          "predicted": "FRANCO",
+          "input_text": "We have a project deadline on Friday."
+        },
+        {
+          "id": "english_08",
+          "token": "tonight",
+          "expected": "ENGLISH",
+          "predicted": "FRANCO",
+          "input_text": "They may deploy the new database tonight."
+        },
+        {
+          "id": "cs_fe_08",
+          "token": "GitHub",
+          "expected": "ENGLISH",
+          "predicted": "FRANCO",
+          "input_text": "lazem n3mel upload lel code 3ala GitHub"
+        },
+        {
+          "id": "cs_afe_02",
+          "token": "men",
+          "expected": "FRANCO",
+          "predicted": "AMBIGUOUS",
+          "input_text": "انا خلصت الـ report بس msh mota2aked men el results"
+        },
+        {
+          "id": "cs_afe_02",
+          "token": "results",
+          "expected": "ENGLISH",
+          "predicted": "FRANCO",
+          "input_text": "انا خلصت الـ report بس msh mota2aked men el results"
+        },
+        {
+          "id": "cs_afe_05",
+          "token": "tamam",
+          "expected": "FRANCO",
+          "predicted": "UNKNOWN",
+          "input_text": "الموديل sha8al tamam على الـ GPU"
+        },
+        {
+          "id": "cs_afe_10",
+          "token": "delay",
+          "expected": "ENGLISH",
+          "predicted": "FRANCO",
+          "input_text": "يا جماعة sorry على el delay ده"
+        },
+        {
+          "id": "num_01",
+          "token": "b",
+          "expected": "FRANCO",
+          "predicted": "UNKNOWN",
+          "input_text": "el order b 250.50 EGP w hayewsal 12/08/2026"
+        },
+        {
+          "id": "num_02",
+          "token": "discount",
+          "expected": "ENGLISH",
+          "predicted": "UNKNOWN",
+          "input_text": "el discount 35% l2awel 100 user"
+        },
+        {
+          "id": "num_08",
+          "token": "coffee",
+          "expected": "ENGLISH",
+          "predicted": "FRANCO",
+          "input_text": "3ayza 2 coffee w 3 tea"
+        },
+        {
+          "id": "num_08",
+          "token": "tea",
+          "expected": "ENGLISH",
+          "predicted": "UNKNOWN",
+          "input_text": "3ayza 2 coffee w 3 tea"
+        },
+        {
+          "id": "long_03",
+          "token": "men",
+          "expected": "FRANCO",
+          "predicted": "AMBIGUOUS",
+          "input_text": "ana msh 3aref a3mel eh fel moshkela de la2eny 7awelt akter men marra aroo7 el gam3a w as2al el nas henak bas kol marra by2ololy estana le bokra w kaman el system wa2ef w msh sha8al khalas w ana ma3andish wa2t akter men keda 3ashan el deadline 2orayeb gedan"
+        },
+        {
+          "id": "long_03",
+          "token": "estana",
+          "expected": "FRANCO",
+          "predicted": "UNKNOWN",
+          "input_text": "ana msh 3aref a3mel eh fel moshkela de la2eny 7awelt akter men marra aroo7 el gam3a w as2al el nas henak bas kol marra by2ololy estana le bokra w kaman el system wa2ef w msh sha8al khalas w ana ma3andish wa2t akter men keda 3ashan el deadline 2orayeb gedan"
+        },
+        {
+          "id": "long_03",
+          "token": "le",
+          "expected": "FRANCO",
+          "predicted": "UNKNOWN",
+          "input_text": "ana msh 3aref a3mel eh fel moshkela de la2eny 7awelt akter men marra aroo7 el gam3a w as2al el nas henak bas kol marra by2ololy estana le bokra w kaman el system wa2ef w msh sha8al khalas w ana ma3andish wa2t akter men keda 3ashan el deadline 2orayeb gedan"
+        },
+        {
+          "id": "long_03",
+          "token": "men",
+          "expected": "FRANCO",
+          "predicted": "AMBIGUOUS",
+          "input_text": "ana msh 3aref a3mel eh fel moshkela de la2eny 7awelt akter men marra aroo7 el gam3a w as2al el nas henak bas kol marra by2ololy estana le bokra w kaman el system wa2ef w msh sha8al khalas w ana ma3andish wa2t akter men keda 3ashan el deadline 2orayeb gedan"
+        }
+      ],
+      "normalization_mismatches": [
+        {
+          "id": "franco_09",
+          "category": "pure_franco",
+          "input_text": "ezayak ya sa7by el7amdulillah kheir",
+          "reference": "إزيك يا صاحبي الحمد لله خير",
+          "raw_byt5": "ازيك يا صحبى الحمد لله خير",
+          "code_switching": "ازيك يا صحبى الحمد لله خير",
+          "normalized": "ازيك يا صحبى الحمد لله خير"
+        },
+        {
+          "id": "franco_10",
+          "category": "pure_franco",
+          "input_text": "el gaw bard awy enaharda",
+          "reference": "الجو برد أوي النهاردة",
+          "raw_byt5": "الجو برد اوى انهاردة",
+          "code_switching": "الجو برد اوى انهاردة",
+          "normalized": "الجو برد أوي انهاردة"
+        },
+        {
+          "id": "franco_11",
+          "category": "pure_franco",
+          "input_text": "yalla bena nroo7 nakol koshary",
+          "reference": "يلا بينا نروح ناكل كشري",
+          "raw_byt5": "يلا بنا نروح ناكل كشرى",
+          "code_switching": "يلا بنا نروح ناكل كشرى",
+          "normalized": "يلا بنا نروح ناكل كشرى"
+        },
+        {
+          "id": "english_04",
+          "category": "pure_english",
+          "input_text": "We have a project deadline on Friday.",
+          "reference": "We have a project deadline on Friday.",
+          "raw_byt5": "و هي أن أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو .",
+          "code_switching": "We have a project deadline on فريداي.",
+          "normalized": "We have a project deadline on فريداي."
+        },
+        {
+          "id": "english_08",
+          "category": "pure_english",
+          "input_text": "They may deploy the new database tonight.",
+          "reference": "They may deploy the new database tonight.",
+          "raw_byt5": "تي ماي ديبلوي الناقص تونسيت.",
+          "code_switching": "They may deploy the new database تنيج.",
+          "normalized": "They may deploy the new database تنيج."
+        },
+        {
+          "id": "cs_fe_05",
+          "category": "franco_english",
+          "input_text": "el backend slow gedan enaharda",
+          "reference": "الـ backend slow جدا النهاردة",
+          "raw_byt5": "البكند سلو جدا انهاردة",
+          "code_switching": "الـ backend slow جدا انهاردة",
+          "normalized": "الـ backend slow جدا انهاردة"
+        },
+        {
+          "id": "cs_fe_09",
+          "category": "franco_english",
+          "input_text": "el laptop mesh byef7am el wifi",
+          "reference": "الـ laptop مش بيفهم الـ wifi",
+          "raw_byt5": "اللابتوب مش بيفحم الويفي",
+          "code_switching": "الـ laptop مش بيفحم الـ wifi",
+          "normalized": "الـ laptop مش بيفحم الـ wifi"
+        },
+        {
+          "id": "cs_fe_10",
+          "category": "franco_english",
+          "input_text": "a3mel restart wel issue hayet7al",
+          "reference": "أعمل restart والمشكلة هتتحل",
+          "raw_byt5": "اعمل رسترت والاسسوي هيتحل",
+          "code_switching": "اعمل restart والـ issue هيتحل",
+          "normalized": "أعمل restart والـ issue هيتحل"
+        },
+        {
+          "id": "cs_fe_12",
+          "category": "franco_english",
+          "input_text": "please sa3edny fel task da",
+          "reference": "please ساعدني في الـ task ده",
+          "raw_byt5": "بلاس ساعدنى فى التاسك ده",
+          "code_switching": "please ساعدنى في الـ task ده",
+          "normalized": "please ساعدنى في الـ task ده"
+        },
+        {
+          "id": "cs_afe_02",
+          "category": "arabic_franco_english",
+          "input_text": "انا خلصت الـ report بس msh mota2aked men el results",
+          "reference": "أنا خلصت الـ report بس مش متأكد من الـ results",
+          "raw_byt5": "انا جلصت الـ report بس مش متأكد من الرسولتس",
+          "code_switching": "انا خلصت الـ report بس مش متأكد men الرسولتس",
+          "normalized": "أنا خلصت الـ report بس مش متأكد men الرسولتس"
+        },
+        {
+          "id": "cs_afe_03",
+          "category": "arabic_franco_english",
+          "input_text": "عايزه ابعت email لـ ahmed بس el internet fa9el",
+          "reference": "عايزة أبعت email لـ ahmed بس الـ internet فاصل",
+          "raw_byt5": "عايزه ابعت ايميل لـ احمد بس الانترنت فاعل",
+          "code_switching": "عايزه ابعت email لـ ahmed بس الـ internet فاعل",
+          "normalized": "عايزة ابعت email ل ahmed بس الـ internet فاعل"
+        },
+        {
+          "id": "cs_afe_05",
+          "category": "arabic_franco_english",
+          "input_text": "الموديل sha8al tamam على الـ GPU",
+          "reference": "الموديل شغال تمام على الـ GPU",
+          "raw_byt5": "الموديل شغال تمام على الـ GPU",
+          "code_switching": "الموديل شغال tamam على الـ GPU",
+          "normalized": "الموديل شغال tamam على الـ GPU"
+        },
+        {
+          "id": "cs_afe_07",
+          "category": "arabic_franco_english",
+          "input_text": "momken تبعتلى الـ link بتاع el presentation?",
+          "reference": "ممكن تبعتلي الـ link بتاع الـ presentation?",
+          "raw_byt5": "ممكن تبعتلى الـ link بتاع البريسنتاتيون؟",
+          "code_switching": "ممكن تبعتلى الـ link بتاع الـ presentation?",
+          "normalized": "ممكن تبعتلى الـ link بتاع الـ presentation?"
+        },
+        {
+          "id": "cs_afe_10",
+          "category": "arabic_franco_english",
+          "input_text": "يا جماعة sorry على el delay ده",
+          "reference": "يا جماعة sorry على الـ delay ده",
+          "raw_byt5": "يا جماعة sorry على الدلاي ده",
+          "code_switching": "يا جماعة sorry على الدلاي ده",
+          "normalized": "يا جماعة sorry على الدلاي ده"
+        },
+        {
+          "id": "struct_02",
+          "category": "urls_and_emails",
+          "input_text": "eb3atly el file 3ala sara.ahmed@mnu.edu.eg please!",
+          "reference": "ابعتلي الـ file على sara.ahmed@mnu.edu.eg please!",
+          "raw_byt5": "ابعتلى الفيل على سارة.عحمد@mnu.edu.eg please!",
+          "code_switching": "ابعتلى الـ file على sara.ahmed@mnu.edu.eg please!",
+          "normalized": "ابعتلى الـ file على sara.ahmed@mnu.edu.eg please!"
+        },
+        {
+          "id": "struct_04",
+          "category": "urls_and_emails",
+          "input_text": "@ahmed_ali shoft el post da? #MasriNLP #مصر",
+          "reference": "@ahmed_ali شوفت الـ post ده? #MasriNLP #مصر",
+          "raw_byt5": "@ahmed_ali شوفت البوست ده؟ #MasriNLP #مصر",
+          "code_switching": "@ahmed_ali شفت الـ post ده? #MasriNLP #مصر",
+          "normalized": "@ahmed_ali شفت الـ post ده? #MasriNLP #مصر"
+        },
+        {
+          "id": "neg_03",
+          "category": "negation",
+          "input_text": "مفيش حاجه شغاله من الصبح",
+          "reference": "مفيش حاجة شغالة من الصبح",
+          "raw_byt5": "مفيش حاجه شغاله من الصباح",
+          "code_switching": "مفيش حاجه شغاله من الصبح",
+          "normalized": "مفيش حاجة شغاله من الصبح"
+        },
+        {
+          "id": "neg_05",
+          "category": "negation",
+          "input_text": "la2 ana mesh raye7 el shoghl",
+          "reference": "لا أنا مش رايح الشغل",
+          "raw_byt5": "لأ أنا مش رايح الشغل",
+          "code_switching": "لأ أنا مش رايح الشغل",
+          "normalized": "لأ أنا مش رايح الشغل"
+        },
+        {
+          "id": "rep_01",
+          "category": "repeated_characters",
+          "input_text": "anaaaa 3ayzaaa anaaam",
+          "reference": "أنا عايزة أنام",
+          "raw_byt5": "اناااا عايزاااا اناام",
+          "code_switching": "انا عايزة انام",
+          "normalized": "أنا عايزة انام"
+        },
+        {
+          "id": "amb_03",
+          "category": "ambiguous_tokens",
+          "input_text": "ana we enta fel gam3a",
+          "reference": "أنا وإنت في الجامعة",
+          "raw_byt5": "انا وانت فى الجامعة",
+          "code_switching": "انا وانت فى الجامعة",
+          "normalized": "أنا وأنت في الجامعة"
+        }
+      ]
+    }
+  },
+  "records": [
+    {
+      "id": "franco_01",
+      "category": "pure_franco",
+      "input_text": "ana msh fahma 7aga",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "انا مش فاهمة حاجة",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انا مش فاهمة حاجة",
+      "normalized_text": "أنا مش فاهمة حاجة",
+      "warnings": [],
+      "processing_time_ms": 225.91,
+      "predicted_tokens": [
+        {
+          "text": "ana",
+          "category": "FRANCO"
+        },
+        {
+          "text": "msh",
+          "category": "FRANCO"
+        },
+        {
+          "text": "fahma",
+          "category": "FRANCO"
+        },
+        {
+          "text": "7aga",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "franco_02",
+      "category": "pure_franco",
+      "input_text": "ana 3ayza aroo7 el gam3a",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "انا عايزة اروح الجامعة",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انا عايزة اروح الجامعة",
+      "normalized_text": "أنا عايزة أروح الجامعة",
+      "warnings": [],
+      "processing_time_ms": 274.06,
+      "predicted_tokens": [
+        {
+          "text": "ana",
+          "category": "FRANCO"
+        },
+        {
+          "text": "3ayza",
+          "category": "FRANCO"
+        },
+        {
+          "text": "aroo7",
+          "category": "FRANCO"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "gam3a",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "franco_03",
+      "category": "pure_franco",
+      "input_text": "enta 3amel eh",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "انت عامل ايه",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انت عامل ايه",
+      "normalized_text": "أنت عامل إيه",
+      "warnings": [],
+      "processing_time_ms": 126.73,
+      "predicted_tokens": [
+        {
+          "text": "enta",
+          "category": "FRANCO"
+        },
+        {
+          "text": "3amel",
+          "category": "FRANCO"
+        },
+        {
+          "text": "eh",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "franco_04",
+      "category": "pure_franco",
+      "input_text": "momken tsa3edny",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "ممكن تساعدنى",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "ممكن تساعدنى",
+      "normalized_text": "ممكن تساعدني",
+      "warnings": [],
+      "processing_time_ms": 137.88,
+      "predicted_tokens": [
+        {
+          "text": "momken",
+          "category": "FRANCO"
+        },
+        {
+          "text": "tsa3edny",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "franco_05",
+      "category": "pure_franco",
+      "input_text": "ana ba7eb masr",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "انا بحب مصر",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انا بحب مصر",
+      "normalized_text": "أنا بحب مصر",
+      "warnings": [],
+      "processing_time_ms": 128.68,
+      "predicted_tokens": [
+        {
+          "text": "ana",
+          "category": "FRANCO"
+        },
+        {
+          "text": "ba7eb",
+          "category": "FRANCO"
+        },
+        {
+          "text": "masr",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "franco_06",
+      "category": "pure_franco",
+      "input_text": "delwa2ty ana kwayesa",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "دلوقتى انا كويسة",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "دلوقتى انا كويسة",
+      "normalized_text": "دلوقتي أنا كويسة",
+      "warnings": [],
+      "processing_time_ms": 169.34,
+      "predicted_tokens": [
+        {
+          "text": "delwa2ty",
+          "category": "FRANCO"
+        },
+        {
+          "text": "ana",
+          "category": "FRANCO"
+        },
+        {
+          "text": "kwayesa",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "franco_07",
+      "category": "pure_franco",
+      "input_text": "el mawdo3 da gamed bgd",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "الموضوع ده جامد بجد",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "الموضوع ده جامد بجد",
+      "normalized_text": "الموضوع ده جامد بجد",
+      "warnings": [],
+      "processing_time_ms": 197.85,
+      "predicted_tokens": [
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "mawdo3",
+          "category": "FRANCO"
+        },
+        {
+          "text": "da",
+          "category": "FRANCO"
+        },
+        {
+          "text": "gamed",
+          "category": "FRANCO"
+        },
+        {
+          "text": "bgd",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "franco_08",
+      "category": "pure_franco",
+      "input_text": "ana mesh 3arfa a3mel eh",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "انا مش عارفه اعمل ايه",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انا مش عارفه اعمل ايه",
+      "normalized_text": "أنا مش عارفة أعمل إيه",
+      "warnings": [],
+      "processing_time_ms": 216.97,
+      "predicted_tokens": [
+        {
+          "text": "ana",
+          "category": "FRANCO"
+        },
+        {
+          "text": "mesh",
+          "category": "FRANCO"
+        },
+        {
+          "text": "3arfa",
+          "category": "FRANCO"
+        },
+        {
+          "text": "a3mel",
+          "category": "FRANCO"
+        },
+        {
+          "text": "eh",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "franco_09",
+      "category": "pure_franco",
+      "input_text": "ezayak ya sa7by el7amdulillah kheir",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "ازيك يا صحبى الحمد لله خير",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "ازيك يا صحبى الحمد لله خير",
+      "normalized_text": "ازيك يا صحبى الحمد لله خير",
+      "warnings": [],
+      "processing_time_ms": 264.0,
+      "predicted_tokens": [
+        {
+          "text": "ezayak",
+          "category": "FRANCO"
+        },
+        {
+          "text": "ya",
+          "category": "FRANCO"
+        },
+        {
+          "text": "sa7by",
+          "category": "FRANCO"
+        },
+        {
+          "text": "el7amdulillah",
+          "category": "FRANCO"
+        },
+        {
+          "text": "kheir",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "franco_10",
+      "category": "pure_franco",
+      "input_text": "el gaw bard awy enaharda",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "الجو برد اوى انهاردة",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "الجو برد اوى انهاردة",
+      "normalized_text": "الجو برد أوي انهاردة",
+      "warnings": [],
+      "processing_time_ms": 212.0,
+      "predicted_tokens": [
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "gaw",
+          "category": "FRANCO"
+        },
+        {
+          "text": "bard",
+          "category": "FRANCO"
+        },
+        {
+          "text": "awy",
+          "category": "FRANCO"
+        },
+        {
+          "text": "enaharda",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "franco_11",
+      "category": "pure_franco",
+      "input_text": "yalla bena nroo7 nakol koshary",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "يلا بنا نروح ناكل كشرى",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "يلا بنا نروح ناكل كشرى",
+      "normalized_text": "يلا بنا نروح ناكل كشرى",
+      "warnings": [],
+      "processing_time_ms": 238.56,
+      "predicted_tokens": [
+        {
+          "text": "yalla",
+          "category": "FRANCO"
+        },
+        {
+          "text": "bena",
+          "category": "FRANCO"
+        },
+        {
+          "text": "nroo7",
+          "category": "FRANCO"
+        },
+        {
+          "text": "nakol",
+          "category": "FRANCO"
+        },
+        {
+          "text": "koshary",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "franco_12",
+      "category": "pure_franco",
+      "input_text": "shokran gedan 3ala el mosa3da",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "شكرا جدا على المساعدة",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "شكرا جدا على المساعدة",
+      "normalized_text": "شكرا جدا على المساعدة",
+      "warnings": [],
+      "processing_time_ms": 281.7,
+      "predicted_tokens": [
+        {
+          "text": "shokran",
+          "category": "FRANCO"
+        },
+        {
+          "text": "gedan",
+          "category": "FRANCO"
+        },
+        {
+          "text": "3ala",
+          "category": "FRANCO"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "mosa3da",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "arabic_01",
+      "category": "pure_egyptian_arabic",
+      "input_text": "انا مش فاهمه حاجه دلوقتى",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_with_egyptian_lexical_markers",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "انا مش فاهمه حاجه دلوقتى",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انا مش فاهمه حاجه دلوقتى",
+      "normalized_text": "أنا مش فاهمة حاجة دلوقتي",
+      "warnings": [
+        "Arabic script detected with Egyptian lexical markers; script alone does not prove dialect."
+      ],
+      "processing_time_ms": 0.1,
+      "predicted_tokens": [
+        {
+          "text": "انا",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "مش",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "فاهمه",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "حاجه",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "دلوقتى",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "arabic_02",
+      "category": "pure_egyptian_arabic",
+      "input_text": "ممكن تساعدنى فى المشكله دى",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_with_egyptian_lexical_markers",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "ممكن تساعدنى فى المشكله دى",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "ممكن تساعدنى فى المشكله دى",
+      "normalized_text": "ممكن تساعدني في المشكلة دي",
+      "warnings": [
+        "Arabic script detected with Egyptian lexical markers; script alone does not prove dialect."
+      ],
+      "processing_time_ms": 0.1,
+      "predicted_tokens": [
+        {
+          "text": "ممكن",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "تساعدنى",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "فى",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "المشكله",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "دى",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "arabic_03",
+      "category": "pure_egyptian_arabic",
+      "input_text": "انا عايزه اروح الجامعه بكره",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_with_egyptian_lexical_markers",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "انا عايزه اروح الجامعه بكره",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انا عايزه اروح الجامعه بكره",
+      "normalized_text": "أنا عايزة أروح الجامعة بكرة",
+      "warnings": [
+        "Arabic script detected with Egyptian lexical markers; script alone does not prove dialect."
+      ],
+      "processing_time_ms": 0.1,
+      "predicted_tokens": [
+        {
+          "text": "انا",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "عايزه",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "اروح",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "الجامعه",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "بكره",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "arabic_04",
+      "category": "pure_egyptian_arabic",
+      "input_text": "كتابه على الترابيزه فى بيته",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_only_dialect_unverified",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "كتابه على الارابيزه فى بيته",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "كتابه على الترابيزه فى بيته",
+      "normalized_text": "كتابه على الترابيزه في بيته",
+      "warnings": [
+        "Arabic script detected; Egyptian dialect cannot be reliably inferred from Arabic script alone."
+      ],
+      "processing_time_ms": 0.27,
+      "predicted_tokens": [
+        {
+          "text": "كتابه",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "على",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "الترابيزه",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "فى",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "بيته",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "arabic_05",
+      "category": "pure_egyptian_arabic",
+      "input_text": "سلمى راحت مستشفى القصر العينى",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_only_dialect_unverified",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "سلمى راحت مستشفى القصر العينى",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "سلمى راحت مستشفى القصر العينى",
+      "normalized_text": "سلمى راحت مستشفى القصر العينى",
+      "warnings": [
+        "Arabic script detected; Egyptian dialect cannot be reliably inferred from Arabic script alone."
+      ],
+      "processing_time_ms": 0.1,
+      "predicted_tokens": [
+        {
+          "text": "سلمى",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "راحت",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "مستشفى",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "القصر",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "العينى",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "arabic_06",
+      "category": "pure_egyptian_arabic",
+      "input_text": "ايه الكلام ده يا عم",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_with_egyptian_lexical_markers",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "ايه الكلام ده يا عم",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "ايه الكلام ده يا عم",
+      "normalized_text": "إيه الكلام ده يا عم",
+      "warnings": [
+        "Arabic script detected with Egyptian lexical markers; script alone does not prove dialect."
+      ],
+      "processing_time_ms": 0.09,
+      "predicted_tokens": [
+        {
+          "text": "ايه",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "الكلام",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "ده",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "يا",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "عم",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "arabic_07",
+      "category": "pure_egyptian_arabic",
+      "input_text": "الموضوع جامد اوى بجد",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_with_egyptian_lexical_markers",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "الموضوع جامد اوى بجد",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "الموضوع جامد اوى بجد",
+      "normalized_text": "الموضوع جامد أوي بجد",
+      "warnings": [
+        "Arabic script detected with Egyptian lexical markers; script alone does not prove dialect."
+      ],
+      "processing_time_ms": 0.09,
+      "predicted_tokens": [
+        {
+          "text": "الموضوع",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "جامد",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "اوى",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "بجد",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "arabic_08",
+      "category": "pure_egyptian_arabic",
+      "input_text": "الطقس جميل اليوم",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_only_dialect_unverified",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "الالاس الجميل اليوم",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "الطقس جميل اليوم",
+      "normalized_text": "الطقس جميل اليوم",
+      "warnings": [
+        "Arabic script detected; Egyptian dialect cannot be reliably inferred from Arabic script alone."
+      ],
+      "processing_time_ms": 0.08,
+      "predicted_tokens": [
+        {
+          "text": "الطقس",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "جميل",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "اليوم",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "arabic_09",
+      "category": "pure_egyptian_arabic",
+      "input_text": "احنا كويسين الحمد لله",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_with_egyptian_lexical_markers",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "احنا كويسين الحمد لله",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "احنا كويسين الحمد لله",
+      "normalized_text": "إحنا كويسين الحمد لله",
+      "warnings": [
+        "Arabic script detected with Egyptian lexical markers; script alone does not prove dialect."
+      ],
+      "processing_time_ms": 0.09,
+      "predicted_tokens": [
+        {
+          "text": "احنا",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "كويسين",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "الحمد",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "لله",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "arabic_10",
+      "category": "pure_egyptian_arabic",
+      "input_text": "ان شاء الله بكره احسن",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_with_egyptian_lexical_markers",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "ان شاء الله بكره احسن",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "ان شاء الله بكره احسن",
+      "normalized_text": "إن شاء الله بكرة أحسن",
+      "warnings": [
+        "Arabic script detected with Egyptian lexical markers; script alone does not prove dialect."
+      ],
+      "processing_time_ms": 0.1,
+      "predicted_tokens": [
+        {
+          "text": "ان",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "شاء",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "الله",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "بكره",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "احسن",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "english_01",
+      "category": "pure_english",
+      "input_text": "Please cancel my meeting tomorrow.",
+      "expected_sentence_language": "english",
+      "predicted_sentence_language": "english",
+      "dialect_assessment": "english_latin_script",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "Please cancel my meeting tomorrow.",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "Please cancel my meeting tomorrow.",
+      "normalized_text": "Please cancel my meeting tomorrow.",
+      "warnings": [],
+      "processing_time_ms": 0.13,
+      "predicted_tokens": [
+        {
+          "text": "Please",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "cancel",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "my",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "meeting",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "tomorrow",
+          "category": "ENGLISH"
+        },
+        {
+          "text": ".",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "english_02",
+      "category": "pure_english",
+      "input_text": "The backend server crashed after the latest update.",
+      "expected_sentence_language": "english",
+      "predicted_sentence_language": "english",
+      "dialect_assessment": "english_latin_script",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "توقيت باكيند سيرفر كرّسته الان الان الان الان الان او الان او او او او او او او او او او او او او او .",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "The backend server crashed after the latest update.",
+      "normalized_text": "The backend server crashed after the latest update.",
+      "warnings": [],
+      "processing_time_ms": 0.17,
+      "predicted_tokens": [
+        {
+          "text": "The",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "backend",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "server",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "crashed",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "after",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "the",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "latest",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "update",
+          "category": "ENGLISH"
+        },
+        {
+          "text": ".",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "english_03",
+      "category": "pure_english",
+      "input_text": "I can't login to my account right now.",
+      "expected_sentence_language": "english",
+      "predicted_sentence_language": "english",
+      "dialect_assessment": "english_latin_script",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "I can't login to my account right now.",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "I can't login to my account right now.",
+      "normalized_text": "I can't login to my account right now.",
+      "warnings": [],
+      "processing_time_ms": 0.16,
+      "predicted_tokens": [
+        {
+          "text": "I",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "can't",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "login",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "to",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "my",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "account",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "right",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "now",
+          "category": "ENGLISH"
+        },
+        {
+          "text": ".",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "english_04",
+      "category": "pure_english",
+      "input_text": "We have a project deadline on Friday.",
+      "expected_sentence_language": "english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": false,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "و هي أن أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو .",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "We have a project deadline on فريداي.",
+      "normalized_text": "We have a project deadline on فريداي.",
+      "warnings": [],
+      "processing_time_ms": 77.52,
+      "predicted_tokens": [
+        {
+          "text": "We",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "have",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "a",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "project",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "deadline",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "on",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "Friday",
+          "category": "FRANCO"
+        },
+        {
+          "text": ".",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "english_05",
+      "category": "pure_english",
+      "input_text": "Could you check the API response status?",
+      "expected_sentence_language": "english",
+      "predicted_sentence_language": "english",
+      "dialect_assessment": "english_latin_script",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "كولا يو كان تي ايه رسونس ستانس ؟",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "Could you check the API response status?",
+      "normalized_text": "Could you check the API response status?",
+      "warnings": [],
+      "processing_time_ms": 0.15,
+      "predicted_tokens": [
+        {
+          "text": "Could",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "you",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "check",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "the",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "API",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "response",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "status",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "?",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "english_06",
+      "category": "pure_english",
+      "input_text": "Sorry, the payment service is temporarily unavailable.",
+      "expected_sentence_language": "english",
+      "predicted_sentence_language": "english",
+      "dialect_assessment": "english_latin_script",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "Sorry, the payment service is temporarily unavailable.",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "Sorry, the payment service is temporarily unavailable.",
+      "normalized_text": "Sorry, the payment service is temporarily unavailable.",
+      "warnings": [],
+      "processing_time_ms": 0.16,
+      "predicted_tokens": [
+        {
+          "text": "Sorry",
+          "category": "ENGLISH"
+        },
+        {
+          "text": ",",
+          "category": "PUNCTUATION"
+        },
+        {
+          "text": "the",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "payment",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "service",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "is",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "temporarily",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "unavailable",
+          "category": "ENGLISH"
+        },
+        {
+          "text": ".",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "english_07",
+      "category": "pure_english",
+      "input_text": "Good morning team, let's start testing.",
+      "expected_sentence_language": "english",
+      "predicted_sentence_language": "english",
+      "dialect_assessment": "english_latin_script",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "Good morning team, لتس سترت تستنج.",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "Good morning team, let's start testing.",
+      "normalized_text": "Good morning team, let's start testing.",
+      "warnings": [],
+      "processing_time_ms": 0.14,
+      "predicted_tokens": [
+        {
+          "text": "Good",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "morning",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "team",
+          "category": "ENGLISH"
+        },
+        {
+          "text": ",",
+          "category": "PUNCTUATION"
+        },
+        {
+          "text": "let's",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "start",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "testing",
+          "category": "ENGLISH"
+        },
+        {
+          "text": ".",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "english_08",
+      "category": "pure_english",
+      "input_text": "They may deploy the new database tonight.",
+      "expected_sentence_language": "english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": false,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "تي ماي ديبلوي الناقص تونسيت.",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "They may deploy the new database تنيج.",
+      "normalized_text": "They may deploy the new database تنيج.",
+      "warnings": [],
+      "processing_time_ms": 54.85,
+      "predicted_tokens": [
+        {
+          "text": "They",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "may",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "deploy",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "the",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "new",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "database",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "tonight",
+          "category": "FRANCO"
+        },
+        {
+          "text": ".",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "cs_fe_01",
+      "category": "franco_english",
+      "input_text": "el app msh sha8al",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "الاب مش شغال",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "الـ app مش شغال",
+      "normalized_text": "الـ app مش شغال",
+      "warnings": [],
+      "processing_time_ms": 126.59,
+      "predicted_tokens": [
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "app",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "msh",
+          "category": "FRANCO"
+        },
+        {
+          "text": "sha8al",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "cs_fe_02",
+      "category": "franco_english",
+      "input_text": "3ayza a3ml cancel",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "عايزة اعمل كنسل",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "عايزة اعمل cancel",
+      "normalized_text": "عايزة أعمل cancel",
+      "warnings": [],
+      "processing_time_ms": 152.43,
+      "predicted_tokens": [
+        {
+          "text": "3ayza",
+          "category": "FRANCO"
+        },
+        {
+          "text": "a3ml",
+          "category": "FRANCO"
+        },
+        {
+          "text": "cancel",
+          "category": "ENGLISH"
+        }
+      ]
+    },
+    {
+      "id": "cs_fe_03",
+      "category": "franco_english",
+      "input_text": "ana 3andy meeting bokra",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "انا عندى ميتنج بكره",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انا عندى meeting بكرة",
+      "normalized_text": "أنا عندي meeting بكرة",
+      "warnings": [],
+      "processing_time_ms": 132.57,
+      "predicted_tokens": [
+        {
+          "text": "ana",
+          "category": "FRANCO"
+        },
+        {
+          "text": "3andy",
+          "category": "FRANCO"
+        },
+        {
+          "text": "meeting",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "bokra",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "cs_fe_04",
+      "category": "franco_english",
+      "input_text": "momken t3mel check lel server?",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "ممكن تعمل شيك للسيرفر؟",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "ممكن تعمل check للـ server?",
+      "normalized_text": "ممكن تعمل check للـ server?",
+      "warnings": [],
+      "processing_time_ms": 137.77,
+      "predicted_tokens": [
+        {
+          "text": "momken",
+          "category": "FRANCO"
+        },
+        {
+          "text": "t3mel",
+          "category": "FRANCO"
+        },
+        {
+          "text": "check",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "lel",
+          "category": "FRANCO"
+        },
+        {
+          "text": "server",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "?",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "cs_fe_05",
+      "category": "franco_english",
+      "input_text": "el backend slow gedan enaharda",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "البكند سلو جدا انهاردة",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "الـ backend slow جدا انهاردة",
+      "normalized_text": "الـ backend slow جدا انهاردة",
+      "warnings": [],
+      "processing_time_ms": 164.44,
+      "predicted_tokens": [
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "backend",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "slow",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "gedan",
+          "category": "FRANCO"
+        },
+        {
+          "text": "enaharda",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "cs_fe_06",
+      "category": "franco_english",
+      "input_text": "3andy error fel login page",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "عندى اررر فى اللوجين page",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "عندى error في الـ login page",
+      "normalized_text": "عندي error في الـ login page",
+      "warnings": [],
+      "processing_time_ms": 66.07,
+      "predicted_tokens": [
+        {
+          "text": "3andy",
+          "category": "FRANCO"
+        },
+        {
+          "text": "error",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "fel",
+          "category": "FRANCO"
+        },
+        {
+          "text": "login",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "page",
+          "category": "ENGLISH"
+        }
+      ]
+    },
+    {
+      "id": "cs_fe_07",
+      "category": "franco_english",
+      "input_text": "ana ba7eb Python w FastAPI",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "انا بحب Python و FastAPI",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انا بحب Python و FastAPI",
+      "normalized_text": "أنا بحب Python و FastAPI",
+      "warnings": [],
+      "processing_time_ms": 107.52,
+      "predicted_tokens": [
+        {
+          "text": "ana",
+          "category": "FRANCO"
+        },
+        {
+          "text": "ba7eb",
+          "category": "FRANCO"
+        },
+        {
+          "text": "Python",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "w",
+          "category": "FRANCO"
+        },
+        {
+          "text": "FastAPI",
+          "category": "ENGLISH"
+        }
+      ]
+    },
+    {
+      "id": "cs_fe_08",
+      "category": "franco_english",
+      "input_text": "lazem n3mel upload lel code 3ala GitHub",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "لازم نعمل upload للكود على GitHub",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "لازم نعمل upload للـ code على GitHub",
+      "normalized_text": "لازم نعمل upload للـ code على GitHub",
+      "warnings": [],
+      "processing_time_ms": 138.87,
+      "predicted_tokens": [
+        {
+          "text": "lazem",
+          "category": "FRANCO"
+        },
+        {
+          "text": "n3mel",
+          "category": "FRANCO"
+        },
+        {
+          "text": "upload",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "lel",
+          "category": "FRANCO"
+        },
+        {
+          "text": "code",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "3ala",
+          "category": "FRANCO"
+        },
+        {
+          "text": "GitHub",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "cs_fe_09",
+      "category": "franco_english",
+      "input_text": "el laptop mesh byef7am el wifi",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "اللابتوب مش بيفحم الويفي",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "الـ laptop مش بيفحم الـ wifi",
+      "normalized_text": "الـ laptop مش بيفحم الـ wifi",
+      "warnings": [],
+      "processing_time_ms": 117.7,
+      "predicted_tokens": [
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "laptop",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "mesh",
+          "category": "FRANCO"
+        },
+        {
+          "text": "byef7am",
+          "category": "FRANCO"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "wifi",
+          "category": "ENGLISH"
+        }
+      ]
+    },
+    {
+      "id": "cs_fe_10",
+      "category": "franco_english",
+      "input_text": "a3mel restart wel issue hayet7al",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "اعمل رسترت والاسسوي هيتحل",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "اعمل restart والـ issue هيتحل",
+      "normalized_text": "أعمل restart والـ issue هيتحل",
+      "warnings": [],
+      "processing_time_ms": 104.55,
+      "predicted_tokens": [
+        {
+          "text": "a3mel",
+          "category": "FRANCO"
+        },
+        {
+          "text": "restart",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "wel",
+          "category": "FRANCO"
+        },
+        {
+          "text": "issue",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "hayet7al",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "cs_fe_11",
+      "category": "franco_english",
+      "input_text": "el-system wa2ef delwa2ty",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "السيستم واقف دلوقتى",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "الـ system واقف دلوقتى",
+      "normalized_text": "الـ system واقف دلوقتي",
+      "warnings": [],
+      "processing_time_ms": 125.63,
+      "predicted_tokens": [
+        {
+          "text": "el-system",
+          "category": "MIXED_TOKEN"
+        },
+        {
+          "text": "wa2ef",
+          "category": "FRANCO"
+        },
+        {
+          "text": "delwa2ty",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "cs_fe_12",
+      "category": "franco_english",
+      "input_text": "please sa3edny fel task da",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "بلاس ساعدنى فى التاسك ده",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "please ساعدنى في الـ task ده",
+      "normalized_text": "please ساعدنى في الـ task ده",
+      "warnings": [],
+      "processing_time_ms": 88.21,
+      "predicted_tokens": [
+        {
+          "text": "please",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "sa3edny",
+          "category": "FRANCO"
+        },
+        {
+          "text": "fel",
+          "category": "FRANCO"
+        },
+        {
+          "text": "task",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "da",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "cs_afe_01",
+      "category": "arabic_franco_english",
+      "input_text": "ممكن تساعدني في el project?",
+      "expected_sentence_language": "mixed_arabic_franco_english",
+      "predicted_sentence_language": "mixed_arabic_franco_english",
+      "dialect_assessment": "mixed_egyptian_franco_and_arabic_script",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "ممكن تساعدني في البروجت ؟",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "ممكن تساعدني في الـ project?",
+      "normalized_text": "ممكن تساعدني في الـ project?",
+      "warnings": [],
+      "processing_time_ms": 0.12,
+      "predicted_tokens": [
+        {
+          "text": "ممكن",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "تساعدني",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "في",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "project",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "?",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "cs_afe_02",
+      "category": "arabic_franco_english",
+      "input_text": "انا خلصت الـ report بس msh mota2aked men el results",
+      "expected_sentence_language": "mixed_arabic_franco_english",
+      "predicted_sentence_language": "mixed_arabic_franco_english",
+      "dialect_assessment": "mixed_egyptian_franco_and_arabic_script",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "انا جلصت الـ report بس مش متأكد من الرسولتس",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انا خلصت الـ report بس مش متأكد men الرسولتس",
+      "normalized_text": "أنا خلصت الـ report بس مش متأكد men الرسولتس",
+      "warnings": [
+        "Ambiguous token 'men' (candidates: ENGLISH, FRANCO)."
+      ],
+      "processing_time_ms": 119.78,
+      "predicted_tokens": [
+        {
+          "text": "انا",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "خلصت",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "الـ",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "report",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "بس",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "msh",
+          "category": "FRANCO"
+        },
+        {
+          "text": "mota2aked",
+          "category": "FRANCO"
+        },
+        {
+          "text": "men",
+          "category": "AMBIGUOUS"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "results",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "cs_afe_03",
+      "category": "arabic_franco_english",
+      "input_text": "عايزه ابعت email لـ ahmed بس el internet fa9el",
+      "expected_sentence_language": "mixed_arabic_franco_english",
+      "predicted_sentence_language": "mixed_arabic_franco_english",
+      "dialect_assessment": "mixed_egyptian_franco_and_arabic_script",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "عايزه ابعت ايميل لـ احمد بس الانترنت فاعل",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "عايزه ابعت email لـ ahmed بس الـ internet فاعل",
+      "normalized_text": "عايزة ابعت email ل ahmed بس الـ internet فاعل",
+      "warnings": [
+        "Unclassified token 'ahmed' marked as UNKNOWN."
+      ],
+      "processing_time_ms": 56.73,
+      "predicted_tokens": [
+        {
+          "text": "عايزه",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "ابعت",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "email",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "لـ",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "ahmed",
+          "category": "UNKNOWN"
+        },
+        {
+          "text": "بس",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "internet",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "fa9el",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "cs_afe_04",
+      "category": "arabic_franco_english",
+      "input_text": "عندى meeting دلوقتى w ba3den ha3mel deploy",
+      "expected_sentence_language": "mixed_arabic_franco_english",
+      "predicted_sentence_language": "mixed_arabic_franco_english",
+      "dialect_assessment": "mixed_egyptian_franco_and_arabic_script",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "عندى ميتنج دلوقتى وبعدين هعمل ديبلوى",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "عندى meeting دلوقتى وبعدين هعمل deploy",
+      "normalized_text": "عندي meeting دلوقتي وبعدين هعمل deploy",
+      "warnings": [],
+      "processing_time_ms": 125.78,
+      "predicted_tokens": [
+        {
+          "text": "عندى",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "meeting",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "دلوقتى",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "w",
+          "category": "FRANCO"
+        },
+        {
+          "text": "ba3den",
+          "category": "FRANCO"
+        },
+        {
+          "text": "ha3mel",
+          "category": "FRANCO"
+        },
+        {
+          "text": "deploy",
+          "category": "ENGLISH"
+        }
+      ]
+    },
+    {
+      "id": "cs_afe_05",
+      "category": "arabic_franco_english",
+      "input_text": "الموديل sha8al tamam على الـ GPU",
+      "expected_sentence_language": "mixed_arabic_franco_english",
+      "predicted_sentence_language": "mixed_arabic_franco_english",
+      "dialect_assessment": "mixed_egyptian_franco_and_arabic_script",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "الموديل شغال تمام على الـ GPU",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "الموديل شغال tamam على الـ GPU",
+      "normalized_text": "الموديل شغال tamam على الـ GPU",
+      "warnings": [
+        "Unclassified token 'tamam' marked as UNKNOWN."
+      ],
+      "processing_time_ms": 60.3,
+      "predicted_tokens": [
+        {
+          "text": "الموديل",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "sha8al",
+          "category": "FRANCO"
+        },
+        {
+          "text": "tamam",
+          "category": "UNKNOWN"
+        },
+        {
+          "text": "على",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "الـ",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "GPU",
+          "category": "ENGLISH"
+        }
+      ]
+    },
+    {
+      "id": "cs_afe_06",
+      "category": "arabic_franco_english",
+      "input_text": "بصراحه el feature ده جامد جدا",
+      "expected_sentence_language": "mixed_arabic_franco_english",
+      "predicted_sentence_language": "mixed_arabic_franco_english",
+      "dialect_assessment": "mixed_egyptian_franco_and_arabic_script",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "بصراحه الفيتر ده جامد جدا",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "بصراحه الـ feature ده جامد جدا",
+      "normalized_text": "بصراحه الـ feature ده جامد جدا",
+      "warnings": [],
+      "processing_time_ms": 0.13,
+      "predicted_tokens": [
+        {
+          "text": "بصراحه",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "feature",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "ده",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "جامد",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "جدا",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "cs_afe_07",
+      "category": "arabic_franco_english",
+      "input_text": "momken تبعتلى الـ link بتاع el presentation?",
+      "expected_sentence_language": "mixed_arabic_franco_english",
+      "predicted_sentence_language": "mixed_arabic_franco_english",
+      "dialect_assessment": "mixed_egyptian_franco_and_arabic_script",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "ممكن تبعتلى الـ link بتاع البريسنتاتيون؟",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "ممكن تبعتلى الـ link بتاع الـ presentation?",
+      "normalized_text": "ممكن تبعتلى الـ link بتاع الـ presentation?",
+      "warnings": [],
+      "processing_time_ms": 58.42,
+      "predicted_tokens": [
+        {
+          "text": "momken",
+          "category": "FRANCO"
+        },
+        {
+          "text": "تبعتلى",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "الـ",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "link",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "بتاع",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "presentation",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "?",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "cs_afe_08",
+      "category": "arabic_franco_english",
+      "input_text": "الـ database فيها bug w lazem n7elaha",
+      "expected_sentence_language": "mixed_arabic_franco_english",
+      "predicted_sentence_language": "mixed_arabic_franco_english",
+      "dialect_assessment": "mixed_egyptian_franco_and_arabic_script",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "الـ database فيها bug ولازم نحلها",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "الـ database فيها bug ولازم نحلها",
+      "normalized_text": "الـ database فيها bug ولازم نحلها",
+      "warnings": [],
+      "processing_time_ms": 151.97,
+      "predicted_tokens": [
+        {
+          "text": "الـ",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "database",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "فيها",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "bug",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "w",
+          "category": "FRANCO"
+        },
+        {
+          "text": "lazem",
+          "category": "FRANCO"
+        },
+        {
+          "text": "n7elaha",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "cs_afe_09",
+      "category": "arabic_franco_english",
+      "input_text": "انا msh 3ayz delete للـ files دى",
+      "expected_sentence_language": "mixed_arabic_franco_english",
+      "predicted_sentence_language": "mixed_arabic_franco_english",
+      "dialect_assessment": "mixed_egyptian_franco_and_arabic_script",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "انا مش عايز دليت للـ فيلس دى",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انا مش عايز delete للـ files دى",
+      "normalized_text": "أنا مش عايز delete للـ files دي",
+      "warnings": [],
+      "processing_time_ms": 111.07,
+      "predicted_tokens": [
+        {
+          "text": "انا",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "msh",
+          "category": "FRANCO"
+        },
+        {
+          "text": "3ayz",
+          "category": "FRANCO"
+        },
+        {
+          "text": "delete",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "للـ",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "files",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "دى",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "cs_afe_10",
+      "category": "arabic_franco_english",
+      "input_text": "يا جماعة sorry على el delay ده",
+      "expected_sentence_language": "mixed_arabic_franco_english",
+      "predicted_sentence_language": "mixed_arabic_franco_english",
+      "dialect_assessment": "mixed_egyptian_franco_and_arabic_script",
+      "expected_model_invoked": false,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "يا جماعة sorry على الدلاي ده",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "يا جماعة sorry على الدلاي ده",
+      "normalized_text": "يا جماعة sorry على الدلاي ده",
+      "warnings": [],
+      "processing_time_ms": 95.08,
+      "predicted_tokens": [
+        {
+          "text": "يا",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "جماعة",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "sorry",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "على",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "delay",
+          "category": "FRANCO"
+        },
+        {
+          "text": "ده",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "struct_01",
+      "category": "urls_and_emails",
+      "input_text": "efra7o el site sha8al 3ala https://masr.edu.eg/portal/v1.",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "افرحوا السيت شغال على https://masr.edu.eg/portal/v1.",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "افرحوا الـ site شغال على https://masr.edu.eg/portal/v1.",
+      "normalized_text": "افرحوا الـ site شغال على https://masr.edu.eg/portal/v1.",
+      "warnings": [],
+      "processing_time_ms": 128.18,
+      "predicted_tokens": [
+        {
+          "text": "efra7o",
+          "category": "FRANCO"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "site",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "sha8al",
+          "category": "FRANCO"
+        },
+        {
+          "text": "3ala",
+          "category": "FRANCO"
+        },
+        {
+          "text": "https://masr.edu.eg/portal/v1",
+          "category": "URL"
+        },
+        {
+          "text": ".",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "struct_02",
+      "category": "urls_and_emails",
+      "input_text": "eb3atly el file 3ala sara.ahmed@mnu.edu.eg please!",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "ابعتلى الفيل على سارة.عحمد@mnu.edu.eg please!",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "ابعتلى الـ file على sara.ahmed@mnu.edu.eg please!",
+      "normalized_text": "ابعتلى الـ file على sara.ahmed@mnu.edu.eg please!",
+      "warnings": [],
+      "processing_time_ms": 105.38,
+      "predicted_tokens": [
+        {
+          "text": "eb3atly",
+          "category": "FRANCO"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "file",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "3ala",
+          "category": "FRANCO"
+        },
+        {
+          "text": "sara.ahmed@mnu.edu.eg",
+          "category": "EMAIL"
+        },
+        {
+          "text": "please",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "!",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "struct_03",
+      "category": "urls_and_emails",
+      "input_text": "check www.github.com/MasriNLP aw support@masrinlp.org",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "check www.github.com/MasriNLP aw support@masrinlp.org",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "check www.github.com/MasriNLP او support@masrinlp.org",
+      "normalized_text": "check www.github.com/MasriNLP أو support@masrinlp.org",
+      "warnings": [],
+      "processing_time_ms": 46.91,
+      "predicted_tokens": [
+        {
+          "text": "check",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "www.github.com/MasriNLP",
+          "category": "URL"
+        },
+        {
+          "text": "aw",
+          "category": "FRANCO"
+        },
+        {
+          "text": "support@masrinlp.org",
+          "category": "EMAIL"
+        }
+      ]
+    },
+    {
+      "id": "struct_04",
+      "category": "urls_and_emails",
+      "input_text": "@ahmed_ali shoft el post da? #MasriNLP #مصر",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "@ahmed_ali شوفت البوست ده؟ #MasriNLP #مصر",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "@ahmed_ali شفت الـ post ده? #MasriNLP #مصر",
+      "normalized_text": "@ahmed_ali شفت الـ post ده? #MasriNLP #مصر",
+      "warnings": [],
+      "processing_time_ms": 66.47,
+      "predicted_tokens": [
+        {
+          "text": "@ahmed_ali",
+          "category": "MENTION"
+        },
+        {
+          "text": "shoft",
+          "category": "FRANCO"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "post",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "da",
+          "category": "FRANCO"
+        },
+        {
+          "text": "?",
+          "category": "PUNCTUATION"
+        },
+        {
+          "text": "#MasriNLP",
+          "category": "HASHTAG"
+        },
+        {
+          "text": "#مصر",
+          "category": "HASHTAG"
+        }
+      ]
+    },
+    {
+      "id": "struct_05",
+      "category": "urls_and_emails",
+      "input_text": "https://example.org/test?lang=ar&mode=1",
+      "expected_sentence_language": "structured_only",
+      "predicted_sentence_language": "structured_only",
+      "dialect_assessment": "non_dialectal_or_uncertain",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "https://example.org/test?lang=ar&mode=1",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "https://example.org/test?lang=ar&mode=1",
+      "normalized_text": "https://example.org/test?lang=ar&mode=1",
+      "warnings": [],
+      "processing_time_ms": 0.05,
+      "predicted_tokens": [
+        {
+          "text": "https://example.org/test?lang=ar&mode=1",
+          "category": "URL"
+        }
+      ]
+    },
+    {
+      "id": "struct_06",
+      "category": "urls_and_emails",
+      "input_text": "ابعتلي على dev-team@company-eg.com دلوقتى 😊",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_with_egyptian_lexical_markers",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "ابعتلي على dev-team@company-eg.com دلوقتى 😊",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "ابعتلي على dev-team@company-eg.com دلوقتى 😊",
+      "normalized_text": "ابعتلي على dev-team@company-eg.com دلوقتي 😊",
+      "warnings": [
+        "Arabic script detected with Egyptian lexical markers; script alone does not prove dialect."
+      ],
+      "processing_time_ms": 0.12,
+      "predicted_tokens": [
+        {
+          "text": "ابعتلي",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "على",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "dev-team@company-eg.com",
+          "category": "EMAIL"
+        },
+        {
+          "text": "دلوقتى",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "😊",
+          "category": "EMOJI"
+        }
+      ]
+    },
+    {
+      "id": "struct_07",
+      "category": "urls_and_emails",
+      "input_text": "el link da https://nlp.eg/demo?q=3ayza mashy?",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "اللينك ده https://nlp.eg/demo?q=عايزة ماشي؟",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "الـ link ده https://nlp.eg/demo?q=3ayza ماشى?",
+      "normalized_text": "الـ link ده https://nlp.eg/demo?q=3ayza ماشي?",
+      "warnings": [],
+      "processing_time_ms": 64.68,
+      "predicted_tokens": [
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "link",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "da",
+          "category": "FRANCO"
+        },
+        {
+          "text": "https://nlp.eg/demo?q=3ayza",
+          "category": "URL"
+        },
+        {
+          "text": "mashy",
+          "category": "FRANCO"
+        },
+        {
+          "text": "?",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "struct_08",
+      "category": "urls_and_emails",
+      "input_text": "enta gamed awy ya @omar_99 🔥🇪🇬",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "انت جامد اوى يا @omar_99 🔥🇪🇬",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انت جامد اوى يا @omar_99 🔥🇪🇬",
+      "normalized_text": "أنت جامد أوي يا @omar_99 🔥🇪🇬",
+      "warnings": [],
+      "processing_time_ms": 144.82,
+      "predicted_tokens": [
+        {
+          "text": "enta",
+          "category": "FRANCO"
+        },
+        {
+          "text": "gamed",
+          "category": "FRANCO"
+        },
+        {
+          "text": "awy",
+          "category": "FRANCO"
+        },
+        {
+          "text": "ya",
+          "category": "FRANCO"
+        },
+        {
+          "text": "@omar_99",
+          "category": "MENTION"
+        },
+        {
+          "text": "🔥",
+          "category": "EMOJI"
+        },
+        {
+          "text": "🇪🇬",
+          "category": "EMOJI"
+        }
+      ]
+    },
+    {
+      "id": "num_01",
+      "category": "numeric_values",
+      "input_text": "el order b 250.50 EGP w hayewsal 12/08/2026",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "الاردر ب 250.50 EGP وهيوصل 12/08/2026",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "الـ order b 250.50 EGP وهيوصل 12/08/2026",
+      "normalized_text": "الـ order b 250.50 EGP وهيوصل 12/08/2026",
+      "warnings": [
+        "Unclassified token 'b' marked as UNKNOWN."
+      ],
+      "processing_time_ms": 77.53,
+      "predicted_tokens": [
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "order",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "b",
+          "category": "UNKNOWN"
+        },
+        {
+          "text": "250.50",
+          "category": "NUMBER"
+        },
+        {
+          "text": "EGP",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "w",
+          "category": "FRANCO"
+        },
+        {
+          "text": "hayewsal",
+          "category": "FRANCO"
+        },
+        {
+          "text": "12/08/2026",
+          "category": "NUMBER"
+        }
+      ]
+    },
+    {
+      "id": "num_02",
+      "category": "numeric_values",
+      "input_text": "el discount 35% l2awel 100 user",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "الديسكونت 35% لأول 100 كيسر",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "ال discount 35% لأول 100 user",
+      "normalized_text": "ال discount 35% لأول 100 user",
+      "warnings": [
+        "Unclassified token 'discount' marked as UNKNOWN."
+      ],
+      "processing_time_ms": 65.07,
+      "predicted_tokens": [
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "discount",
+          "category": "UNKNOWN"
+        },
+        {
+          "text": "35%",
+          "category": "NUMBER"
+        },
+        {
+          "text": "l2awel",
+          "category": "FRANCO"
+        },
+        {
+          "text": "100",
+          "category": "NUMBER"
+        },
+        {
+          "text": "user",
+          "category": "ENGLISH"
+        }
+      ]
+    },
+    {
+      "id": "num_03",
+      "category": "numeric_values",
+      "input_text": "el subscription $19.99 kol shahr",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "السوبستريون $19.99 كل شهر",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "الـ subscription $19.99 كل شهر",
+      "normalized_text": "الـ subscription $19.99 كل شهر",
+      "warnings": [],
+      "processing_time_ms": 73.44,
+      "predicted_tokens": [
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "subscription",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "$19.99",
+          "category": "NUMBER"
+        },
+        {
+          "text": "kol",
+          "category": "FRANCO"
+        },
+        {
+          "text": "shahr",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "num_04",
+      "category": "numeric_values",
+      "input_text": "el meeting el sa3a 10:30 youm 2026-12-08",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "الميتنج الساعة 10:30 يوم 2026-12-08",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "الـ meeting الساعة 10:30 يوم 2026-12-08",
+      "normalized_text": "الـ meeting الساعة 10:30 يوم 2026-12-08",
+      "warnings": [],
+      "processing_time_ms": 88.6,
+      "predicted_tokens": [
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "meeting",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "sa3a",
+          "category": "FRANCO"
+        },
+        {
+          "text": "10:30",
+          "category": "NUMBER"
+        },
+        {
+          "text": "youm",
+          "category": "FRANCO"
+        },
+        {
+          "text": "2026-12-08",
+          "category": "NUMBER"
+        }
+      ]
+    },
+    {
+      "id": "num_05",
+      "category": "numeric_values",
+      "input_text": "التقرير خلص بنسبة 98% في 2026",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_only_dialect_unverified",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "الاقرار خلص بنسبة 98% في 2026",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "التقرير خلص بنسبة 98% في 2026",
+      "normalized_text": "التقرير خلص بنسبة 98% في 2026",
+      "warnings": [
+        "Arabic script detected; Egyptian dialect cannot be reliably inferred from Arabic script alone."
+      ],
+      "processing_time_ms": 0.12,
+      "predicted_tokens": [
+        {
+          "text": "التقرير",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "خلص",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "بنسبة",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "98%",
+          "category": "NUMBER"
+        },
+        {
+          "text": "في",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "2026",
+          "category": "NUMBER"
+        }
+      ]
+    },
+    {
+      "id": "num_06",
+      "category": "numeric_values",
+      "input_text": "انا جبت 150000 نقطة النهارده",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_only_dialect_unverified",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "انا جبت 150000 نقاط النهارده",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انا جبت 150000 نقطة النهارده",
+      "normalized_text": "أنا جبت 150000 نقطة النهاردة",
+      "warnings": [
+        "Arabic script detected; Egyptian dialect cannot be reliably inferred from Arabic script alone."
+      ],
+      "processing_time_ms": 0.11,
+      "predicted_tokens": [
+        {
+          "text": "انا",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "جبت",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "150000",
+          "category": "NUMBER"
+        },
+        {
+          "text": "نقطة",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "النهارده",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "num_07",
+      "category": "numeric_values",
+      "input_text": "السعر ١٢٥ جنيه فقط",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_only_dialect_unverified",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "السعر ١٢٥ جنيه فقط",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "السعر ١٢٥ جنيه فقط",
+      "normalized_text": "السعر ١٢٥ جنيه فقط",
+      "warnings": [
+        "Arabic script detected; Egyptian dialect cannot be reliably inferred from Arabic script alone."
+      ],
+      "processing_time_ms": 0.17,
+      "predicted_tokens": [
+        {
+          "text": "السعر",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "١٢٥",
+          "category": "NUMBER"
+        },
+        {
+          "text": "جنيه",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "فقط",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "num_08",
+      "category": "numeric_values",
+      "input_text": "3ayza 2 coffee w 3 tea",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "عايزة 2 كوفي و 3 تيا",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "عايزة 2 كوفي و 3 tea",
+      "normalized_text": "عايزة 2 كوفي و 3 tea",
+      "warnings": [
+        "Unclassified token 'tea' marked as UNKNOWN."
+      ],
+      "processing_time_ms": 96.36,
+      "predicted_tokens": [
+        {
+          "text": "3ayza",
+          "category": "FRANCO"
+        },
+        {
+          "text": "2",
+          "category": "NUMBER"
+        },
+        {
+          "text": "coffee",
+          "category": "FRANCO"
+        },
+        {
+          "text": "w",
+          "category": "FRANCO"
+        },
+        {
+          "text": "3",
+          "category": "NUMBER"
+        },
+        {
+          "text": "tea",
+          "category": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "neg_01",
+      "category": "negation",
+      "input_text": "mafeesh ay moshkela delwa2ty",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "مفيش اي مشكلة دلوقتي",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "مفيش اي مشكلة دلوقتي",
+      "normalized_text": "مفيش أي مشكلة دلوقتي",
+      "warnings": [],
+      "processing_time_ms": 297.92,
+      "predicted_tokens": [
+        {
+          "text": "mafeesh",
+          "category": "FRANCO"
+        },
+        {
+          "text": "ay",
+          "category": "FRANCO"
+        },
+        {
+          "text": "moshkela",
+          "category": "FRANCO"
+        },
+        {
+          "text": "delwa2ty",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "neg_02",
+      "category": "negation",
+      "input_text": "ana ma3andish wa2t lel meeting da",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "انا معنديش وقت للميتنج ده",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انا معنديش وقت للـ meeting ده",
+      "normalized_text": "أنا معنديش وقت للـ meeting ده",
+      "warnings": [],
+      "processing_time_ms": 202.72,
+      "predicted_tokens": [
+        {
+          "text": "ana",
+          "category": "FRANCO"
+        },
+        {
+          "text": "ma3andish",
+          "category": "FRANCO"
+        },
+        {
+          "text": "wa2t",
+          "category": "FRANCO"
+        },
+        {
+          "text": "lel",
+          "category": "FRANCO"
+        },
+        {
+          "text": "meeting",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "da",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "neg_03",
+      "category": "negation",
+      "input_text": "مفيش حاجه شغاله من الصبح",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_with_egyptian_lexical_markers",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "مفيش حاجه شغاله من الصباح",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "مفيش حاجه شغاله من الصبح",
+      "normalized_text": "مفيش حاجة شغاله من الصبح",
+      "warnings": [
+        "Arabic script detected with Egyptian lexical markers; script alone does not prove dialect."
+      ],
+      "processing_time_ms": 0.1,
+      "predicted_tokens": [
+        {
+          "text": "مفيش",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "حاجه",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "شغاله",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "من",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "الصبح",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "neg_04",
+      "category": "negation",
+      "input_text": "مش عايزه الغي الـ order ده",
+      "expected_sentence_language": "mixed_arabic_english",
+      "predicted_sentence_language": "mixed_arabic_english",
+      "dialect_assessment": "arabic_script_with_egyptian_lexical_markers",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "مش عايزه الغي الـ order ده",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "مش عايزه الغي الـ order ده",
+      "normalized_text": "مش عايزة الغي الـ order ده",
+      "warnings": [
+        "Arabic script detected with Egyptian lexical markers; script alone does not prove dialect."
+      ],
+      "processing_time_ms": 0.13,
+      "predicted_tokens": [
+        {
+          "text": "مش",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "عايزه",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "الغي",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "الـ",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "order",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "ده",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "neg_05",
+      "category": "negation",
+      "input_text": "la2 ana mesh raye7 el shoghl",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "لأ أنا مش رايح الشغل",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "لأ أنا مش رايح الشغل",
+      "normalized_text": "لأ أنا مش رايح الشغل",
+      "warnings": [],
+      "processing_time_ms": 285.85,
+      "predicted_tokens": [
+        {
+          "text": "la2",
+          "category": "FRANCO"
+        },
+        {
+          "text": "ana",
+          "category": "FRANCO"
+        },
+        {
+          "text": "mesh",
+          "category": "FRANCO"
+        },
+        {
+          "text": "raye7",
+          "category": "FRANCO"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "shoghl",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "neg_06",
+      "category": "negation",
+      "input_text": "el system msh error bas slow shwaya",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "السيستم مش ارر بس سلو شوية",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "الـ system مش error بس slow شوية",
+      "normalized_text": "الـ system مش error بس slow شوية",
+      "warnings": [],
+      "processing_time_ms": 88.28,
+      "predicted_tokens": [
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "system",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "msh",
+          "category": "FRANCO"
+        },
+        {
+          "text": "error",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "bas",
+          "category": "FRANCO"
+        },
+        {
+          "text": "slow",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "shwaya",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "rep_01",
+      "category": "repeated_characters",
+      "input_text": "anaaaa 3ayzaaa anaaam",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "اناااا عايزاااا اناام",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انا عايزة انام",
+      "normalized_text": "أنا عايزة انام",
+      "warnings": [],
+      "processing_time_ms": 206.1,
+      "predicted_tokens": [
+        {
+          "text": "anaaaa",
+          "category": "FRANCO"
+        },
+        {
+          "text": "3ayzaaa",
+          "category": "FRANCO"
+        },
+        {
+          "text": "anaaam",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "rep_02",
+      "category": "repeated_characters",
+      "input_text": "shokran keteeeer bgdddd!!!!",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "شكرا كتيييير بجددد!!!!",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "شكرا كتير بجد!!!!",
+      "normalized_text": "شكرا كتير بجد!",
+      "warnings": [],
+      "processing_time_ms": 184.69,
+      "predicted_tokens": [
+        {
+          "text": "shokran",
+          "category": "FRANCO"
+        },
+        {
+          "text": "keteeeer",
+          "category": "FRANCO"
+        },
+        {
+          "text": "bgdddd",
+          "category": "FRANCO"
+        },
+        {
+          "text": "!!!!",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "rep_03",
+      "category": "repeated_characters",
+      "input_text": "الاب مـــــش شغــــال خالص؟؟؟؟",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_only_dialect_unverified",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "الاب مــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ",
+      "raw_byt5_reached_eos": false,
+      "code_switching_output": "الاب مـــــش شغــــال خالص؟؟؟؟",
+      "normalized_text": "الاب مش شغال خالص؟",
+      "warnings": [
+        "Arabic script detected; Egyptian dialect cannot be reliably inferred from Arabic script alone."
+      ],
+      "processing_time_ms": 0.1,
+      "predicted_tokens": [
+        {
+          "text": "الاب",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "مـــــش",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "شغــــال",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "خالص",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "؟؟؟؟",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "rep_04",
+      "category": "repeated_characters",
+      "input_text": "ممكن تساعدني في الـ project؟؟؟",
+      "expected_sentence_language": "mixed_arabic_english",
+      "predicted_sentence_language": "mixed_arabic_english",
+      "dialect_assessment": "arabic_script_with_egyptian_lexical_markers",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "ممكن تساعدني في الـ project؟؟؟؟",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "ممكن تساعدني في الـ project؟؟؟",
+      "normalized_text": "ممكن تساعدني في الـ project؟",
+      "warnings": [
+        "Arabic script detected with Egyptian lexical markers; script alone does not prove dialect."
+      ],
+      "processing_time_ms": 0.13,
+      "predicted_tokens": [
+        {
+          "text": "ممكن",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "تساعدني",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "في",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "الـ",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "project",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "؟؟؟",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "rep_05",
+      "category": "repeated_characters",
+      "input_text": "33 marra arooo7 w ma3refsh",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "33 مرة ارووووح ومعرفش",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "33 مرة اروح ومعرفش",
+      "normalized_text": "33 مرة أروح ومعرفش",
+      "warnings": [],
+      "processing_time_ms": 162.29,
+      "predicted_tokens": [
+        {
+          "text": "33",
+          "category": "NUMBER"
+        },
+        {
+          "text": "marra",
+          "category": "FRANCO"
+        },
+        {
+          "text": "arooo7",
+          "category": "FRANCO"
+        },
+        {
+          "text": "w",
+          "category": "FRANCO"
+        },
+        {
+          "text": "ma3refsh",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "rep_06",
+      "category": "repeated_characters",
+      "input_text": "helloooo team, el server downnnnn",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": null,
+      "raw_byt5_output": "هللوووو تام , السرفر دونننن",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "helloooo team, الـ server downnnnn",
+      "normalized_text": "helloooo team, الـ server downnnnn",
+      "warnings": [],
+      "processing_time_ms": 0.14,
+      "predicted_tokens": [
+        {
+          "text": "helloooo",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "team",
+          "category": "ENGLISH"
+        },
+        {
+          "text": ",",
+          "category": "PUNCTUATION"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "server",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "downnnnn",
+          "category": "ENGLISH"
+        }
+      ]
+    },
+    {
+      "id": "amb_01",
+      "category": "ambiguous_tokens",
+      "input_text": "may",
+      "expected_sentence_language": "ambiguous",
+      "predicted_sentence_language": "ambiguous",
+      "dialect_assessment": "non_dialectal_or_uncertain",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "ماي",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "may",
+      "normalized_text": "may",
+      "warnings": [
+        "Ambiguous token 'may' (candidates: ENGLISH, FRANCO)."
+      ],
+      "processing_time_ms": 0.06,
+      "predicted_tokens": [
+        {
+          "text": "may",
+          "category": "AMBIGUOUS"
+        }
+      ]
+    },
+    {
+      "id": "amb_02",
+      "category": "ambiguous_tokens",
+      "input_text": "ana 3ayza may",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "انا عايزة ماي",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انا عايزة may",
+      "normalized_text": "أنا عايزة may",
+      "warnings": [
+        "Ambiguous token 'may' (candidates: ENGLISH, FRANCO)."
+      ],
+      "processing_time_ms": 96.24,
+      "predicted_tokens": [
+        {
+          "text": "ana",
+          "category": "FRANCO"
+        },
+        {
+          "text": "3ayza",
+          "category": "FRANCO"
+        },
+        {
+          "text": "may",
+          "category": "AMBIGUOUS"
+        }
+      ]
+    },
+    {
+      "id": "amb_03",
+      "category": "ambiguous_tokens",
+      "input_text": "ana we enta fel gam3a",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "انا وانت فى الجامعة",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انا وانت فى الجامعة",
+      "normalized_text": "أنا وأنت في الجامعة",
+      "warnings": [],
+      "processing_time_ms": 199.95,
+      "predicted_tokens": [
+        {
+          "text": "ana",
+          "category": "FRANCO"
+        },
+        {
+          "text": "we",
+          "category": "FRANCO"
+        },
+        {
+          "text": "enta",
+          "category": "FRANCO"
+        },
+        {
+          "text": "fel",
+          "category": "FRANCO"
+        },
+        {
+          "text": "gam3a",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "amb_04",
+      "category": "ambiguous_tokens",
+      "input_text": "we need to test the pipeline",
+      "expected_sentence_language": "english",
+      "predicted_sentence_language": "english",
+      "dialect_assessment": "english_latin_script",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "ونيت تي تست البيبلين",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "we need to test the pipeline",
+      "normalized_text": "we need to test the pipeline",
+      "warnings": [],
+      "processing_time_ms": 0.14,
+      "predicted_tokens": [
+        {
+          "text": "we",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "need",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "to",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "test",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "the",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "pipeline",
+          "category": "ENGLISH"
+        }
+      ]
+    },
+    {
+      "id": "amb_05",
+      "category": "ambiguous_tokens",
+      "input_text": "fee",
+      "expected_sentence_language": "ambiguous",
+      "predicted_sentence_language": "ambiguous",
+      "dialect_assessment": "non_dialectal_or_uncertain",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "في",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "fee",
+      "normalized_text": "fee",
+      "warnings": [
+        "Ambiguous token 'fee' (candidates: ENGLISH, FRANCO)."
+      ],
+      "processing_time_ms": 0.06,
+      "predicted_tokens": [
+        {
+          "text": "fee",
+          "category": "AMBIGUOUS"
+        }
+      ]
+    },
+    {
+      "id": "amb_06",
+      "category": "ambiguous_tokens",
+      "input_text": "tab keda eh el 7al",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "طب كده ايه الحل",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "طب كده ايه الحل",
+      "normalized_text": "طب كده إيه الحل",
+      "warnings": [],
+      "processing_time_ms": 213.05,
+      "predicted_tokens": [
+        {
+          "text": "tab",
+          "category": "FRANCO"
+        },
+        {
+          "text": "keda",
+          "category": "FRANCO"
+        },
+        {
+          "text": "eh",
+          "category": "FRANCO"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "7al",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "long_01",
+      "category": "long_and_malformed",
+      "input_text": "   ana \t\n  msh   fahma   7aga   khalas   ",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "انا مش فاهمة حاجة خلاص",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انا مش فاهمة حاجة خلاص",
+      "normalized_text": "أنا مش فاهمة حاجة خلاص",
+      "warnings": [],
+      "processing_time_ms": 269.92,
+      "predicted_tokens": [
+        {
+          "text": "ana",
+          "category": "FRANCO"
+        },
+        {
+          "text": "msh",
+          "category": "FRANCO"
+        },
+        {
+          "text": "fahma",
+          "category": "FRANCO"
+        },
+        {
+          "text": "7aga",
+          "category": "FRANCO"
+        },
+        {
+          "text": "khalas",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "long_02",
+      "category": "long_and_malformed",
+      "input_text": "أنا​ عايزه‌ اروح﻿ الجامعه",
+      "expected_sentence_language": "arabic_script",
+      "predicted_sentence_language": "arabic_script",
+      "dialect_assessment": "arabic_script_with_egyptian_lexical_markers",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "أنا عايزه‌ اروح﻿ الجامعه",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "أنا عايزه اروح الجامعه",
+      "normalized_text": "أنا عايزة أروح الجامعة",
+      "warnings": [
+        "Arabic script detected with Egyptian lexical markers; script alone does not prove dialect."
+      ],
+      "processing_time_ms": 0.09,
+      "predicted_tokens": [
+        {
+          "text": "أنا",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "عايزه",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "اروح",
+          "category": "ARABIC_SCRIPT"
+        },
+        {
+          "text": "الجامعه",
+          "category": "ARABIC_SCRIPT"
+        }
+      ]
+    },
+    {
+      "id": "long_03",
+      "category": "long_and_malformed",
+      "input_text": "ana msh 3aref a3mel eh fel moshkela de la2eny 7awelt akter men marra aroo7 el gam3a w as2al el nas henak bas kol marra by2ololy estana le bokra w kaman el system wa2ef w msh sha8al khalas w ana ma3andish wa2t akter men keda 3ashan el deadline 2orayeb gedan",
+      "expected_sentence_language": "mixed_franco_english",
+      "predicted_sentence_language": "mixed_franco_english",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "انا مش عارف اعمل ايه في المشكلة دي لانى حاولت اكتر من مرة اروح الجامعة واسأل الناس هناك بس كل مرة بيقولولى استنى لبكرة وكمان السيستم واقف ومش شغال خلاص وانا معنديش وقت اكتر من ك",
+      "raw_byt5_reached_eos": false,
+      "code_switching_output": "انا مش عارف اعمل ايه في المشكلة دي لاني حولت اكتر men مرة اروح الجامعة واسأل الناس هناك بس كل مرة بيقولولي estana le بكرة وكمان الـ system واقف ومش شغال خلاص وانا معنديش وقت اكتر men كده عشان الـ deadline قرايب جدا",
+      "normalized_text": "أنا مش عارف أعمل إيه في المشكلة دي لاني حولت أكثر men مرة أروح الجامعة واسأل الناس هناك بس كل مرة بيقولولي estana le بكرة وكمان الـ system واقف ومش شغال خلاص وأنا معنديش وقت أكثر men كده عشان الـ deadline قرايب جدا",
+      "warnings": [
+        "Long input (256 chars); Franco spans above 180 chars are chunked safely.",
+        "Ambiguous token 'men' (candidates: ENGLISH, FRANCO).",
+        "Unclassified token 'estana' marked as UNKNOWN.",
+        "Unclassified token 'le' marked as UNKNOWN."
+      ],
+      "processing_time_ms": 735.64,
+      "predicted_tokens": [
+        {
+          "text": "ana",
+          "category": "FRANCO"
+        },
+        {
+          "text": "msh",
+          "category": "FRANCO"
+        },
+        {
+          "text": "3aref",
+          "category": "FRANCO"
+        },
+        {
+          "text": "a3mel",
+          "category": "FRANCO"
+        },
+        {
+          "text": "eh",
+          "category": "FRANCO"
+        },
+        {
+          "text": "fel",
+          "category": "FRANCO"
+        },
+        {
+          "text": "moshkela",
+          "category": "FRANCO"
+        },
+        {
+          "text": "de",
+          "category": "FRANCO"
+        },
+        {
+          "text": "la2eny",
+          "category": "FRANCO"
+        },
+        {
+          "text": "7awelt",
+          "category": "FRANCO"
+        },
+        {
+          "text": "akter",
+          "category": "FRANCO"
+        },
+        {
+          "text": "men",
+          "category": "AMBIGUOUS"
+        },
+        {
+          "text": "marra",
+          "category": "FRANCO"
+        },
+        {
+          "text": "aroo7",
+          "category": "FRANCO"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "gam3a",
+          "category": "FRANCO"
+        },
+        {
+          "text": "w",
+          "category": "FRANCO"
+        },
+        {
+          "text": "as2al",
+          "category": "FRANCO"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "nas",
+          "category": "FRANCO"
+        },
+        {
+          "text": "henak",
+          "category": "FRANCO"
+        },
+        {
+          "text": "bas",
+          "category": "FRANCO"
+        },
+        {
+          "text": "kol",
+          "category": "FRANCO"
+        },
+        {
+          "text": "marra",
+          "category": "FRANCO"
+        },
+        {
+          "text": "by2ololy",
+          "category": "FRANCO"
+        },
+        {
+          "text": "estana",
+          "category": "UNKNOWN"
+        },
+        {
+          "text": "le",
+          "category": "UNKNOWN"
+        },
+        {
+          "text": "bokra",
+          "category": "FRANCO"
+        },
+        {
+          "text": "w",
+          "category": "FRANCO"
+        },
+        {
+          "text": "kaman",
+          "category": "FRANCO"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "system",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "wa2ef",
+          "category": "FRANCO"
+        },
+        {
+          "text": "w",
+          "category": "FRANCO"
+        },
+        {
+          "text": "msh",
+          "category": "FRANCO"
+        },
+        {
+          "text": "sha8al",
+          "category": "FRANCO"
+        },
+        {
+          "text": "khalas",
+          "category": "FRANCO"
+        },
+        {
+          "text": "w",
+          "category": "FRANCO"
+        },
+        {
+          "text": "ana",
+          "category": "FRANCO"
+        },
+        {
+          "text": "ma3andish",
+          "category": "FRANCO"
+        },
+        {
+          "text": "wa2t",
+          "category": "FRANCO"
+        },
+        {
+          "text": "akter",
+          "category": "FRANCO"
+        },
+        {
+          "text": "men",
+          "category": "AMBIGUOUS"
+        },
+        {
+          "text": "keda",
+          "category": "FRANCO"
+        },
+        {
+          "text": "3ashan",
+          "category": "FRANCO"
+        },
+        {
+          "text": "el",
+          "category": "FRANCO"
+        },
+        {
+          "text": "deadline",
+          "category": "ENGLISH"
+        },
+        {
+          "text": "2orayeb",
+          "category": "FRANCO"
+        },
+        {
+          "text": "gedan",
+          "category": "FRANCO"
+        }
+      ]
+    },
+    {
+      "id": "long_04",
+      "category": "long_and_malformed",
+      "input_text": "??? !!! ... --- ***",
+      "expected_sentence_language": "structured_only",
+      "predicted_sentence_language": "structured_only",
+      "dialect_assessment": "non_dialectal_or_uncertain",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "??? !!! ... --- ***",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "??? !!! ... --- ***",
+      "normalized_text": "? ! ... --- ***",
+      "warnings": [],
+      "processing_time_ms": 0.09,
+      "predicted_tokens": [
+        {
+          "text": "???",
+          "category": "PUNCTUATION"
+        },
+        {
+          "text": "!!!",
+          "category": "PUNCTUATION"
+        },
+        {
+          "text": "...",
+          "category": "PUNCTUATION"
+        },
+        {
+          "text": "---",
+          "category": "PUNCTUATION"
+        },
+        {
+          "text": "***",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "long_05",
+      "category": "long_and_malformed",
+      "input_text": "qxzm xkcd404 ???",
+      "expected_sentence_language": "unknown",
+      "predicted_sentence_language": "unknown",
+      "dialect_assessment": "non_dialectal_or_uncertain",
+      "expected_model_invoked": false,
+      "actual_model_used": null,
+      "raw_byt5_output": "قرام ككد404 ؟؟؟",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "qxzm xkcd404 ???",
+      "normalized_text": "qxzm xkcd404 ?",
+      "warnings": [
+        "Unclassified token 'qxzm' marked as UNKNOWN.",
+        "Unclassified token 'xkcd404' marked as UNKNOWN."
+      ],
+      "processing_time_ms": 0.11,
+      "predicted_tokens": [
+        {
+          "text": "qxzm",
+          "category": "UNKNOWN"
+        },
+        {
+          "text": "xkcd404",
+          "category": "UNKNOWN"
+        },
+        {
+          "text": "???",
+          "category": "PUNCTUATION"
+        }
+      ]
+    },
+    {
+      "id": "long_06",
+      "category": "long_and_malformed",
+      "input_text": "ana3ayzaaroo7 elgam3a ... momken??",
+      "expected_sentence_language": "franco",
+      "predicted_sentence_language": "franco",
+      "dialect_assessment": "egyptian_franco_orthography_detected",
+      "expected_model_invoked": true,
+      "actual_model_used": "byt5_short_expanded_v1",
+      "raw_byt5_output": "انعيزروح الجامعة ... ممكن ؟؟",
+      "raw_byt5_reached_eos": true,
+      "code_switching_output": "انعيزاروح الجامعة ... ممكن??",
+      "normalized_text": "انعيزاروح الجامعة ... ممكن?",
+      "warnings": [],
+      "processing_time_ms": 186.5,
+      "predicted_tokens": [
+        {
+          "text": "ana3ayzaaroo7",
+          "category": "FRANCO"
+        },
+        {
+          "text": "elgam3a",
+          "category": "FRANCO"
+        },
+        {
+          "text": "...",
+          "category": "PUNCTUATION"
+        },
+        {
+          "text": "momken",
+          "category": "FRANCO"
+        },
+        {
+          "text": "??",
+          "category": "PUNCTUATION"
+        }
+      ]
+    }
+  ]
+}

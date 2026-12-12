@@ -1,0 +1,247 @@
+{
+  "audited_utc": "2026-12-12T16:48:12Z",
+  "total_locked_test_samples": 5771,
+  "transliteration": {
+    "dataset": "MBZUAI-Paris/Egyptian-SFT-Mixture (transliteration_efc)",
+    "columns": [
+      "id",
+      "franco",
+      "arabic",
+      "source",
+      "original_direction",
+      "group_id"
+    ],
+    "split_counts": {
+      "train_original": 14434,
+      "validation_original": 1816,
+      "test_locked": 1800,
+      "short_text_train_final": 12412,
+      "short_text_val_final": 1692
+    },
+    "test_null_counts": {
+      "id": 0,
+      "franco": 0,
+      "arabic": 0,
+      "source": 0,
+      "original_direction": 0,
+      "group_id": 0
+    },
+    "test_internal_exact_duplicates_franco_arabic": 0,
+    "test_internal_repeated_franco": 0,
+    "test_internal_repeated_arabic": 5,
+    "test_direction_counts": {
+      "arabic_to_franco": 933,
+      "franco_to_arabic": 867
+    },
+    "test_length_stats": {
+      "franco_words_min": 44,
+      "franco_words_median": 73.0,
+      "franco_words_mean": 73.48,
+      "franco_words_p95": 86.0,
+      "franco_words_max": 118,
+      "short_le_20_words_count": 0,
+      "medium_21_to_60_words_count": 47,
+      "long_gt_60_words_count": 1753,
+      "arabic_words_median": 64.0,
+      "arabic_words_max": 69,
+      "franco_chars_median": 412.0,
+      "franco_chars_max": 781,
+      "arabic_chars_median": 331.0,
+      "arabic_chars_max": 602,
+      "has_arabizi_digits_count": 1796,
+      "has_arabic_in_franco_count": 0,
+      "has_latin_in_arabic_reference_count": 262
+    },
+    "leakage_checks": {
+      "id_train_vs_validation": 0,
+      "id_train_vs_test": 0,
+      "id_validation_vs_test": 0,
+      "group_id_train_vs_validation": 0,
+      "group_id_train_vs_test": 0,
+      "group_id_validation_vs_test": 0,
+      "franco_train_vs_validation": 0,
+      "franco_train_vs_test": 0,
+      "franco_validation_vs_test": 0,
+      "arabic_train_vs_validation": 0,
+      "arabic_train_vs_test": 0,
+      "arabic_validation_vs_test": 0,
+      "franco_norm_key_train_vs_validation": 0,
+      "franco_norm_key_train_vs_test": 0,
+      "franco_norm_key_validation_vs_test": 0,
+      "franco_shingle12_train_vs_test": 0,
+      "franco_shingle12_val_vs_test": 0,
+      "arabic_norm_key_train_vs_validation": 0,
+      "arabic_norm_key_train_vs_test": 0,
+      "arabic_norm_key_validation_vs_test": 0,
+      "arabic_shingle12_train_vs_test": 0,
+      "arabic_shingle12_val_vs_test": 0,
+      "short_train_vs_test_parent_id": 0,
+      "short_val_vs_test_parent_id": 0,
+      "short_train_vs_test_group_id": 0,
+      "short_val_vs_test_group_id": 0,
+      "short_train_vs_test_exact_franco": 0,
+      "short_val_vs_test_exact_franco": 0,
+      "short_train_vs_test_norm_franco": 0,
+      "short_val_vs_test_norm_franco": 0
+    },
+    "all_zero_leakage": true,
+    "historical_train_val_hashes_verified": {
+      "train_csv_sha256": "3a17687806c7854d7b02fb6cff46650c1187a1c8933203a820c5aca58736265f",
+      "validation_csv_sha256": "1a0b65dc9ffd8c54964434f56d4e2cb613128168445cafb8c20b3cb95b17ed2d",
+      "test_csv_sha256": "cda07dfcb153e801067688e71ac65aa650e4b06d7389d5fec466515c3a555dfa",
+      "short_train_manifest_csv_sha256": "9e3d5a7117fad786f56356c52da74eb9962e87e09696cca9592e49cc3b15e51d",
+      "short_val_manifest_csv_sha256": "c49ef4a5c590ec62b71a5ddd5a876690b7863a37aeb3d6ac9018204e5fd3eb26",
+      "run_config_val_hash_matches_val_manifest_row_order_note": "41f0f9da27e25df0f2b72b01c95f77b50a83ecf4b5621e32082872729cfe055c"
+    },
+    "short_text_v1_required_assessment": "NOT REQUIRED: data/splits/train.csv and validation.csv match Colab Seq2Seq SHA-256 hashes identically, results/byt5_short_expanded_v1/{train_manifest.csv,validation_manifest.csv,run_config.json} preserve the exact MasriNLP_05 derived subsets locally, and test.csv (1,800 rows) is the original Phase 01 locked split that was never filtered through short_text_v1."
+  },
+  "sentiment": {
+    "dataset": "ASTD (Arabic Sentiment Tweets Dataset)",
+    "columns": [
+      "raw_row_id",
+      "original_text",
+      "sentiment_text",
+      "original_label",
+      "canonical_label",
+      "exact_key",
+      "basic_norm_key",
+      "aggressive_norm_key",
+      "content_key",
+      "char_len",
+      "word_len",
+      "arabic_chars",
+      "latin_chars",
+      "has_arabic",
+      "has_latin",
+      "emoji_count",
+      "hashtag_count",
+      "has_negation",
+      "has_contrast",
+      "is_rt",
+      "group_id",
+      "split"
+    ],
+    "split_counts": {
+      "train": 7979,
+      "validation": 997,
+      "test_locked": 997
+    },
+    "test_class_distribution": {
+      "POSITIVE": 79,
+      "NEGATIVE": 168,
+      "MIXED": 83,
+      "OBJECTIVE": 667
+    },
+    "test_raw_label_distribution": {
+      "OBJ": 667,
+      "NEG": 168,
+      "NEUTRAL": 83,
+      "POS": 79
+    },
+    "canonical_matches_raw_mapping": true,
+    "all_labels_valid": true,
+    "test_empty_original_text": 0,
+    "leakage_checks": {
+      "raw_row_id_train_test": 0,
+      "raw_row_id_val_test": 0,
+      "group_id_train_test": 0,
+      "group_id_val_test": 0,
+      "exact_key_train_test": 0,
+      "exact_key_val_test": 0,
+      "basic_norm_key_train_test": 0,
+      "basic_norm_key_val_test": 0,
+      "aggressive_norm_key_train_test": 0,
+      "aggressive_norm_key_val_test": 0,
+      "content_key_train_test": 0,
+      "content_key_val_test": 0,
+      "shingle8_train_test": 0,
+      "shingle8_val_test": 0
+    },
+    "all_zero_leakage": true,
+    "test_csv_sha256_matches_manifest": true,
+    "official_astd_4class_unbalanced_test_count": 1999,
+    "semantic_and_domain_caveats": "Raw NEUTRAL label represents subjective MIXED tweets in the EMNLP 2015 paper (mapped strictly to MIXED). Dataset is heavily imbalanced (~66.9% OBJECTIVE) and dominated by 2014-2015 political/social Twitter discourse."
+  },
+  "intent": {
+    "dataset": "AmazonScience/massive (ar-SA official test split)",
+    "columns": [
+      "id",
+      "locale",
+      "partition",
+      "scenario",
+      "intent",
+      "utt",
+      "annot_utt",
+      "worker_id",
+      "slot_method",
+      "judgments"
+    ],
+    "split_counts": {
+      "train_clean": 11165,
+      "validation_official": 2033,
+      "test_locked_official": 2974
+    },
+    "unique_test_intents": 59,
+    "official_intents_total": 60,
+    "missing_official_intents_in_test": [
+      "cooking_query"
+    ],
+    "unique_test_scenarios": 18,
+    "official_scenarios_total": 18,
+    "all_test_intents_in_official_taxonomy": true,
+    "test_null_utt": 0,
+    "leakage_and_official_overlap": {
+      "id_train_test": 0,
+      "id_val_test": 0,
+      "exact_norm_key_rows_in_train": 163,
+      "exact_norm_key_rows_in_val": 107,
+      "intent_norm_key_rows_in_train": 172,
+      "intent_norm_key_rows_in_val": 112,
+      "total_test_rows_matching_train_or_val_norm_key": 284,
+      "unseen_clean_test_rows": 2690,
+      "internal_test_duplicate_intent_norm_keys": 72,
+      "train_test_overlapping_rows_same_label": 141,
+      "train_test_overlapping_rows_conflicting_label": 13
+    },
+    "test_parquet_sha256_matches_manifest": true,
+    "dialect_and_independence_disclosure": "MASSIVE ar-SA is Saudi/MSA localized Arabic, not native Egyptian Arabic. Moreover, because the official MASSIVE validation and test partitions were retained unchanged (2,033 / 2,974), any normalized utterances appearing in both official train and official test must be reported separately alongside the strictly unseen uncontaminated test subset."
+  },
+  "dev_benchmarks_vs_locked_tests": {
+    "phase03_dev_benchmark": {
+      "count": 92,
+      "overlap_translit_test_norm": 0,
+      "overlap_sentiment_test_norm": 0,
+      "overlap_intent_test_norm": 0
+    },
+    "phase04a_sentiment_dev_benchmark": {
+      "count": 96,
+      "overlap_translit_test_norm": 0,
+      "overlap_sentiment_test_norm": 0,
+      "overlap_intent_test_norm": 0
+    },
+    "phase05_intent_dev_benchmark": {
+      "count": 136,
+      "overlap_translit_test_norm": 0,
+      "overlap_sentiment_test_norm": 0,
+      "overlap_intent_test_norm": 0
+    },
+    "phase06_eval_benchmark": {
+      "count": 64,
+      "overlap_translit_test_norm": 0,
+      "overlap_sentiment_test_norm": 0,
+      "overlap_intent_test_norm": 0
+    },
+    "phase08b_sentiment_dev_probes": {
+      "count": 30,
+      "overlap_translit_test_norm": 0,
+      "overlap_sentiment_test_norm": 0,
+      "overlap_intent_test_norm": 0
+    },
+    "phase08b_franco_intent_probes": {
+      "count": 26,
+      "overlap_translit_test_norm": 0,
+      "overlap_sentiment_test_norm": 0,
+      "overlap_intent_test_norm": 0
+    }
+  }
+}

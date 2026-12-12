@@ -1,0 +1,1416 @@
+{
+  "captured_utc": "2026-12-12T14:57:11Z",
+  "phase": "before_phase_08b",
+  "cases": [
+    {
+      "id": "franco_positive_natiga",
+      "endpoint": "/api/v1/analyze",
+      "text": "ana far7ana awy bel natiga",
+      "http_ms_runs": [
+        302.55,
+        323.37,
+        321.37
+      ],
+      "http_mean_ms": 315.76,
+      "engine_ms_runs": [
+        269.87,
+        261.84,
+        270.41
+      ],
+      "engine_mean_ms": 267.37,
+      "timing_breakdown_ms": {
+        "language_detection": 0.14,
+        "transliteration_and_code_switching": 258.29,
+        "normalization": 0.0,
+        "sentiment": 6.27,
+        "intent": 5.63
+      },
+      "detected_language": "franco",
+      "raw_transliteration": "انا فرحانة اوى بالنتيجة",
+      "code_switching_output": "انا فرحانة اوى بالنتيجة",
+      "normalized_text": "أنا فرحانة أوي بالنتيجة",
+      "language_spans": [
+        {
+          "text": "ana",
+          "start": 0,
+          "end": 3,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "far7ana",
+          "start": 4,
+          "end": 11,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "arabizi_digit_convention"
+          ]
+        },
+        {
+          "text": "awy",
+          "start": 12,
+          "end": 15,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "bel",
+          "start": 16,
+          "end": 19,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "natiga",
+          "start": 20,
+          "end": 26,
+          "category": "FRANCO",
+          "is_uncertain": true,
+          "possible_categories": [
+            "FRANCO",
+            "UNKNOWN"
+          ],
+          "evidence": [
+            "no_decisive_lexical_or_orthographic_match",
+            "contextual_franco_neighborhood"
+          ]
+        }
+      ],
+      "sentiment": {
+        "original_text": "ana far7ana awy bel natiga",
+        "processed_text": "أنا فرحانة أوي بالنتيجة",
+        "sentiment": "POSITIVE",
+        "model_name": "exp_b_weighted_ce",
+        "class_scores": {
+          "POSITIVE": 0.864803,
+          "NEGATIVE": 0.024943,
+          "MIXED": 0.024336,
+          "OBJECTIVE": 0.085917
+        },
+        "score_type": "softmax_probability",
+        "warnings": [],
+        "processing_time_ms": 6.24,
+        "is_simulation": false,
+        "status": "completed"
+      },
+      "intent": {
+        "status": "completed",
+        "intent": "general_quirky",
+        "scenario": "general",
+        "model_name": "arabert_intent_sqrt_inverse_freq",
+        "processed_text": "أنا فرحانة أوي بالنتيجة"
+      },
+      "top_intents": [
+        {
+          "rank": 1,
+          "intent": "general_quirky",
+          "intent_id": 12,
+          "intent_english": "General Small Talk",
+          "intent_arabic": "محادثة عامة أو تعليق عابر",
+          "scenario": "general",
+          "score": 0.812158
+        },
+        {
+          "rank": 2,
+          "intent": "news_query",
+          "intent_id": 22,
+          "intent_english": "News Headlines Query",
+          "intent_arabic": "استعلام عن الأخبار",
+          "scenario": "news",
+          "score": 0.01732
+        },
+        {
+          "rank": 3,
+          "intent": "calendar_query",
+          "intent_id": 32,
+          "intent_english": "Query Calendar Events",
+          "intent_arabic": "استعلام عن المواعيد والتقويم",
+          "scenario": "calendar",
+          "score": 0.013181
+        }
+      ],
+      "prediction_status": {
+        "status": "completed",
+        "model_prediction_status": "confident",
+        "scope_status": "non_actionable_candidate",
+        "is_actionable_candidate": false,
+        "scope_evidence": [
+          "general_non_tool_scenario"
+        ],
+        "scope_warnings": [
+          "Input resembles conversational chitchat or commentary without an executable single assistant command."
+        ]
+      },
+      "warnings": [
+        "Input resembles conversational chitchat or commentary without an executable single assistant command."
+      ],
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      },
+      "devices_used": {
+        "transliteration": "cuda",
+        "sentiment": "cuda",
+        "intent": "cuda"
+      }
+    },
+    {
+      "id": "franco_only_natiga",
+      "endpoint": "/api/v1/transliterate",
+      "text": "ana far7ana awy bel natiga",
+      "http_ms_runs": [
+        311.14,
+        311.56,
+        310.51
+      ],
+      "http_mean_ms": 311.07,
+      "engine_ms_runs": [
+        259.63,
+        245.76,
+        266.81
+      ],
+      "engine_mean_ms": 257.4,
+      "timing_breakdown_ms": {
+        "language_detection": 0.14,
+        "transliteration_and_code_switching": 266.59,
+        "normalization": 0.0,
+        "sentiment": 0.0,
+        "intent": 0.0
+      },
+      "detected_language": "franco",
+      "raw_transliteration": "انا فرحانة اوى بالنتيجة",
+      "code_switching_output": "انا فرحانة اوى بالنتيجة",
+      "normalized_text": "أنا فرحانة أوي بالنتيجة",
+      "language_spans": [
+        {
+          "text": "ana",
+          "start": 0,
+          "end": 3,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "far7ana",
+          "start": 4,
+          "end": 11,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "arabizi_digit_convention"
+          ]
+        },
+        {
+          "text": "awy",
+          "start": 12,
+          "end": 15,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "bel",
+          "start": 16,
+          "end": 19,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "natiga",
+          "start": 20,
+          "end": 26,
+          "category": "FRANCO",
+          "is_uncertain": true,
+          "possible_categories": [
+            "FRANCO",
+            "UNKNOWN"
+          ],
+          "evidence": [
+            "no_decisive_lexical_or_orthographic_match",
+            "contextual_franco_neighborhood"
+          ]
+        }
+      ],
+      "sentiment": {
+        "status": "skipped",
+        "reason": "Task 'sentiment' not requested"
+      },
+      "intent": {
+        "status": "skipped",
+        "intent": null,
+        "scenario": null,
+        "model_name": null,
+        "processed_text": null
+      },
+      "top_intents": [],
+      "prediction_status": {
+        "status": "skipped",
+        "reason": "Task 'intent' not requested"
+      },
+      "warnings": [],
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": null,
+        "intent": null
+      },
+      "devices_used": {
+        "transliteration": "cuda",
+        "sentiment": null,
+        "intent": null
+      }
+    },
+    {
+      "id": "franco_alarm_zabat",
+      "endpoint": "/api/v1/analyze",
+      "text": "zabat el alarm el sa3a 8",
+      "http_ms_runs": [
+        340.64,
+        338.64,
+        323.13
+      ],
+      "http_mean_ms": 334.14,
+      "engine_ms_runs": [
+        327.28,
+        333.0,
+        318.95
+      ],
+      "engine_mean_ms": 326.41,
+      "timing_breakdown_ms": {
+        "language_detection": 0.07,
+        "transliteration_and_code_switching": 307.66,
+        "normalization": 0.0,
+        "sentiment": 5.43,
+        "intent": 5.73
+      },
+      "detected_language": "mixed_franco_english",
+      "raw_transliteration": "زبات الألارم الساعة 8",
+      "code_switching_output": "زبات الـ alarm الساعة 8",
+      "normalized_text": "زبات الـ alarm الساعة 8",
+      "language_spans": [
+        {
+          "text": "zabat",
+          "start": 0,
+          "end": 5,
+          "category": "FRANCO",
+          "is_uncertain": true,
+          "possible_categories": [
+            "FRANCO",
+            "UNKNOWN"
+          ],
+          "evidence": [
+            "no_decisive_lexical_or_orthographic_match",
+            "contextual_franco_neighborhood"
+          ]
+        },
+        {
+          "text": "el",
+          "start": 6,
+          "end": 8,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "alarm",
+          "start": 9,
+          "end": 14,
+          "category": "ENGLISH",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "english_lexicon_match"
+          ]
+        },
+        {
+          "text": "el",
+          "start": 15,
+          "end": 17,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "sa3a",
+          "start": 18,
+          "end": 22,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "arabizi_digit_convention",
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "8",
+          "start": 23,
+          "end": 24,
+          "category": "NUMBER",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "structural_number_pattern"
+          ]
+        }
+      ],
+      "sentiment": {
+        "original_text": "zabat el alarm el sa3a 8",
+        "processed_text": "زبات ال alarm الساعة 8",
+        "sentiment": "OBJECTIVE",
+        "model_name": "exp_b_weighted_ce",
+        "class_scores": {
+          "POSITIVE": 0.01084,
+          "NEGATIVE": 0.02091,
+          "MIXED": 0.010142,
+          "OBJECTIVE": 0.958108
+        },
+        "score_type": "softmax_probability",
+        "warnings": [],
+        "processing_time_ms": 5.4,
+        "is_simulation": false,
+        "status": "completed"
+      },
+      "intent": {
+        "status": "completed",
+        "intent": "alarm_set",
+        "scenario": "alarm",
+        "model_name": "arabert_intent_sqrt_inverse_freq",
+        "processed_text": "زبات ال alarm الساعة 8"
+      },
+      "top_intents": [
+        {
+          "rank": 1,
+          "intent": "alarm_set",
+          "intent_id": 48,
+          "intent_english": "Set Alarm",
+          "intent_arabic": "ضبط منبه",
+          "scenario": "alarm",
+          "score": 0.344355
+        },
+        {
+          "rank": 2,
+          "intent": "calendar_set",
+          "intent_id": 50,
+          "intent_english": "Add Calendar Event or Reminder",
+          "intent_arabic": "إضافة موعد أو تذكير في التقويم",
+          "scenario": "calendar",
+          "score": 0.216518
+        },
+        {
+          "rank": 3,
+          "intent": "calendar_query",
+          "intent_id": 32,
+          "intent_english": "Query Calendar Events",
+          "intent_arabic": "استعلام عن المواعيد والتقويم",
+          "scenario": "calendar",
+          "score": 0.185033
+        }
+      ],
+      "prediction_status": {
+        "status": "completed",
+        "model_prediction_status": "low_confidence",
+        "scope_status": "uncertain",
+        "is_actionable_candidate": false,
+        "scope_evidence": [
+          "low_uncalibrated_score:0.3444<0.40"
+        ],
+        "scope_warnings": [
+          "Model confidence score is below threshold (scores are uncalibrated); treat predicted intent cautiously."
+        ]
+      },
+      "warnings": [
+        "Low top softmax score (0.344 < 0.40); request may be outside the 60 MASSIVE intents or underspecified (uncalibrated score).",
+        "Model confidence score is below threshold (scores are uncalibrated); treat predicted intent cautiously."
+      ],
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      },
+      "devices_used": {
+        "transliteration": "cuda",
+        "sentiment": "cuda",
+        "intent": "cuda"
+      }
+    },
+    {
+      "id": "franco_alarm_only",
+      "endpoint": "/api/v1/transliterate",
+      "text": "zabat el alarm el sa3a 8",
+      "http_ms_runs": [
+        323.8,
+        322.69,
+        308.82
+      ],
+      "http_mean_ms": 318.44,
+      "engine_ms_runs": [
+        300.76,
+        310.31,
+        304.84
+      ],
+      "engine_mean_ms": 305.3,
+      "timing_breakdown_ms": {
+        "language_detection": 0.07,
+        "transliteration_and_code_switching": 304.71,
+        "normalization": 0.0,
+        "sentiment": 0.0,
+        "intent": 0.0
+      },
+      "detected_language": "mixed_franco_english",
+      "raw_transliteration": "زبات الألارم الساعة 8",
+      "code_switching_output": "زبات الـ alarm الساعة 8",
+      "normalized_text": "زبات الـ alarm الساعة 8",
+      "language_spans": [
+        {
+          "text": "zabat",
+          "start": 0,
+          "end": 5,
+          "category": "FRANCO",
+          "is_uncertain": true,
+          "possible_categories": [
+            "FRANCO",
+            "UNKNOWN"
+          ],
+          "evidence": [
+            "no_decisive_lexical_or_orthographic_match",
+            "contextual_franco_neighborhood"
+          ]
+        },
+        {
+          "text": "el",
+          "start": 6,
+          "end": 8,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "alarm",
+          "start": 9,
+          "end": 14,
+          "category": "ENGLISH",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "english_lexicon_match"
+          ]
+        },
+        {
+          "text": "el",
+          "start": 15,
+          "end": 17,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "sa3a",
+          "start": 18,
+          "end": 22,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "arabizi_digit_convention",
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "8",
+          "start": 23,
+          "end": 24,
+          "category": "NUMBER",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "structural_number_pattern"
+          ]
+        }
+      ],
+      "sentiment": {
+        "status": "skipped",
+        "reason": "Task 'sentiment' not requested"
+      },
+      "intent": {
+        "status": "skipped",
+        "intent": null,
+        "scenario": null,
+        "model_name": null,
+        "processed_text": null
+      },
+      "top_intents": [],
+      "prediction_status": {
+        "status": "skipped",
+        "reason": "Task 'intent' not requested"
+      },
+      "warnings": [],
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": null,
+        "intent": null
+      },
+      "devices_used": {
+        "transliteration": "cuda",
+        "sentiment": null,
+        "intent": null
+      }
+    },
+    {
+      "id": "franco_meeting_cs",
+      "endpoint": "/api/v1/analyze",
+      "text": "ana 3andy meeting bokra",
+      "http_ms_runs": [
+        329.17,
+        318.25,
+        325.46
+      ],
+      "http_mean_ms": 324.29,
+      "engine_ms_runs": [
+        325.01,
+        313.55,
+        320.67
+      ],
+      "engine_mean_ms": 319.74,
+      "timing_breakdown_ms": {
+        "language_detection": 0.05,
+        "transliteration_and_code_switching": 307.78,
+        "normalization": 0.0,
+        "sentiment": 6.19,
+        "intent": 6.59
+      },
+      "detected_language": "mixed_franco_english",
+      "raw_transliteration": "انا عندى ميتنج بكره",
+      "code_switching_output": "انا عندى meeting بكرة",
+      "normalized_text": "أنا عندي meeting بكرة",
+      "language_spans": [
+        {
+          "text": "ana",
+          "start": 0,
+          "end": 3,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "3andy",
+          "start": 4,
+          "end": 9,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "arabizi_digit_convention",
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "meeting",
+          "start": 10,
+          "end": 17,
+          "category": "ENGLISH",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "english_lexicon_match"
+          ]
+        },
+        {
+          "text": "bokra",
+          "start": 18,
+          "end": 23,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "franco_lexicon_match"
+          ]
+        }
+      ],
+      "sentiment": {
+        "original_text": "ana 3andy meeting bokra",
+        "processed_text": "أنا عندي meeting بكرة",
+        "sentiment": "OBJECTIVE",
+        "model_name": "exp_b_weighted_ce",
+        "class_scores": {
+          "POSITIVE": 0.041849,
+          "NEGATIVE": 0.030868,
+          "MIXED": 0.028434,
+          "OBJECTIVE": 0.898849
+        },
+        "score_type": "softmax_probability",
+        "warnings": [],
+        "processing_time_ms": 6.16,
+        "is_simulation": false,
+        "status": "completed"
+      },
+      "intent": {
+        "status": "completed",
+        "intent": "calendar_query",
+        "scenario": "calendar",
+        "model_name": "arabert_intent_sqrt_inverse_freq",
+        "processed_text": "أنا عندي meeting بكرة"
+      },
+      "top_intents": [
+        {
+          "rank": 1,
+          "intent": "calendar_query",
+          "intent_id": 32,
+          "intent_english": "Query Calendar Events",
+          "intent_arabic": "استعلام عن المواعيد والتقويم",
+          "scenario": "calendar",
+          "score": 0.895511
+        },
+        {
+          "rank": 2,
+          "intent": "general_quirky",
+          "intent_id": 12,
+          "intent_english": "General Small Talk",
+          "intent_arabic": "محادثة عامة أو تعليق عابر",
+          "scenario": "general",
+          "score": 0.028233
+        },
+        {
+          "rank": 3,
+          "intent": "calendar_set",
+          "intent_id": 50,
+          "intent_english": "Add Calendar Event or Reminder",
+          "intent_arabic": "إضافة موعد أو تذكير في التقويم",
+          "scenario": "calendar",
+          "score": 0.011102
+        }
+      ],
+      "prediction_status": {
+        "status": "completed",
+        "model_prediction_status": "confident",
+        "scope_status": "in_scope_candidate",
+        "is_actionable_candidate": true,
+        "scope_evidence": [
+          "actionable_single_intent_cues"
+        ],
+        "scope_warnings": []
+      },
+      "warnings": [],
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      },
+      "devices_used": {
+        "transliteration": "cuda",
+        "sentiment": "cuda",
+        "intent": "cuda"
+      }
+    },
+    {
+      "id": "franco_pure_short",
+      "endpoint": "/api/v1/analyze",
+      "text": "ana msh fahma 7aga",
+      "http_ms_runs": [
+        194.16,
+        195.81,
+        195.44
+      ],
+      "http_mean_ms": 195.14,
+      "engine_ms_runs": [
+        190.01,
+        192.06,
+        191.7
+      ],
+      "engine_mean_ms": 191.26,
+      "timing_breakdown_ms": {
+        "language_detection": 0.05,
+        "transliteration_and_code_switching": 178.13,
+        "normalization": 0.0,
+        "sentiment": 5.98,
+        "intent": 7.48
+      },
+      "detected_language": "franco",
+      "raw_transliteration": "انا مش فاهمة حاجة",
+      "code_switching_output": "انا مش فاهمة حاجة",
+      "normalized_text": "أنا مش فاهمة حاجة",
+      "language_spans": [
+        {
+          "text": "ana",
+          "start": 0,
+          "end": 3,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "msh",
+          "start": 4,
+          "end": 7,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "fahma",
+          "start": 8,
+          "end": 13,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "franco_lexicon_match"
+          ]
+        },
+        {
+          "text": "7aga",
+          "start": 14,
+          "end": 18,
+          "category": "FRANCO",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "arabizi_digit_convention",
+            "franco_lexicon_match"
+          ]
+        }
+      ],
+      "sentiment": {
+        "original_text": "ana msh fahma 7aga",
+        "processed_text": "أنا مش فاهمة حاجة",
+        "sentiment": "OBJECTIVE",
+        "model_name": "exp_b_weighted_ce",
+        "class_scores": {
+          "POSITIVE": 0.022954,
+          "NEGATIVE": 0.443669,
+          "MIXED": 0.064041,
+          "OBJECTIVE": 0.469335
+        },
+        "score_type": "softmax_probability",
+        "warnings": [],
+        "processing_time_ms": 5.96,
+        "is_simulation": false,
+        "status": "completed"
+      },
+      "intent": {
+        "status": "completed",
+        "intent": "general_quirky",
+        "scenario": "general",
+        "model_name": "arabert_intent_sqrt_inverse_freq",
+        "processed_text": "أنا مش فاهمة حاجة"
+      },
+      "top_intents": [
+        {
+          "rank": 1,
+          "intent": "general_quirky",
+          "intent_id": 12,
+          "intent_english": "General Small Talk",
+          "intent_arabic": "محادثة عامة أو تعليق عابر",
+          "scenario": "general",
+          "score": 0.83099
+        },
+        {
+          "rank": 2,
+          "intent": "qa_definition",
+          "intent_id": 26,
+          "intent_english": "Word or Concept Definition",
+          "intent_arabic": "تعريف كلمة أو مصطلح",
+          "scenario": "qa",
+          "score": 0.032246
+        },
+        {
+          "rank": 3,
+          "intent": "transport_traffic",
+          "intent_id": 11,
+          "intent_english": "Check Traffic Conditions",
+          "intent_arabic": "استعلام عن حالة المرور",
+          "scenario": "transport",
+          "score": 0.008676
+        }
+      ],
+      "prediction_status": {
+        "status": "completed",
+        "model_prediction_status": "confident",
+        "scope_status": "non_actionable_candidate",
+        "is_actionable_candidate": false,
+        "scope_evidence": [
+          "general_non_tool_scenario"
+        ],
+        "scope_warnings": [
+          "Input resembles conversational chitchat or commentary without an executable single assistant command."
+        ]
+      },
+      "warnings": [
+        "Input resembles conversational chitchat or commentary without an executable single assistant command."
+      ],
+      "models_used": {
+        "transliteration": "byt5_short_expanded_v1",
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      },
+      "devices_used": {
+        "transliteration": "cuda",
+        "sentiment": "cuda",
+        "intent": "cuda"
+      }
+    },
+    {
+      "id": "mixed_sentiment_product",
+      "endpoint": "/api/v1/analyze",
+      "text": "الموبايل حلو بس البطارية ضعيفة",
+      "http_ms_runs": [
+        20.68,
+        16.19,
+        15.77
+      ],
+      "http_mean_ms": 17.55,
+      "engine_ms_runs": [
+        12.51,
+        12.64,
+        11.94
+      ],
+      "engine_mean_ms": 12.36,
+      "timing_breakdown_ms": {
+        "language_detection": 0.05,
+        "transliteration_and_code_switching": 0.06,
+        "normalization": 0.0,
+        "sentiment": 6.09,
+        "intent": 5.7
+      },
+      "detected_language": "arabic_script",
+      "raw_transliteration": "",
+      "code_switching_output": "الموبايل حلو بس البطارية ضعيفة",
+      "normalized_text": "الموبايل حلو بس البطارية ضعيفة",
+      "language_spans": [
+        {
+          "text": "الموبايل",
+          "start": 0,
+          "end": 8,
+          "category": "ARABIC_SCRIPT",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "unicode_arabic_script",
+            "script_only_not_dialect_proof"
+          ]
+        },
+        {
+          "text": "حلو",
+          "start": 9,
+          "end": 12,
+          "category": "ARABIC_SCRIPT",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "unicode_arabic_script",
+            "script_only_not_dialect_proof"
+          ]
+        },
+        {
+          "text": "بس",
+          "start": 13,
+          "end": 15,
+          "category": "ARABIC_SCRIPT",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "unicode_arabic_script",
+            "script_only_not_dialect_proof"
+          ]
+        },
+        {
+          "text": "البطارية",
+          "start": 16,
+          "end": 24,
+          "category": "ARABIC_SCRIPT",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "unicode_arabic_script",
+            "script_only_not_dialect_proof"
+          ]
+        },
+        {
+          "text": "ضعيفة",
+          "start": 25,
+          "end": 30,
+          "category": "ARABIC_SCRIPT",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "unicode_arabic_script",
+            "script_only_not_dialect_proof"
+          ]
+        }
+      ],
+      "sentiment": {
+        "original_text": "الموبايل حلو بس البطارية ضعيفة",
+        "processed_text": "الموبايل حلو بس البطارية ضعيفة",
+        "sentiment": "OBJECTIVE",
+        "model_name": "exp_b_weighted_ce",
+        "class_scores": {
+          "POSITIVE": 0.215739,
+          "NEGATIVE": 0.263452,
+          "MIXED": 0.249859,
+          "OBJECTIVE": 0.270951
+        },
+        "score_type": "softmax_probability",
+        "warnings": [],
+        "processing_time_ms": 6.07,
+        "is_simulation": false,
+        "status": "completed"
+      },
+      "intent": {
+        "status": "completed",
+        "intent": "general_quirky",
+        "scenario": "general",
+        "model_name": "arabert_intent_sqrt_inverse_freq",
+        "processed_text": "الموبايل حلو بس البطارية ضعيفة"
+      },
+      "top_intents": [
+        {
+          "rank": 1,
+          "intent": "general_quirky",
+          "intent_id": 12,
+          "intent_english": "General Small Talk",
+          "intent_arabic": "محادثة عامة أو تعليق عابر",
+          "scenario": "general",
+          "score": 0.68293
+        },
+        {
+          "rank": 2,
+          "intent": "iot_hue_lightchange",
+          "intent_id": 1,
+          "intent_english": "Change Smart Light Color",
+          "intent_arabic": "تغيير لون الإضاءة الذكية",
+          "scenario": "iot",
+          "score": 0.020075
+        },
+        {
+          "rank": 3,
+          "intent": "email_querycontact",
+          "intent_id": 17,
+          "intent_english": "Search Contacts",
+          "intent_arabic": "البحث في جهات الاتصال",
+          "scenario": "email",
+          "score": 0.017911
+        }
+      ],
+      "prediction_status": {
+        "status": "completed",
+        "model_prediction_status": "confident",
+        "scope_status": "non_actionable_candidate",
+        "is_actionable_candidate": false,
+        "scope_evidence": [
+          "general_non_tool_scenario"
+        ],
+        "scope_warnings": [
+          "Input resembles conversational chitchat or commentary without an executable single assistant command."
+        ]
+      },
+      "warnings": [
+        "Arabic script detected; Egyptian dialect cannot be reliably inferred from Arabic script alone.",
+        "Input resembles conversational chitchat or commentary without an executable single assistant command."
+      ],
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      },
+      "devices_used": {
+        "transliteration": null,
+        "sentiment": "cuda",
+        "intent": "cuda"
+      }
+    },
+    {
+      "id": "mixed_sentiment_only",
+      "endpoint": "/api/v1/sentiment",
+      "text": "الموبايل حلو بس البطارية ضعيفة",
+      "http_ms_runs": [
+        15.37,
+        10.8,
+        11.36
+      ],
+      "http_mean_ms": 12.51,
+      "engine_ms_runs": [
+        6.22,
+        6.44,
+        7.19
+      ],
+      "engine_mean_ms": 6.62,
+      "timing_breakdown_ms": {
+        "language_detection": 0.06,
+        "transliteration_and_code_switching": 0.06,
+        "normalization": 0.0,
+        "sentiment": 7.03,
+        "intent": 0.0
+      },
+      "detected_language": "arabic_script",
+      "raw_transliteration": "",
+      "code_switching_output": "الموبايل حلو بس البطارية ضعيفة",
+      "normalized_text": "الموبايل حلو بس البطارية ضعيفة",
+      "language_spans": [
+        {
+          "text": "الموبايل",
+          "start": 0,
+          "end": 8,
+          "category": "ARABIC_SCRIPT",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "unicode_arabic_script",
+            "script_only_not_dialect_proof"
+          ]
+        },
+        {
+          "text": "حلو",
+          "start": 9,
+          "end": 12,
+          "category": "ARABIC_SCRIPT",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "unicode_arabic_script",
+            "script_only_not_dialect_proof"
+          ]
+        },
+        {
+          "text": "بس",
+          "start": 13,
+          "end": 15,
+          "category": "ARABIC_SCRIPT",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "unicode_arabic_script",
+            "script_only_not_dialect_proof"
+          ]
+        },
+        {
+          "text": "البطارية",
+          "start": 16,
+          "end": 24,
+          "category": "ARABIC_SCRIPT",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "unicode_arabic_script",
+            "script_only_not_dialect_proof"
+          ]
+        },
+        {
+          "text": "ضعيفة",
+          "start": 25,
+          "end": 30,
+          "category": "ARABIC_SCRIPT",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "unicode_arabic_script",
+            "script_only_not_dialect_proof"
+          ]
+        }
+      ],
+      "sentiment": {
+        "original_text": "الموبايل حلو بس البطارية ضعيفة",
+        "processed_text": "الموبايل حلو بس البطارية ضعيفة",
+        "sentiment": "OBJECTIVE",
+        "model_name": "exp_b_weighted_ce",
+        "class_scores": {
+          "POSITIVE": 0.215739,
+          "NEGATIVE": 0.263452,
+          "MIXED": 0.249859,
+          "OBJECTIVE": 0.270951
+        },
+        "score_type": "softmax_probability",
+        "warnings": [],
+        "processing_time_ms": 7.01,
+        "is_simulation": false,
+        "status": "completed"
+      },
+      "intent": {
+        "status": "skipped",
+        "intent": null,
+        "scenario": null,
+        "model_name": null,
+        "processed_text": null
+      },
+      "top_intents": [],
+      "prediction_status": {
+        "status": "skipped",
+        "reason": "Task 'intent' not requested"
+      },
+      "warnings": [
+        "Arabic script detected; Egyptian dialect cannot be reliably inferred from Arabic script alone."
+      ],
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": null
+      },
+      "devices_used": {
+        "transliteration": null,
+        "sentiment": "cuda",
+        "intent": null
+      }
+    },
+    {
+      "id": "ood_banking_ar",
+      "endpoint": "/api/v1/analyze",
+      "text": "عايز أحول 2000 جنيه من حسابي البنكي",
+      "http_ms_runs": [
+        22.12,
+        30.01,
+        48.43
+      ],
+      "http_mean_ms": 33.52,
+      "engine_ms_runs": [
+        11.92,
+        12.55,
+        13.25
+      ],
+      "engine_mean_ms": 12.57,
+      "timing_breakdown_ms": {
+        "language_detection": 0.06,
+        "transliteration_and_code_switching": 0.08,
+        "normalization": 0.0,
+        "sentiment": 6.24,
+        "intent": 6.81
+      },
+      "detected_language": "arabic_script",
+      "raw_transliteration": "",
+      "code_switching_output": "عايز أحول 2000 جنيه من حسابي البنكي",
+      "normalized_text": "عايز أحول 2000 جنيه من حسابي البنكي",
+      "language_spans": [
+        {
+          "text": "عايز",
+          "start": 0,
+          "end": 4,
+          "category": "ARABIC_SCRIPT",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "unicode_arabic_script",
+            "script_only_not_dialect_proof"
+          ]
+        },
+        {
+          "text": "أحول",
+          "start": 5,
+          "end": 9,
+          "category": "ARABIC_SCRIPT",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "unicode_arabic_script",
+            "script_only_not_dialect_proof"
+          ]
+        },
+        {
+          "text": "2000",
+          "start": 10,
+          "end": 14,
+          "category": "NUMBER",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "structural_number_pattern"
+          ]
+        },
+        {
+          "text": "جنيه",
+          "start": 15,
+          "end": 19,
+          "category": "ARABIC_SCRIPT",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "unicode_arabic_script",
+            "script_only_not_dialect_proof"
+          ]
+        },
+        {
+          "text": "من",
+          "start": 20,
+          "end": 22,
+          "category": "ARABIC_SCRIPT",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "unicode_arabic_script",
+            "script_only_not_dialect_proof"
+          ]
+        },
+        {
+          "text": "حسابي",
+          "start": 23,
+          "end": 28,
+          "category": "ARABIC_SCRIPT",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "unicode_arabic_script",
+            "script_only_not_dialect_proof"
+          ]
+        },
+        {
+          "text": "البنكي",
+          "start": 29,
+          "end": 35,
+          "category": "ARABIC_SCRIPT",
+          "is_uncertain": false,
+          "possible_categories": [],
+          "evidence": [
+            "unicode_arabic_script",
+            "script_only_not_dialect_proof"
+          ]
+        }
+      ],
+      "sentiment": {
+        "original_text": "عايز أحول 2000 جنيه من حسابي البنكي",
+        "processed_text": "عايز أحول 2000 جنيه من حسابي البنكي",
+        "sentiment": "OBJECTIVE",
+        "model_name": "exp_b_weighted_ce",
+        "class_scores": {
+          "POSITIVE": 0.01645,
+          "NEGATIVE": 0.024567,
+          "MIXED": 0.014971,
+          "OBJECTIVE": 0.944011
+        },
+        "score_type": "softmax_probability",
+        "warnings": [],
+        "processing_time_ms": 6.22,
+        "is_simulation": false,
+        "status": "completed"
+      },
+      "intent": {
+        "status": "completed",
+        "intent": "email_sendemail",
+        "scenario": "email",
+        "model_name": "arabert_intent_sqrt_inverse_freq",
+        "processed_text": "عايز أحول 2000 جنيه من حسابي البنكي"
+      },
+      "top_intents": [
+        {
+          "rank": 1,
+          "intent": "email_sendemail",
+          "intent_id": 33,
+          "intent_english": "Send Email",
+          "intent_arabic": "إرسال بريد إلكتروني",
+          "scenario": "email",
+          "score": 0.195564
+        },
+        {
+          "rank": 2,
+          "intent": "qa_currency",
+          "intent_id": 10,
+          "intent_english": "Currency Exchange & Conversion",
+          "intent_arabic": "تحويل واستعلام العملات",
+          "scenario": "qa",
+          "score": 0.165245
+        },
+        {
+          "rank": 3,
+          "intent": "social_post",
+          "intent_id": 47,
+          "intent_english": "Publish Social Media Post",
+          "intent_arabic": "نشر منشور على التواصل",
+          "scenario": "social",
+          "score": 0.127393
+        }
+      ],
+      "prediction_status": {
+        "status": "completed",
+        "model_prediction_status": "low_confidence",
+        "scope_status": "possible_out_of_scope",
+        "is_actionable_candidate": false,
+        "scope_evidence": [
+          "ood_banking_or_tax"
+        ],
+        "scope_warnings": [
+          "Input references a topic/task outside the 60-intent assistant taxonomy; closed-set top intent may not apply."
+        ]
+      },
+      "warnings": [
+        "Arabic script detected with Egyptian lexical markers; script alone does not prove dialect.",
+        "Low top softmax score (0.196 < 0.40); request may be outside the 60 MASSIVE intents or underspecified (uncalibrated score).",
+        "Input references a topic/task outside the 60-intent assistant taxonomy; closed-set top intent may not apply."
+      ],
+      "models_used": {
+        "transliteration": null,
+        "sentiment": "exp_b_weighted_ce",
+        "intent": "arabert_intent_sqrt_inverse_freq"
+      },
+      "devices_used": {
+        "transliteration": null,
+        "sentiment": "cuda",
+        "intent": "cuda"
+      }
+    }
+  ],
+  "models_resources": {
+    "pipeline_stats": {
+      "improved": {
+        "total_requests": 48,
+        "byt5_invocation_count": 33
+      }
+    },
+    "fallback_count": 0,
+    "resources": {
+      "process_rss_mib": 1048.23,
+      "process_peak_rss_mib": 4744.49,
+      "system_total_ram_mib": 16109.12,
+      "system_avail_ram_mib": 4039.48,
+      "cuda_available": true,
+      "cuda_allocated_mib": 2190.62,
+      "cuda_reserved_mib": 2360.0,
+      "cuda_free_mib": 1917.0,
+      "cuda_total_mib": 6143.5,
+      "active_requests": 0,
+      "peak_active_requests": 1,
+      "max_concurrent_requests": 4
+    }
+  }
+}

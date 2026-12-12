@@ -1,0 +1,612 @@
+{
+  "evaluated_utc": "2026-12-12T16:51:18Z",
+  "dataset": "data/splits/sentiment/test.csv",
+  "n_samples": 997,
+  "selected_model": "exp_b_weighted_ce_selected (models/sentiment/arabert_twitter)",
+  "models": {
+    "majority_baseline": {
+      "model": "majority_baseline",
+      "n": 997,
+      "score_type": "predict_proba",
+      "accuracy": 0.669007,
+      "accuracy_95_wilson_ci": [
+        0.639198,
+        0.697519
+      ],
+      "balanced_accuracy": 0.25,
+      "macro_precision": 0.167252,
+      "macro_recall": 0.25,
+      "macro_f1": 0.200421,
+      "macro_f1_95_bootstrap_ci": [
+        0.195289,
+        0.205726
+      ],
+      "weighted_precision": 0.44757,
+      "weighted_recall": 0.669007,
+      "weighted_f1": 0.536331,
+      "per_class": {
+        "POSITIVE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 79
+        },
+        "NEGATIVE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 168
+        },
+        "MIXED": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 83
+        },
+        "OBJECTIVE": {
+          "precision": 0.669007,
+          "recall": 1.0,
+          "f1": 0.801683,
+          "support": 667
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "POSITIVE",
+          "NEGATIVE",
+          "MIXED",
+          "OBJECTIVE"
+        ],
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            79
+          ],
+          [
+            0,
+            0,
+            0,
+            168
+          ],
+          [
+            0,
+            0,
+            0,
+            83
+          ],
+          [
+            0,
+            0,
+            0,
+            667
+          ]
+        ]
+      },
+      "predicted_distribution": {
+        "POSITIVE": 0,
+        "NEGATIVE": 0,
+        "MIXED": 0,
+        "OBJECTIVE": 997
+      },
+      "total_eval_latency_ms": 4.7,
+      "mean_latency_ms_per_sample": 0.0047,
+      "ece_10bins": 0.330993,
+      "multiclass_brier": 0.661986,
+      "nll": 9.145674
+    },
+    "naive_bayes": {
+      "model": "naive_bayes",
+      "n": 997,
+      "score_type": "predict_proba",
+      "accuracy": 0.592778,
+      "accuracy_95_wilson_ci": [
+        0.561981,
+        0.622863
+      ],
+      "balanced_accuracy": 0.462142,
+      "macro_precision": 0.42298,
+      "macro_recall": 0.462142,
+      "macro_f1": 0.43549,
+      "macro_f1_95_bootstrap_ci": [
+        0.396277,
+        0.471041
+      ],
+      "weighted_precision": 0.647461,
+      "weighted_recall": 0.592778,
+      "weighted_f1": 0.612893,
+      "per_class": {
+        "POSITIVE": {
+          "precision": 0.278351,
+          "recall": 0.341772,
+          "f1": 0.306818,
+          "support": 79
+        },
+        "NEGATIVE": {
+          "precision": 0.401709,
+          "recall": 0.559524,
+          "f1": 0.467662,
+          "support": 168
+        },
+        "MIXED": {
+          "precision": 0.20354,
+          "recall": 0.277108,
+          "f1": 0.234694,
+          "support": 83
+        },
+        "OBJECTIVE": {
+          "precision": 0.808318,
+          "recall": 0.670165,
+          "f1": 0.732787,
+          "support": 667
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "POSITIVE",
+          "NEGATIVE",
+          "MIXED",
+          "OBJECTIVE"
+        ],
+        "matrix": [
+          [
+            27,
+            9,
+            11,
+            32
+          ],
+          [
+            6,
+            94,
+            19,
+            49
+          ],
+          [
+            6,
+            29,
+            23,
+            25
+          ],
+          [
+            58,
+            102,
+            60,
+            447
+          ]
+        ]
+      },
+      "predicted_distribution": {
+        "POSITIVE": 97,
+        "NEGATIVE": 234,
+        "MIXED": 113,
+        "OBJECTIVE": 553
+      },
+      "total_eval_latency_ms": 161.69,
+      "mean_latency_ms_per_sample": 0.1622,
+      "ece_10bins": 0.208183,
+      "multiclass_brier": 0.601331,
+      "nll": 1.404257
+    },
+    "logistic_regression": {
+      "model": "logistic_regression",
+      "n": 997,
+      "score_type": "predict_proba",
+      "accuracy": 0.59679,
+      "accuracy_95_wilson_ci": [
+        0.566026,
+        0.626812
+      ],
+      "balanced_accuracy": 0.457446,
+      "macro_precision": 0.422294,
+      "macro_recall": 0.457446,
+      "macro_f1": 0.434738,
+      "macro_f1_95_bootstrap_ci": [
+        0.400529,
+        0.469858
+      ],
+      "weighted_precision": 0.644077,
+      "weighted_recall": 0.59679,
+      "weighted_f1": 0.615914,
+      "per_class": {
+        "POSITIVE": {
+          "precision": 0.326923,
+          "recall": 0.43038,
+          "f1": 0.371585,
+          "support": 79
+        },
+        "NEGATIVE": {
+          "precision": 0.378641,
+          "recall": 0.464286,
+          "f1": 0.417112,
+          "support": 168
+        },
+        "MIXED": {
+          "precision": 0.176991,
+          "recall": 0.240964,
+          "f1": 0.204082,
+          "support": 83
+        },
+        "OBJECTIVE": {
+          "precision": 0.80662,
+          "recall": 0.694153,
+          "f1": 0.746172,
+          "support": 667
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "POSITIVE",
+          "NEGATIVE",
+          "MIXED",
+          "OBJECTIVE"
+        ],
+        "matrix": [
+          [
+            34,
+            8,
+            6,
+            31
+          ],
+          [
+            7,
+            78,
+            26,
+            57
+          ],
+          [
+            8,
+            32,
+            20,
+            23
+          ],
+          [
+            55,
+            88,
+            61,
+            463
+          ]
+        ]
+      },
+      "predicted_distribution": {
+        "POSITIVE": 104,
+        "NEGATIVE": 206,
+        "MIXED": 113,
+        "OBJECTIVE": 574
+      },
+      "total_eval_latency_ms": 130.32,
+      "mean_latency_ms_per_sample": 0.1307,
+      "ece_10bins": 0.102866,
+      "multiclass_brier": 0.543004,
+      "nll": 1.013956
+    },
+    "linear_svm": {
+      "model": "linear_svm",
+      "n": 997,
+      "score_type": "decision_function",
+      "accuracy": 0.683049,
+      "accuracy_95_wilson_ci": [
+        0.653512,
+        0.711181
+      ],
+      "balanced_accuracy": 0.436502,
+      "macro_precision": 0.484949,
+      "macro_recall": 0.436502,
+      "macro_f1": 0.454164,
+      "macro_f1_95_bootstrap_ci": [
+        0.414944,
+        0.492848
+      ],
+      "weighted_precision": 0.653214,
+      "weighted_recall": 0.683049,
+      "weighted_f1": 0.664564,
+      "per_class": {
+        "POSITIVE": {
+          "precision": 0.438596,
+          "recall": 0.316456,
+          "f1": 0.367647,
+          "support": 79
+        },
+        "NEGATIVE": {
+          "precision": 0.449664,
+          "recall": 0.39881,
+          "f1": 0.422713,
+          "support": 168
+        },
+        "MIXED": {
+          "precision": 0.27451,
+          "recall": 0.168675,
+          "f1": 0.208955,
+          "support": 83
+        },
+        "OBJECTIVE": {
+          "precision": 0.777027,
+          "recall": 0.862069,
+          "f1": 0.817342,
+          "support": 667
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "POSITIVE",
+          "NEGATIVE",
+          "MIXED",
+          "OBJECTIVE"
+        ],
+        "matrix": [
+          [
+            25,
+            4,
+            2,
+            48
+          ],
+          [
+            4,
+            67,
+            12,
+            85
+          ],
+          [
+            6,
+            31,
+            14,
+            32
+          ],
+          [
+            22,
+            47,
+            23,
+            575
+          ]
+        ]
+      },
+      "predicted_distribution": {
+        "POSITIVE": 57,
+        "NEGATIVE": 149,
+        "MIXED": 51,
+        "OBJECTIVE": 740
+      },
+      "total_eval_latency_ms": 131.02,
+      "mean_latency_ms_per_sample": 0.1314
+    },
+    "exp_a_standard_ce": {
+      "model": "exp_a_standard_ce",
+      "n": 997,
+      "score_type": "softmax_probability",
+      "accuracy": 0.734203,
+      "accuracy_95_wilson_ci": [
+        0.705921,
+        0.760687
+      ],
+      "balanced_accuracy": 0.599405,
+      "macro_precision": 0.597525,
+      "macro_recall": 0.599405,
+      "macro_f1": 0.595282,
+      "macro_f1_95_bootstrap_ci": [
+        0.552615,
+        0.635763
+      ],
+      "weighted_precision": 0.734701,
+      "weighted_recall": 0.734203,
+      "weighted_f1": 0.733264,
+      "per_class": {
+        "POSITIVE": {
+          "precision": 0.505495,
+          "recall": 0.582278,
+          "f1": 0.541176,
+          "support": 79
+        },
+        "NEGATIVE": {
+          "precision": 0.583784,
+          "recall": 0.642857,
+          "f1": 0.611898,
+          "support": 168
+        },
+        "MIXED": {
+          "precision": 0.467742,
+          "recall": 0.349398,
+          "f1": 0.4,
+          "support": 83
+        },
+        "OBJECTIVE": {
+          "precision": 0.83308,
+          "recall": 0.823088,
+          "f1": 0.828054,
+          "support": 667
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "POSITIVE",
+          "NEGATIVE",
+          "MIXED",
+          "OBJECTIVE"
+        ],
+        "matrix": [
+          [
+            46,
+            1,
+            2,
+            30
+          ],
+          [
+            5,
+            108,
+            8,
+            47
+          ],
+          [
+            3,
+            18,
+            29,
+            33
+          ],
+          [
+            37,
+            58,
+            23,
+            549
+          ]
+        ]
+      },
+      "predicted_distribution": {
+        "POSITIVE": 91,
+        "NEGATIVE": 185,
+        "MIXED": 62,
+        "OBJECTIVE": 659
+      },
+      "total_eval_latency_ms": 2960.78,
+      "mean_latency_ms_per_sample": 2.9697,
+      "ece_10bins": 0.132085,
+      "multiclass_brier": 0.416468,
+      "nll": 0.809586
+    },
+    "exp_b_weighted_ce_selected": {
+      "model": "exp_b_weighted_ce_selected",
+      "n": 997,
+      "score_type": "softmax_probability",
+      "accuracy": 0.721163,
+      "accuracy_95_wilson_ci": [
+        0.69252,
+        0.748109
+      ],
+      "balanced_accuracy": 0.60485,
+      "macro_precision": 0.578383,
+      "macro_recall": 0.60485,
+      "macro_f1": 0.585055,
+      "macro_f1_95_bootstrap_ci": [
+        0.544623,
+        0.621668
+      ],
+      "weighted_precision": 0.732207,
+      "weighted_recall": 0.721163,
+      "weighted_f1": 0.72442,
+      "per_class": {
+        "POSITIVE": {
+          "precision": 0.421488,
+          "recall": 0.64557,
+          "f1": 0.51,
+          "support": 79
+        },
+        "NEGATIVE": {
+          "precision": 0.628931,
+          "recall": 0.595238,
+          "f1": 0.611621,
+          "support": 168
+        },
+        "MIXED": {
+          "precision": 0.430556,
+          "recall": 0.373494,
+          "f1": 0.4,
+          "support": 83
+        },
+        "OBJECTIVE": {
+          "precision": 0.832558,
+          "recall": 0.805097,
+          "f1": 0.818598,
+          "support": 667
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "POSITIVE",
+          "NEGATIVE",
+          "MIXED",
+          "OBJECTIVE"
+        ],
+        "matrix": [
+          [
+            51,
+            1,
+            2,
+            25
+          ],
+          [
+            5,
+            100,
+            13,
+            50
+          ],
+          [
+            8,
+            11,
+            31,
+            33
+          ],
+          [
+            57,
+            47,
+            26,
+            537
+          ]
+        ]
+      },
+      "predicted_distribution": {
+        "POSITIVE": 121,
+        "NEGATIVE": 159,
+        "MIXED": 72,
+        "OBJECTIVE": 645
+      },
+      "total_eval_latency_ms": 1702.01,
+      "mean_latency_ms_per_sample": 1.7071,
+      "ece_10bins": 0.049537,
+      "multiclass_brier": 0.393151,
+      "nll": 0.736078
+    }
+  },
+  "temperature_scaling_read_only": {
+    "temperature_frozen_from_val": 1.063,
+    "ece_10bins": 0.040627,
+    "multiclass_brier": 0.391195,
+    "nll": 0.731442
+  },
+  "paired_significance_mcnemar": {
+    "exp_b_vs_logistic_regression": {
+      "n10_a_right_b_wrong": 182,
+      "n01_b_right_a_wrong": 58,
+      "chi2_cc": 63.0375,
+      "p_value": 2.0280837102022337e-15,
+      "p_value_scientific": "2.0281e-15",
+      "log10_p": -14.6929
+    },
+    "exp_b_vs_linear_svm": {
+      "n10_a_right_b_wrong": 126,
+      "n01_b_right_a_wrong": 88,
+      "chi2_cc": 6.397196,
+      "p_value": 0.011430073508079808,
+      "p_value_scientific": "1.1430e-02",
+      "log10_p": -1.942
+    },
+    "exp_b_vs_exp_a_standard_ce": {
+      "n10_a_right_b_wrong": 28,
+      "n01_b_right_a_wrong": 41,
+      "chi2_cc": 2.086957,
+      "p_value": 0.14856177489186861,
+      "p_value_scientific": "1.4856e-01",
+      "log10_p": -0.8281
+    }
+  },
+  "selected_model_subgroups": {
+    "has_negation_true": {
+      "n": 187,
+      "accuracy": 0.614973,
+      "macro_f1": 0.559021
+    },
+    "has_contrast_true": {
+      "n": 39,
+      "accuracy": 0.538462,
+      "macro_f1": 0.44359
+    },
+    "is_rt_true": {
+      "n": 14,
+      "accuracy": 0.857143,
+      "macro_f1": 0.230769
+    },
+    "has_emoji_true": {
+      "n": 9,
+      "accuracy": 0.777778,
+      "macro_f1": 0.575
+    }
+  },
+  "phase10_mcnemar_correction_note": "Full IEEE precision + scientific formatting preserved; historical rounded snapshot saved in results/release/historical_phase09_mcnemar_before_fix.json."
+}

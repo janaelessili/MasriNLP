@@ -1,0 +1,184 @@
+{
+  "franco_lexicon": [
+    "2abl", "2al", "2alet", "2ool", "2ol", "2olna", "2olt", "2oltelak",
+    "3afwan", "3ala", "3amel", "3amla", "3amleen", "3amlin", "3amlt", "3andak",
+    "3andaha", "3andek", "3andena", "3ando", "3andy", "3arabeya", "3aref",
+    "3arfa", "3arfeen", "3arfin", "3ashan", "3ayez", "3ayza", "3ayzeen",
+    "3ayzin", "3eeb", "3la", "3shan", "5alas", "5ales", "5od", "6ayeb",
+    "7abibi", "7abibty", "7ad", "7ader", "7aga", "7agat", "7al", "7alwen",
+    "7elw", "7elwa", "7elween", "7ob", "7obby", "8alat", "8er", "9a7", "9aba7",
+    "a2ol", "a2ool", "a3mel", "a3ml", "a5er", "a7la", "a7san", "aboya",
+    "adeem", "adim", "afham", "afwan", "agaza", "ah", "ahel", "ahlan", "ahwa",
+    "akbar", "akeed", "akid", "akl", "akol", "akter", "alhamdulillah", "allah",
+    "allaho", "anam", "anhy", "anho", "ana", "anaa", "arabeya", "aro7",
+    "aroo7", "aroo7lha", "as3ab", "as2al", "asa3ed", "ashoof", "ashof", "ashrab",
+    "aslan", "asma3", "aw", "awal", "awi", "awy", "ay", "aywa", "ba2a", "ba2olak",
+    "ba2olek", "ba3d", "ba3den", "ba3mel", "ba7eb", "ba7ebak", "ba7ebek",
+    "ba7ib", "baba", "bardo", "barra", "bas", "bashaga3", "basy", "ba3d",
+    "be3mel", "beit", "bel", "bel3aks", "bent", "besara7a", "beshakl", "beta3",
+    "beta3et", "betd3eelo", "bgd", "bged", "b7b", "b7eb", "blash", "bnt",
+    "bokra", "brdo", "bs", "bta3", "bta3t", "bta3ty", "btes2alna", "bukra",
+    "da", "dah", "de", "de2e2a", "delwa2ty", "delw2ty", "di", "dlw2ty", "dol",
+    "dool", "dy", "e7na", "egaba", "eh", "ehna", "eih", "ekhwaty", "el",
+    "el7amdulillah", "elbet", "elgam3a", "elly", "embare7", "emta", "en",
+    "enharda", "enn", "enna", "enno", "enni", "eno", "enta", "enti", "ento",
+    "enty", "eny", "esbo3", "esma3", "etday2t", "ezay", "ezayak", "ezayek",
+    "ezaykom", "f", "fadya", "fady", "fahem", "fahm", "fahma", "fahmin",
+    "faker", "fakra", "fakren", "fe", "feen", "feh", "fel", "fen", "fih", "fil",
+    "fo2", "forsa", "gam3a", "gamda", "gamed", "gamila", "gaw", "gay", "gaya",
+    "gded", "gd", "gdn", "gedan", "geddan", "gedid", "ghalat", "ghaly", "gher",
+    "gowa", "ha3mel", "ha2ool", "habib", "hady", "hanro7", "haroo7", "hat2ol",
+    "hayel", "hena", "heya", "hina", "hnak", "homa", "howa", "inshallah",
+    "enshallah", "kalam", "kaman", "kan", "kbeer", "kebir", "keda", "kefaya",
+    "kelma", "keteer", "ketir", "kh", "khalas", "kheir", "kher", "kman", "kol",
+    "koll", "kollo", "kont", "korsy", "kwayes", "kwayesa", "kwayesein", "la",
+    "la2", "la2a", "law", "lazem", "leeh", "leek", "leh", "leih", "leil",
+    "leky", "lel", "lesa", "leya", "lsa", "lssa", "lw", "m3", "m3aya",
+    "ma3ak", "ma3aky", "ma3aya", "ma3lesh", "mablagh", "mabsoot", "mabsout",
+    "mafeesh", "mafesh", "mafihsh", "malish", "mama", "marra", "masa2",
+    "masha2allah", "mashi", "mashy", "masr", "masry", "masreya", "matar",
+    "mawa2a3tesh", "mawdo3", "mawgood", "mayya", "msh", "mesh", "mish",
+    "min", "meen", "mn", "mo7adra", "mohem", "mohema", "momken", "moshkela",
+    "moshkla", "mosta7eel", "mumken", "nahar", "naharda", "nakol", "nam",
+    "nas", "nasy", "naseya", "ne2dar", "ne3eesh", "neset", "nshallah",
+    "okhty", "ommy", "otobis", "r5ees", "ra7", "rabbena", "rabena", "rkhis",
+    "ro7", "sa23a", "sa3a", "sa7", "sa7by", "sa7bty", "sa7y", "sa7ya",
+    "saba7", "sabah", "sakhn", "salam", "sanya", "sha8al", "shaghal",
+    "sha8ala", "shai", "shakl", "shaklo", "shams", "share3", "shar3",
+    "shoft", "shofti", "sho8l", "shoghl", "shokran", "shorba", "shukran",
+    "shwaya", "shwya", "so2al", "so5n", "so8ayar", "soghayar", "ta3ban",
+    "ta3bana", "ta7t", "tab3an", "tany", "taree2", "tayeb", "tb3an",
+    "te3mel", "te2ol", "tesba7", "tesba7o", "tsa3edny", "w", "wala",
+    "wallahi", "wallahy", "we7esh", "wel", "w7sh", "wla", "wlad", "yabny",
+    "ya3ni", "ya3ny", "yaaret", "yalla", "yarab", "yaret", "ye3mel", "ye2ol",
+    "yehdy", "yom", "youm", "za3lan", "za3lana"
+  ],
+  "english_lexicon": [
+    "a", "about", "account", "active", "actually", "after", "all", "also",
+    "always", "am", "an", "and", "any", "api", "app", "application", "are",
+    "aren't", "as", "at", "audio", "available", "backend", "bad", "be",
+    "because", "been", "before", "being", "best", "better", "between", "bug",
+    "build", "but", "by", "bye", "call", "can", "can't", "cancel",
+    "cancelled", "canceled", "change", "chat", "check", "client", "close",
+    "code", "come", "coming", "config", "confirm", "cool", "could", "couldn't",
+    "crash", "crashed", "create", "data", "database", "date", "day",
+    "deadline", "debug", "delete", "delivery", "deploy", "design", "dev",
+    "did", "didn't", "do", "does", "doesn't", "doing", "don't", "done",
+    "download", "down", "edit", "email", "enable", "end", "english", "enter",
+    "error", "even", "every", "example", "exit", "failed", "false", "fast",
+    "feature", "file", "files", "fine", "fix", "fixed", "for", "form",
+    "forward", "from", "frontend", "full", "function", "game", "get", "git",
+    "give", "go", "going", "good", "got", "great", "group", "has",
+    "have", "haven't", "he", "hello", "help", "her", "here", "hey", "hi",
+    "him", "his", "home", "hour", "how", "i", "i'm", "if", "important", "in",
+    "info", "input", "install", "internet", "into", "is", "isn't", "issue",
+    "it", "it's", "its", "just", "keep", "know", "laptop", "last", "late",
+    "later", "launch", "left", "let", "let's", "like", "link", "list",
+    "load", "loading", "local", "log", "login", "logout", "long", "look",
+    "love", "made", "mail", "make", "manager", "many", "maybe", "me",
+    "meeting", "message", "minute", "mobile", "mode", "model", "money",
+    "month", "more", "morning", "most", "much", "must", "my", "name", "need",
+    "network", "new", "next", "nice", "night", "no", "not", "note", "now",
+    "number", "of", "off", "office", "ok", "okay", "old", "on", "one",
+    "only", "open", "or", "order", "other", "our", "out", "output", "page",
+    "part", "pass", "password", "payment", "pending", "people", "phone",
+    "pipeline", "plan", "please", "post", "price", "problem", "process",
+    "product", "profile", "project", "push", "python", "question", "quick",
+    "rain", "read", "ready", "real", "really", "release", "remove", "reply",
+    "report", "request", "reset", "response", "restart", "result", "return",
+    "review", "right", "room", "run", "running", "same", "save", "saved",
+    "schedule", "screen", "script", "search", "see", "send", "sent", "server",
+    "service", "session", "set", "setup", "share", "she", "should", "show",
+    "sign", "since", "site", "slow", "small", "so", "some", "something",
+    "soon", "sorry", "start", "started", "status", "still", "stop", "store",
+    "submit", "support", "sure", "system", "table", "take", "talk", "task",
+    "team", "tech", "tell", "test", "testing", "text", "than", "thank",
+    "thanks", "that", "that's", "the", "their", "them", "then", "there",
+    "these", "they", "they're", "thing", "think", "this", "those", "though",
+    "time", "to", "today", "tomorrow", "too", "tool", "true", "try", "trying",
+    "turn", "two", "type", "ui", "under", "unit", "up", "update", "updated",
+    "upload", "url", "us", "use", "used", "user", "using", "valid", "value",
+    "version", "very", "video", "view", "wait", "waiting", "want", "was",
+    "wasn't", "watch", "way", "web", "website", "week", "welcome", "well",
+    "were", "weren't", "what", "when", "where", "which", "while", "who",
+    "why", "wifi", "will", "with", "without", "won't", "work", "working",
+    "works", "world", "would", "wrong", "year", "yes", "yesterday", "yet",
+    "you", "you're", "your", "zero"
+  ],
+  "ambiguous_lexicon": {
+    "may": {
+      "candidates": ["ENGLISH", "FRANCO"],
+      "reason": "English modal/month 'may' vs Franco water/name 'may'"
+    },
+    "we": {
+      "candidates": ["ENGLISH", "FRANCO"],
+      "reason": "English pronoun 'we' vs Franco conjunction 'we' (and)"
+    },
+    "men": {
+      "candidates": ["ENGLISH", "FRANCO"],
+      "reason": "English noun 'men' vs Franco preposition/interrogative 'men' (from/who)"
+    },
+    "fee": {
+      "candidates": ["ENGLISH", "FRANCO"],
+      "reason": "English noun 'fee' vs Franco preposition/existential 'fee' (in/there is)"
+    },
+    "had": {
+      "candidates": ["ENGLISH", "FRANCO"],
+      "reason": "English verb 'had' vs Franco pronoun 'had' (someone, variant of 7ad)"
+    },
+    "bet": {
+      "candidates": ["ENGLISH", "FRANCO"],
+      "reason": "English verb/noun 'bet' vs Franco noun 'bet' (house/girl)"
+    },
+    "tab": {
+      "candidates": ["ENGLISH", "FRANCO"],
+      "reason": "English noun 'tab' vs Franco discourse particle 'tab' (well/okay)"
+    },
+    "ya": {
+      "candidates": ["ENGLISH", "FRANCO"],
+      "reason": "Informal English 'ya' vs Franco vocative 'ya'"
+    },
+    "ala": {
+      "candidates": ["ENGLISH", "FRANCO"],
+      "reason": "Name/term 'Ala' vs Franco preposition 'ala' (on)"
+    },
+    "far": {
+      "candidates": ["ENGLISH", "FRANCO"],
+      "reason": "English 'far' vs Arabic/Franco noun 'far' (mouse)"
+    },
+    "bar": {
+      "candidates": ["ENGLISH", "FRANCO"],
+      "reason": "English 'bar' vs Arabic/Franco 'bar'"
+    },
+    "fan": {
+      "candidates": ["ENGLISH", "FRANCO"],
+      "reason": "English 'fan' vs Arabic/Franco 'fan' (art)"
+    },
+    "hal": {
+      "candidates": ["ENGLISH", "FRANCO"],
+      "reason": "English name 'Hal' vs Franco interrogative/solution 'hal'"
+    },
+    "ram": {
+      "candidates": ["ENGLISH", "FRANCO"],
+      "reason": "English 'RAM'/'ram' vs Franco name/word"
+    },
+    "sam": {
+      "candidates": ["ENGLISH", "FRANCO"],
+      "reason": "English name 'Sam' vs Arabic/Franco 'sam'"
+    }
+  },
+  "english_alphanumeric_whitelist": [
+    "1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "8th", "9th", "10th",
+    "mp3", "mp4", "h2o", "b2b", "b2c", "p2p", "24h", "web3", "covid19",
+    "covid-19", "iphone15", "iphone16", "utf8", "utf-8", "win11", "x86", "x64"
+  ],
+  "franco_proclitics": ["el", "wel", "fel", "bel", "lel"],
+  "egyptian_arabic_lexical_markers": [
+    "مش", "عشان", "علشان", "إزاي", "ازاي", "ازاى", "كده", "كدا", "عايز",
+    "عايزة", "عايزه", "دلوقتي", "دلوقتى", "بكرة", "بكره", "مفيش", "مافيش",
+    "حاجة", "حاجه", "أوي", "اوي", "قوي", "جامد", "شغال", "شغالة", "إيه",
+    "ايه", "ده", "دي", "دى", "دول", "إحنا", "احنا", "بتاع", "بتاعة", "بتاعت",
+    "ممكن", "عندي", "عندى", "عشانك", "معايا", "اللي", "اللى", "إمتى", "امتى",
+    "فين", "لسه", "برضو", "كمان", "أصل", "اصلا", "يعني", "يعنى", "بجد"
+  ]
+}

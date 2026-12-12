@@ -1,0 +1,296 @@
+{
+  "evaluated_utc": "2026-12-12T16:51:18Z",
+  "frozen_policy": {
+    "min_max_prob": 0.5,
+    "min_margin": 0.12,
+    "min_decision_margin": 0.25,
+    "validation_basis_samples": 997,
+    "validation_coverage": 0.8776,
+    "validation_accepted_accuracy": 0.768,
+    "notes": "Principled validation-derived abstention status preserving predicted class and raw scores without inventing a fifth class."
+  },
+  "exp_b_weighted_ce_raw_softmax": {
+    "n_total": 997,
+    "min_max_prob": 0.5,
+    "min_margin": 0.12,
+    "accepted_count": 887,
+    "uncertain_count": 110,
+    "coverage": 0.889669,
+    "uncertain_rate": 0.110331,
+    "full_test_accuracy": 0.721163,
+    "accepted_accuracy": 0.760992,
+    "selective_gain_pct_pts": 3.98,
+    "accepted_correct_count": 675,
+    "accepted_incorrect_count": 212,
+    "rejected_correct_count": 44,
+    "rejected_incorrect_count": 66,
+    "effective_correct_if_uncertain_is_error": 0.677031,
+    "mixed_accepted_precision_numerator": 25,
+    "mixed_accepted_support": 60,
+    "per_class": {
+      "POSITIVE": {
+        "support": 79,
+        "rejected_count": 10,
+        "rejection_rate": 0.126582,
+        "accepted_count": 69,
+        "accepted_correct": 48,
+        "accepted_accuracy": 0.695652
+      },
+      "NEGATIVE": {
+        "support": 168,
+        "rejected_count": 19,
+        "rejection_rate": 0.113095,
+        "accepted_count": 149,
+        "accepted_correct": 91,
+        "accepted_accuracy": 0.610738
+      },
+      "MIXED": {
+        "support": 83,
+        "rejected_count": 23,
+        "rejection_rate": 0.277108,
+        "accepted_count": 60,
+        "accepted_correct": 25,
+        "accepted_accuracy": 0.416667
+      },
+      "OBJECTIVE": {
+        "support": 667,
+        "rejected_count": 58,
+        "rejection_rate": 0.086957,
+        "accepted_count": 609,
+        "accepted_correct": 511,
+        "accepted_accuracy": 0.83908
+      }
+    }
+  },
+  "exp_b_weighted_ce_oof_temp_1_063": {
+    "n_total": 997,
+    "min_max_prob": 0.5,
+    "min_margin": 0.12,
+    "accepted_count": 880,
+    "uncertain_count": 117,
+    "coverage": 0.882648,
+    "uncertain_rate": 0.117352,
+    "full_test_accuracy": 0.721163,
+    "accepted_accuracy": 0.765909,
+    "selective_gain_pct_pts": 4.47,
+    "accepted_correct_count": 674,
+    "accepted_incorrect_count": 206,
+    "rejected_correct_count": 45,
+    "rejected_incorrect_count": 72,
+    "effective_correct_if_uncertain_is_error": 0.676028,
+    "mixed_accepted_precision_numerator": 25,
+    "mixed_accepted_support": 60,
+    "per_class": {
+      "POSITIVE": {
+        "support": 79,
+        "rejected_count": 10,
+        "rejection_rate": 0.126582,
+        "accepted_count": 69,
+        "accepted_correct": 48,
+        "accepted_accuracy": 0.695652
+      },
+      "NEGATIVE": {
+        "support": 168,
+        "rejected_count": 25,
+        "rejection_rate": 0.14881,
+        "accepted_count": 143,
+        "accepted_correct": 90,
+        "accepted_accuracy": 0.629371
+      },
+      "MIXED": {
+        "support": 83,
+        "rejected_count": 23,
+        "rejection_rate": 0.277108,
+        "accepted_count": 60,
+        "accepted_correct": 25,
+        "accepted_accuracy": 0.416667
+      },
+      "OBJECTIVE": {
+        "support": 667,
+        "rejected_count": 59,
+        "rejection_rate": 0.088456,
+        "accepted_count": 608,
+        "accepted_correct": 511,
+        "accepted_accuracy": 0.840461
+      }
+    }
+  },
+  "exp_a_standard_ce_raw_softmax": {
+    "n_total": 997,
+    "min_max_prob": 0.5,
+    "min_margin": 0.12,
+    "accepted_count": 946,
+    "uncertain_count": 51,
+    "coverage": 0.948847,
+    "uncertain_rate": 0.051153,
+    "full_test_accuracy": 0.734203,
+    "accepted_accuracy": 0.742072,
+    "selective_gain_pct_pts": 0.79,
+    "accepted_correct_count": 702,
+    "accepted_incorrect_count": 244,
+    "rejected_correct_count": 30,
+    "rejected_incorrect_count": 21,
+    "effective_correct_if_uncertain_is_error": 0.704112,
+    "mixed_accepted_precision_numerator": 22,
+    "mixed_accepted_support": 72,
+    "per_class": {
+      "POSITIVE": {
+        "support": 79,
+        "rejected_count": 5,
+        "rejection_rate": 0.063291,
+        "accepted_count": 74,
+        "accepted_correct": 42,
+        "accepted_accuracy": 0.567568
+      },
+      "NEGATIVE": {
+        "support": 168,
+        "rejected_count": 11,
+        "rejection_rate": 0.065476,
+        "accepted_count": 157,
+        "accepted_correct": 104,
+        "accepted_accuracy": 0.66242
+      },
+      "MIXED": {
+        "support": 83,
+        "rejected_count": 11,
+        "rejection_rate": 0.13253,
+        "accepted_count": 72,
+        "accepted_correct": 22,
+        "accepted_accuracy": 0.305556
+      },
+      "OBJECTIVE": {
+        "support": 667,
+        "rejected_count": 24,
+        "rejection_rate": 0.035982,
+        "accepted_count": 643,
+        "accepted_correct": 534,
+        "accepted_accuracy": 0.830482
+      }
+    }
+  },
+  "logistic_regression_predict_proba": {
+    "n_total": 997,
+    "min_max_prob": 0.5,
+    "min_margin": 0.12,
+    "accepted_count": 417,
+    "uncertain_count": 580,
+    "coverage": 0.418255,
+    "uncertain_rate": 0.581745,
+    "full_test_accuracy": 0.59679,
+    "accepted_accuracy": 0.798561,
+    "selective_gain_pct_pts": 20.18,
+    "accepted_correct_count": 333,
+    "accepted_incorrect_count": 84,
+    "rejected_correct_count": 262,
+    "rejected_incorrect_count": 318,
+    "effective_correct_if_uncertain_is_error": 0.334002,
+    "mixed_accepted_precision_numerator": 7,
+    "mixed_accepted_support": 24,
+    "per_class": {
+      "POSITIVE": {
+        "support": 79,
+        "rejected_count": 57,
+        "rejection_rate": 0.721519,
+        "accepted_count": 22,
+        "accepted_correct": 14,
+        "accepted_accuracy": 0.636364
+      },
+      "NEGATIVE": {
+        "support": 168,
+        "rejected_count": 110,
+        "rejection_rate": 0.654762,
+        "accepted_count": 58,
+        "accepted_correct": 35,
+        "accepted_accuracy": 0.603448
+      },
+      "MIXED": {
+        "support": 83,
+        "rejected_count": 59,
+        "rejection_rate": 0.710843,
+        "accepted_count": 24,
+        "accepted_correct": 7,
+        "accepted_accuracy": 0.291667
+      },
+      "OBJECTIVE": {
+        "support": 667,
+        "rejected_count": 354,
+        "rejection_rate": 0.530735,
+        "accepted_count": 313,
+        "accepted_correct": 277,
+        "accepted_accuracy": 0.884984
+      }
+    }
+  },
+  "risk_coverage_curve_exp_b": [
+    {
+      "min_max_prob": 0.0,
+      "min_margin": 0.0,
+      "coverage": 1.0,
+      "uncertain_rate": 0.0,
+      "accepted_accuracy": 0.721163,
+      "accepted_incorrect_count": 278,
+      "rejected_correct_count": 0,
+      "mixed_rejection_rate": 0.0
+    },
+    {
+      "min_max_prob": 0.45,
+      "min_margin": 0.1,
+      "coverage": 0.928786,
+      "uncertain_rate": 0.071214,
+      "accepted_accuracy": 0.74622,
+      "accepted_incorrect_count": 235,
+      "rejected_correct_count": 28,
+      "mixed_rejection_rate": 0.156627
+    },
+    {
+      "min_max_prob": 0.5,
+      "min_margin": 0.12,
+      "coverage": 0.889669,
+      "uncertain_rate": 0.110331,
+      "accepted_accuracy": 0.760992,
+      "accepted_incorrect_count": 212,
+      "rejected_correct_count": 44,
+      "mixed_rejection_rate": 0.277108
+    },
+    {
+      "min_max_prob": 0.55,
+      "min_margin": 0.15,
+      "coverage": 0.848546,
+      "uncertain_rate": 0.151454,
+      "accepted_accuracy": 0.775414,
+      "accepted_incorrect_count": 190,
+      "rejected_correct_count": 63,
+      "mixed_rejection_rate": 0.361446
+    },
+    {
+      "min_max_prob": 0.6,
+      "min_margin": 0.2,
+      "coverage": 0.784353,
+      "uncertain_rate": 0.215647,
+      "accepted_accuracy": 0.790281,
+      "accepted_incorrect_count": 164,
+      "rejected_correct_count": 101,
+      "mixed_rejection_rate": 0.506024
+    },
+    {
+      "min_max_prob": 0.7,
+      "min_margin": 0.3,
+      "coverage": 0.68004,
+      "uncertain_rate": 0.31996,
+      "accepted_accuracy": 0.821534,
+      "accepted_incorrect_count": 121,
+      "rejected_correct_count": 162,
+      "mixed_rejection_rate": 0.60241
+    },
+    {
+      "min_max_prob": 0.8,
+      "min_margin": 0.5,
+      "coverage": 0.523571,
+      "uncertain_rate": 0.476429,
+      "accepted_accuracy": 0.858238,
+      "accepted_incorrect_count": 74,
+      "rejected_correct_count": 271,
+      "mixed_rejection_rate": 0.771084
+    }
+  ]
+}

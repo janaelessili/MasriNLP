@@ -1,0 +1,314 @@
+{
+  "benchmark_file": "data/custom/phase05_intent_dev_benchmark.json",
+  "benchmark_sha256": "14466cacf9bf62328746c92b5ac46764574a4671cce4e49bf3eff1dbff07b227",
+  "sha256_verified": true,
+  "note": "Authored non-test Egyptian/Franco/CS/OOD dev benchmark; does NOT establish natural in-the-wild generalization.",
+  "in_scope_summary": {
+    "count": 88,
+    "transformer": {
+      "accuracy": 0.6591,
+      "macro_f1": 0.6151,
+      "top3_accuracy": 0.8182,
+      "mean_latency_ms": 145.83
+    },
+    "classical": {
+      "accuracy": 0.625,
+      "macro_f1": 0.5926,
+      "mean_latency_ms": 141.86
+    }
+  },
+  "in_scope_by_input_mode": {
+    "arabic": {
+      "count": 30,
+      "transformer_accuracy": 0.8667,
+      "transformer_top3_accuracy": 0.9667,
+      "classical_accuracy": 0.8667,
+      "transformer_mean_latency_ms": 6.79,
+      "classical_mean_latency_ms": 2.9
+    },
+    "arabic_english": {
+      "count": 16,
+      "transformer_accuracy": 0.6875,
+      "transformer_top3_accuracy": 0.875,
+      "classical_accuracy": 0.625,
+      "transformer_mean_latency_ms": 114.53,
+      "classical_mean_latency_ms": 110.05
+    },
+    "franco": {
+      "count": 24,
+      "transformer_accuracy": 0.7083,
+      "transformer_top3_accuracy": 0.9167,
+      "classical_accuracy": 0.625,
+      "transformer_mean_latency_ms": 299.48,
+      "classical_mean_latency_ms": 297.48
+    },
+    "franco_english": {
+      "count": 18,
+      "transformer_accuracy": 0.2222,
+      "transformer_top3_accuracy": 0.3889,
+      "classical_accuracy": 0.2222,
+      "transformer_mean_latency_ms": 200.51,
+      "classical_mean_latency_ms": 194.25
+    }
+  },
+  "parallel_arabic_franco_consistency": {
+    "num_pairs": 24,
+    "transformer_agreement_count": 19,
+    "transformer_agreement_rate": 0.7917,
+    "transformer_both_correct": 17,
+    "transformer_arabic_only_correct": 5,
+    "transformer_franco_only_correct": 0,
+    "transformer_both_wrong": 2,
+    "classical_agreement_count": 17,
+    "classical_both_correct": 15,
+    "pairs": [
+      {
+        "pair_id": "pair_01",
+        "official_intent": "alarm_set",
+        "arabic_pred_transformer": "alarm_set",
+        "franco_pred_transformer": "alarm_set",
+        "franco_processed_text": "صحينى الساعة 7 الصبح بكرة دروري",
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_02",
+        "official_intent": "alarm_remove",
+        "arabic_pred_transformer": "alarm_remove",
+        "franco_pred_transformer": "alarm_remove",
+        "franco_processed_text": "الغي المنابيه بتاع الساعة 6 الفجر",
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_03",
+        "official_intent": "alarm_query",
+        "arabic_pred_transformer": "alarm_query",
+        "franco_pred_transformer": "alarm_query",
+        "franco_processed_text": "ورينى المنابهات اللي شغالة دلوقتي",
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_04",
+        "official_intent": "weather_query",
+        "arabic_pred_transformer": "weather_query",
+        "franco_pred_transformer": "weather_query",
+        "franco_processed_text": "الجو عامل إيه بكرة fy eskenderia ?",
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_05",
+        "official_intent": "datetime_query",
+        "arabic_pred_transformer": "datetime_query",
+        "franco_pred_transformer": "datetime_query",
+        "franco_processed_text": "الساعة كام دلوقتي والتاريخ إيه النهاردة ?",
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_06",
+        "official_intent": "calendar_set",
+        "arabic_pred_transformer": "calendar_set",
+        "franco_pred_transformer": "calendar_set",
+        "franco_processed_text": "ديفلي معاد مع الدكتور يوم الطلات الساعة 5",
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_07",
+        "official_intent": "calendar_query",
+        "arabic_pred_transformer": "calendar_query",
+        "franco_pred_transformer": "calendar_query",
+        "franco_processed_text": "عندي مواعيد إيه النهاردة بعد الدهر ?",
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_08",
+        "official_intent": "calendar_remove",
+        "arabic_pred_transformer": "calendar_remove",
+        "franco_pred_transformer": "calendar_set",
+        "franco_processed_text": "امصاح اجتماع يوم الخميس من التقويم",
+        "status": "arabic_only_correct"
+      },
+      {
+        "pair_id": "pair_09",
+        "official_intent": "play_music",
+        "arabic_pred_transformer": "play_music",
+        "franco_pred_transformer": "play_music",
+        "franco_processed_text": "شغال اغانى عمرو دياب الاديمة",
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_10",
+        "official_intent": "play_radio",
+        "arabic_pred_transformer": "play_radio",
+        "franco_pred_transformer": "play_radio",
+        "franco_processed_text": "افتح radio nogoum fm دلوقتي",
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_11",
+        "official_intent": "audio_volume_up",
+        "arabic_pred_transformer": "audio_volume_down",
+        "franco_pred_transformer": "audio_volume_down",
+        "franco_processed_text": "عالى الصوت شوية مش سامع حاجة",
+        "status": "both_wrong"
+      },
+      {
+        "pair_id": "pair_12",
+        "official_intent": "audio_volume_down",
+        "arabic_pred_transformer": "audio_volume_down",
+        "franco_pred_transformer": "audio_volume_up",
+        "franco_processed_text": "واتى الصوت شوية الدوشة عالية أوي",
+        "status": "arabic_only_correct"
+      },
+      {
+        "pair_id": "pair_13",
+        "official_intent": "audio_volume_mute",
+        "arabic_pred_transformer": "audio_volume_mute",
+        "franco_pred_transformer": "audio_volume_mute",
+        "franco_processed_text": "اكتم الصوت خالص دلوقتي",
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_14",
+        "official_intent": "iot_hue_lighton",
+        "arabic_pred_transformer": "iot_hue_lightup",
+        "franco_pred_transformer": "iot_hue_lightup",
+        "franco_processed_text": "افتحلى نور قدة النوم لو سمحت",
+        "status": "both_wrong"
+      },
+      {
+        "pair_id": "pair_15",
+        "official_intent": "iot_hue_lightoff",
+        "arabic_pred_transformer": "iot_hue_lightoff",
+        "franco_pred_transformer": "iot_hue_lightoff",
+        "franco_processed_text": "تافي النور بتاع الثلة خلاص هنام",
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_16",
+        "official_intent": "iot_coffee",
+        "arabic_pred_transformer": "iot_coffee",
+        "franco_pred_transformer": "iot_coffee",
+        "franco_processed_text": "اعملى فنجان اهوة مظبوط ع المكانة",
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_17",
+        "official_intent": "takeaway_order",
+        "arabic_pred_transformer": "takeaway_order",
+        "franco_pred_transformer": "takeaway_order",
+        "franco_processed_text": "otlobly pizza مرغيرتا كبيرة delivery",
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_18",
+        "official_intent": "takeaway_query",
+        "arabic_pred_transformer": "takeaway_query",
+        "franco_pred_transformer": "takeaway_query",
+        "franco_processed_text": "الاكل اللي طلبته هيوصل إمتى ?",
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_19",
+        "official_intent": "transport_taxi",
+        "arabic_pred_transformer": "transport_taxi",
+        "franco_pred_transformer": "calendar_set",
+        "franco_processed_text": "احجزلى تاسي يوضينى محاطة رمسس",
+        "status": "arabic_only_correct"
+      },
+      {
+        "pair_id": "pair_20",
+        "official_intent": "transport_traffic",
+        "arabic_pred_transformer": "transport_traffic",
+        "franco_pred_transformer": "transport_traffic",
+        "franco_processed_text": "طريق الدائري زحمة دلوقتي ولا فاضي ?",
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_21",
+        "official_intent": "lists_createoradd",
+        "arabic_pred_transformer": "lists_createoradd",
+        "franco_pred_transformer": "takeaway_order",
+        "franco_processed_text": "حط عيش وحط عيش وحط عيش و laban fy أيمه الطلبات",
+        "status": "arabic_only_correct"
+      },
+      {
+        "pair_id": "pair_22",
+        "official_intent": "lists_query",
+        "arabic_pred_transformer": "lists_query",
+        "franco_pred_transformer": "lists_query",
+        "franco_processed_text": "اقرالي ايمة المشتريات بتاعتي فيها إيه",
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_23",
+        "official_intent": "qa_currency",
+        "arabic_pred_transformer": "qa_currency",
+        "franco_pred_transformer": "play_radio",
+        "franco_processed_text": "ال dollar bekamm مصري النهاردة ?",
+        "status": "arabic_only_correct"
+      },
+      {
+        "pair_id": "pair_24",
+        "official_intent": "news_query",
+        "arabic_pred_transformer": "news_query",
+        "franco_pred_transformer": "news_query",
+        "franco_processed_text": "قوللى آخر اخبار الكره ومتش الاهلى",
+        "status": "both_correct"
+      }
+    ]
+  },
+  "special_scopes_uncertainty_audit": {
+    "negated_non_action": {
+      "count": 8,
+      "status_counts": {
+        "confident": 6,
+        "low_confidence": 2
+      },
+      "flagged_uncertain_or_unsupported": 2,
+      "flagged_rate": 0.25,
+      "false_confident_rate": 0.75
+    },
+    "ambiguous": {
+      "count": 12,
+      "status_counts": {
+        "confident": 6,
+        "low_confidence": 5,
+        "ambiguous": 1
+      },
+      "flagged_uncertain_or_unsupported": 6,
+      "flagged_rate": 0.5,
+      "false_confident_rate": 0.5
+    },
+    "multi_intent": {
+      "count": 12,
+      "status_counts": {
+        "confident": 11,
+        "low_confidence": 1
+      },
+      "flagged_uncertain_or_unsupported": 1,
+      "flagged_rate": 0.0833,
+      "false_confident_rate": 0.9167,
+      "top1_hits_one_subintent": 12,
+      "top3_contains_both_subintents": 5
+    },
+    "out_of_domain": {
+      "count": 8,
+      "status_counts": {
+        "confident": 6,
+        "low_confidence": 2
+      },
+      "flagged_uncertain_or_unsupported": 2,
+      "flagged_rate": 0.25,
+      "false_confident_rate": 0.75
+    },
+    "non_actionable_chat": {
+      "count": 8,
+      "status_counts": {
+        "confident": 6,
+        "low_confidence": 2
+      },
+      "flagged_uncertain_or_unsupported": 2,
+      "flagged_rate": 0.25,
+      "false_confident_rate": 0.75
+    }
+  }
+}

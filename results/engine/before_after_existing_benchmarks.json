@@ -1,0 +1,986 @@
+{
+  "device": "cuda",
+  "phase03_92": {
+    "legacy": {
+      "num_examples": 92,
+      "token_detection_accuracy": 0.972171,
+      "aligned_tokens_evaluated": 539,
+      "sentence_language_accuracy": 0.967391,
+      "model_routing_accuracy": 0.956522,
+      "english_preservation_rate": 0.96,
+      "english_kept": 120,
+      "english_total": 125,
+      "structured_preservation_rate": 1.0,
+      "enhanced_cer": 0.028181,
+      "enhanced_wer": 0.068884,
+      "enhanced_exact_match": 0.761905,
+      "offset_invariance_errors": 0
+    },
+    "improved": {
+      "num_examples": 92,
+      "token_detection_accuracy": 0.998145,
+      "aligned_tokens_evaluated": 539,
+      "sentence_language_accuracy": 1.0,
+      "model_routing_accuracy": 0.98913,
+      "english_preservation_rate": 1.0,
+      "english_kept": 125,
+      "english_total": 125,
+      "structured_preservation_rate": 1.0,
+      "enhanced_cer": 0.008807,
+      "enhanced_wer": 0.035629,
+      "enhanced_exact_match": 0.857143,
+      "offset_invariance_errors": 0
+    },
+    "num_changed_outputs": 14,
+    "sample_diffs": [
+      {
+        "id": "franco_09",
+        "input": "ezayak ya sa7by el7amdulillah kheir",
+        "legacy": {
+          "id": "franco_09",
+          "input_text": "ezayak ya sa7by el7amdulillah kheir",
+          "detected_language": "franco",
+          "normalized_text": "ازيك يا صحبى الحمد لله خير",
+          "model_used": "byt5_short_expanded_v1"
+        },
+        "improved": {
+          "id": "franco_09",
+          "input_text": "ezayak ya sa7by el7amdulillah kheir",
+          "detected_language": "franco",
+          "normalized_text": "ازيك يا صاحبي الحمد لله خير",
+          "model_used": "byt5_short_expanded_v1"
+        }
+      },
+      {
+        "id": "franco_11",
+        "input": "yalla bena nroo7 nakol koshary",
+        "legacy": {
+          "id": "franco_11",
+          "input_text": "yalla bena nroo7 nakol koshary",
+          "detected_language": "franco",
+          "normalized_text": "يلا بنا نروح ناكل كشرى",
+          "model_used": "byt5_short_expanded_v1"
+        },
+        "improved": {
+          "id": "franco_11",
+          "input_text": "yalla bena nroo7 nakol koshary",
+          "detected_language": "franco",
+          "normalized_text": "يلا بنا نروح ناكل كشري",
+          "model_used": "byt5_short_expanded_v1"
+        }
+      },
+      {
+        "id": "english_04",
+        "input": "We have a project deadline on Friday.",
+        "legacy": {
+          "id": "english_04",
+          "input_text": "We have a project deadline on Friday.",
+          "detected_language": "mixed_franco_english",
+          "normalized_text": "We have a project deadline on فريداي.",
+          "model_used": "byt5_short_expanded_v1"
+        },
+        "improved": {
+          "id": "english_04",
+          "input_text": "We have a project deadline on Friday.",
+          "detected_language": "english",
+          "normalized_text": "We have a project deadline on Friday.",
+          "model_used": null
+        }
+      },
+      {
+        "id": "english_08",
+        "input": "They may deploy the new database tonight.",
+        "legacy": {
+          "id": "english_08",
+          "input_text": "They may deploy the new database tonight.",
+          "detected_language": "mixed_franco_english",
+          "normalized_text": "They may deploy the new database تنيج.",
+          "model_used": "byt5_short_expanded_v1"
+        },
+        "improved": {
+          "id": "english_08",
+          "input_text": "They may deploy the new database tonight.",
+          "detected_language": "english",
+          "normalized_text": "They may deploy the new database tonight.",
+          "model_used": null
+        }
+      },
+      {
+        "id": "cs_fe_12",
+        "input": "please sa3edny fel task da",
+        "legacy": {
+          "id": "cs_fe_12",
+          "input_text": "please sa3edny fel task da",
+          "detected_language": "mixed_franco_english",
+          "normalized_text": "please ساعدنى في الـ task ده",
+          "model_used": "byt5_short_expanded_v1"
+        },
+        "improved": {
+          "id": "cs_fe_12",
+          "input_text": "please sa3edny fel task da",
+          "detected_language": "mixed_franco_english",
+          "normalized_text": "please ساعدني في الـ task ده",
+          "model_used": "byt5_short_expanded_v1"
+        }
+      },
+      {
+        "id": "cs_afe_02",
+        "input": "انا خلصت الـ report بس msh mota2aked men el results",
+        "legacy": {
+          "id": "cs_afe_02",
+          "input_text": "انا خلصت الـ report بس msh mota2aked men el results",
+          "detected_language": "mixed_arabic_franco_english",
+          "normalized_text": "أنا خلصت الـ report بس مش متأكد men الرسولتس",
+          "model_used": "byt5_short_expanded_v1"
+        },
+        "improved": {
+          "id": "cs_afe_02",
+          "input_text": "انا خلصت الـ report بس msh mota2aked men el results",
+          "detected_language": "mixed_arabic_franco_english",
+          "normalized_text": "أنا خلصت الـ report بس مش متأكد من الـ results",
+          "model_used": "byt5_short_expanded_v1"
+        }
+      },
+      {
+        "id": "cs_afe_03",
+        "input": "عايزه ابعت email لـ ahmed بس el internet fa9el",
+        "legacy": {
+          "id": "cs_afe_03",
+          "input_text": "عايزه ابعت email لـ ahmed بس el internet fa9el",
+          "detected_language": "mixed_arabic_franco_english",
+          "normalized_text": "عايزة ابعت email ل ahmed بس الـ internet فاعل",
+          "model_used": "byt5_short_expanded_v1"
+        },
+        "improved": {
+          "id": "cs_afe_03",
+          "input_text": "عايزه ابعت email لـ ahmed بس el internet fa9el",
+          "detected_language": "mixed_arabic_franco_english",
+          "normalized_text": "عايزة ابعت email لـ ahmed بس الـ internet فاعل",
+          "model_used": "byt5_short_expanded_v1"
+        }
+      },
+      {
+        "id": "cs_afe_05",
+        "input": "الموديل sha8al tamam على الـ GPU",
+        "legacy": {
+          "id": "cs_afe_05",
+          "input_text": "الموديل sha8al tamam على الـ GPU",
+          "detected_language": "mixed_arabic_franco_english",
+          "normalized_text": "الموديل شغال tamam على الـ GPU",
+          "model_used": "byt5_short_expanded_v1"
+        },
+        "improved": {
+          "id": "cs_afe_05",
+          "input_text": "الموديل sha8al tamam على الـ GPU",
+          "detected_language": "mixed_arabic_franco_english",
+          "normalized_text": "الموديل شغال تمام على الـ GPU",
+          "model_used": "byt5_short_expanded_v1"
+        }
+      },
+      {
+        "id": "cs_afe_07",
+        "input": "momken تبعتلى الـ link بتاع el presentation?",
+        "legacy": {
+          "id": "cs_afe_07",
+          "input_text": "momken تبعتلى الـ link بتاع el presentation?",
+          "detected_language": "mixed_arabic_franco_english",
+          "normalized_text": "ممكن تبعتلى الـ link بتاع الـ presentation?",
+          "model_used": "byt5_short_expanded_v1"
+        },
+        "improved": {
+          "id": "cs_afe_07",
+          "input_text": "momken تبعتلى الـ link بتاع el presentation?",
+          "detected_language": "mixed_arabic_franco_english",
+          "normalized_text": "ممكن تبعتلي الـ link بتاع الـ presentation?",
+          "model_used": "byt5_short_expanded_v1"
+        }
+      },
+      {
+        "id": "cs_afe_10",
+        "input": "يا جماعة sorry على el delay ده",
+        "legacy": {
+          "id": "cs_afe_10",
+          "input_text": "يا جماعة sorry على el delay ده",
+          "detected_language": "mixed_arabic_franco_english",
+          "normalized_text": "يا جماعة sorry على الدلاي ده",
+          "model_used": "byt5_short_expanded_v1"
+        },
+        "improved": {
+          "id": "cs_afe_10",
+          "input_text": "يا جماعة sorry على el delay ده",
+          "detected_language": "mixed_arabic_franco_english",
+          "normalized_text": "يا جماعة sorry على الـ delay ده",
+          "model_used": null
+        }
+      },
+      {
+        "id": "struct_02",
+        "input": "eb3atly el file 3ala sara.ahmed@mnu.edu.eg please!",
+        "legacy": {
+          "id": "struct_02",
+          "input_text": "eb3atly el file 3ala sara.ahmed@mnu.edu.eg please!",
+          "detected_language": "mixed_franco_english",
+          "normalized_text": "ابعتلى الـ file على sara.ahmed@mnu.edu.eg please!",
+          "model_used": "byt5_short_expanded_v1"
+        },
+        "improved": {
+          "id": "struct_02",
+          "input_text": "eb3atly el file 3ala sara.ahmed@mnu.edu.eg please!",
+          "detected_language": "mixed_franco_english",
+          "normalized_text": "ابعتلي الـ file على sara.ahmed@mnu.edu.eg please!",
+          "model_used": "byt5_short_expanded_v1"
+        }
+      },
+      {
+        "id": "num_02",
+        "input": "el discount 35% l2awel 100 user",
+        "legacy": {
+          "id": "num_02",
+          "input_text": "el discount 35% l2awel 100 user",
+          "detected_language": "mixed_franco_english",
+          "normalized_text": "ال discount 35% لأول 100 user",
+          "model_used": "byt5_short_expanded_v1"
+        },
+        "improved": {
+          "id": "num_02",
+          "input_text": "el discount 35% l2awel 100 user",
+          "detected_language": "mixed_franco_english",
+          "normalized_text": "الـ discount 35% لأول 100 user",
+          "model_used": "byt5_short_expanded_v1"
+        }
+      },
+      {
+        "id": "num_08",
+        "input": "3ayza 2 coffee w 3 tea",
+        "legacy": {
+          "id": "num_08",
+          "input_text": "3ayza 2 coffee w 3 tea",
+          "detected_language": "franco",
+          "normalized_text": "عايزة 2 كوفي و 3 tea",
+          "model_used": "byt5_short_expanded_v1"
+        },
+        "improved": {
+          "id": "num_08",
+          "input_text": "3ayza 2 coffee w 3 tea",
+          "detected_language": "mixed_franco_english",
+          "normalized_text": "عايزة 2 coffee و 3 tea",
+          "model_used": "byt5_short_expanded_v1"
+        }
+      },
+      {
+        "id": "long_03",
+        "input": "ana msh 3aref a3mel eh fel moshkela de la2eny 7awelt akter men marra aroo7 el gam3a w as2al el nas henak bas kol marra by2ololy estana le bokra w kaman el system wa2ef w msh sha8al khalas w ana ma3andish wa2t akter men keda 3ashan el deadline 2orayeb gedan",
+        "legacy": {
+          "id": "long_03",
+          "input_text": "ana msh 3aref a3mel eh fel moshkela de la2eny 7awelt akter men marra aroo7 el gam3a w as2al el nas henak bas kol marra by2ololy estana le bokra w kaman el system wa2ef w msh sha8al khalas w ana ma3andish wa2t akter men keda 3ashan el deadline 2orayeb gedan",
+          "detected_language": "mixed_franco_english",
+          "normalized_text": "أنا مش عارف أعمل إيه في المشكلة دي لاني حولت أكثر men مرة أروح الجامعة واسأل الناس هناك بس كل مرة بيقولولي estana le بكرة وكمان الـ system واقف ومش شغال خلاص وأنا معنديش وقت أكثر men كده عشان الـ deadline قرايب جدا",
+          "model_used": "byt5_short_expanded_v1"
+        },
+        "improved": {
+          "id": "long_03",
+          "input_text": "ana msh 3aref a3mel eh fel moshkela de la2eny 7awelt akter men marra aroo7 el gam3a w as2al el nas henak bas kol marra by2ololy estana le bokra w kaman el system wa2ef w msh sha8al khalas w ana ma3andish wa2t akter men keda 3ashan el deadline 2orayeb gedan",
+          "detected_language": "mixed_franco_english",
+          "normalized_text": "أنا مش عارف أعمل إيه في المشكلة دي لانى حاولت أكثر من مرة أروح الجامعة واسأل الناس هناك بس كل مرة بيقولولى استنى لبكرة وكمان الـ system واقف ومش شغال خلاص وأنا معنديش وقت أكثر من كده عشان الـ deadline قرايب جدا",
+          "model_used": "byt5_short_expanded_v1"
+        }
+      }
+    ]
+  },
+  "phase04a_96": {
+    "benchmark_sha256": "e70bde5910e1d7a238e7df311ae8ccf2481477e66288917ac7f3fa79888e04d1",
+    "legacy": {
+      "num_examples": 96,
+      "accuracy": 0.760417,
+      "macro_f1": 0.739538,
+      "accuracy_by_mode": {
+        "arabic": 0.8125,
+        "arabic_english": 0.625,
+        "franco": 0.8125,
+        "franco_english": 0.6875
+      },
+      "parallel_pairs": 16,
+      "arabic_franco_agreement_rate": 0.9375,
+      "both_correct": 12,
+      "both_wrong": 3
+    },
+    "improved": {
+      "num_examples": 96,
+      "accuracy": 0.760417,
+      "macro_f1": 0.738181,
+      "accuracy_by_mode": {
+        "arabic": 0.8125,
+        "arabic_english": 0.625,
+        "franco": 0.8125,
+        "franco_english": 0.6875
+      },
+      "parallel_pairs": 16,
+      "arabic_franco_agreement_rate": 0.875,
+      "both_correct": 12,
+      "both_wrong": 3
+    },
+    "num_changed_outputs": 18,
+    "diffs": [
+      {
+        "id": "sent_dev_008",
+        "input": "el naharda yoom gameel wel gaw to7fa bgd 😊",
+        "expected": "POSITIVE",
+        "legacy_pred": "POSITIVE",
+        "improved_pred": "POSITIVE",
+        "legacy_proc": "النهاردة يوم جميل والجو تحفة بجد 😊",
+        "improved_proc": "النهاردة yoom gameel والجو تحفى بجد 😊"
+      },
+      {
+        "id": "sent_dev_012",
+        "input": "dy aswa2 tagroba shoftaha fy 7ayaty, 7aga te2ref",
+        "expected": "NEGATIVE",
+        "legacy_pred": "NEGATIVE",
+        "improved_pred": "NEGATIVE",
+        "legacy_proc": "دي اسوء tagroba shoftaha fy حياتى , حاجة تقرف",
+        "improved_proc": "دي اسوء تجربة شفتها في حياتى , حاجة تقرف"
+      },
+      {
+        "id": "sent_dev_022",
+        "input": "el shanta shaklaha sheek besara7a bs khametha da3eefa",
+        "expected": "MIXED",
+        "legacy_pred": "OBJECTIVE",
+        "improved_pred": "NEGATIVE",
+        "legacy_proc": "ال shanta shaklaha شيك بصراحة بس خمتها دعيفة",
+        "improved_proc": "الشنطة شكلها شيك بصراحة بس خمتها دعيفة"
+      },
+      {
+        "id": "sent_dev_028",
+        "input": "el emte7an haykoon yoom el talat el gay fel modarag el tany",
+        "expected": "OBJECTIVE",
+        "legacy_pred": "OBJECTIVE",
+        "improved_pred": "OBJECTIVE",
+        "legacy_proc": "الامتحان هيكون يوم الطلات الجاى في المدرج التانى",
+        "improved_proc": "الامتحان haykoon yoom الطلات الجاى في المدرج التانى"
+      },
+      {
+        "id": "sent_dev_032",
+        "input": "ana raye7 el gam3a delwa2ty w ha2abel zamayly henak",
+        "expected": "OBJECTIVE",
+        "legacy_pred": "OBJECTIVE",
+        "improved_pred": "OBJECTIVE",
+        "legacy_proc": "أنا رايح الجامعة دلوقتي وهقابل زمايلى هناك",
+        "improved_proc": "أنا رايح الجامعة دلوقتي وهقابل zamayly henak"
+      },
+      {
+        "id": "sent_dev_036",
+        "input": "الـ coffee هنا طعمها ممتاز والـ vibe هادي ورايق",
+        "expected": "POSITIVE",
+        "legacy_pred": "POSITIVE",
+        "improved_pred": "POSITIVE",
+        "legacy_proc": "ال كوفي هنا طعمها ممتاز وال vibe هادي ورايق",
+        "improved_proc": "ال coffee هنا طعمها ممتاز وال vibe هادي ورايق"
+      },
+      {
+        "id": "sent_dev_050",
+        "input": "teslam eedak 3al presentation el 7elwa dy, bgd amazing",
+        "expected": "POSITIVE",
+        "legacy_pred": "POSITIVE",
+        "improved_pred": "POSITIVE",
+        "legacy_proc": "تسلم ايدك على presentation الحلوة دي , بجد amazing",
+        "improved_proc": "تسلم ايدك على ال presentation الحلوة دي , بجد amazing"
+      },
+      {
+        "id": "sent_dev_051",
+        "input": "el new feature mofeda awy w waffaret 3alaya wa2t keteer",
+        "expected": "POSITIVE",
+        "legacy_pred": "POSITIVE",
+        "improved_pred": "POSITIVE",
+        "legacy_proc": "ال new feature mofeda أوي ووفارت عليا وقت كتير",
+        "improved_proc": "ال new feature مفيدة أوي ووفارة عليا وقت كتير"
+      },
+      {
+        "id": "sent_dev_052",
+        "input": "ro7na el cinema w el movie kan to7fa wel sound momtaz",
+        "expected": "POSITIVE",
+        "legacy_pred": "POSITIVE",
+        "improved_pred": "POSITIVE",
+        "legacy_proc": "روحنا الكينما و ال movie كان تحفى وال sound momtaz",
+        "improved_proc": "روحنا ال cinema و ال movie كان تحفه وال sound ممتاز"
+      },
+      {
+        "id": "sent_dev_056",
+        "input": "el laptop screen feeha moshkela wel keyboard baayez khales",
+        "expected": "NEGATIVE",
+        "legacy_pred": "NEGATIVE",
+        "improved_pred": "NEGATIVE",
+        "legacy_proc": "ال laptop screen فيها مشكلة والكيبورد باايز خالص",
+        "improved_proc": "ال laptop screen feeha مشكلة وال keyboard baayez خالص"
+      },
+      {
+        "id": "sent_dev_057",
+        "input": "el game graphics 7elwa awy bs el controls sa3ba shwaya",
+        "expected": "MIXED",
+        "legacy_pred": "OBJECTIVE",
+        "improved_pred": "OBJECTIVE",
+        "legacy_proc": "ال game graphics حلوة أوي بس الكنترولز صعبة شوية",
+        "improved_proc": "ال game graphics حلوة أوي بس ال controls صعبة شوية"
+      },
+      {
+        "id": "sent_dev_059",
+        "input": "el hotel location momtaz gdn bs el wifi bateee2 fel room",
+        "expected": "MIXED",
+        "legacy_pred": "OBJECTIVE",
+        "improved_pred": "OBJECTIVE",
+        "legacy_proc": "ال hotel location momtaz جدن بس ال wifi بطيق في ال room",
+        "improved_proc": "ال hotel location ممتاز جدن بس ال wifi بطيق في ال room"
+      },
+      {
+        "id": "sent_dev_060",
+        "input": "el product original w sha8al tamam bs el package gat mafto7a",
+        "expected": "MIXED",
+        "legacy_pred": "OBJECTIVE",
+        "improved_pred": "OBJECTIVE",
+        "legacy_proc": "ال product original وشغل تمام بس ال package gat مفتوحة",
+        "improved_proc": "ال product original وشغل تمام بس ال package جت مفتوحة"
+      },
+      {
+        "id": "sent_dev_062",
+        "input": "ba3atlak el link w el slides 3al email delwa2ty",
+        "expected": "OBJECTIVE",
+        "legacy_pred": "OBJECTIVE",
+        "improved_pred": "OBJECTIVE",
+        "legacy_proc": "بعتلك ال link و السليدات على email دلوقتي",
+        "improved_proc": "بعتلك ال link و السليدس على ال email دلوقتي"
+      },
+      {
+        "id": "sent_dev_063",
+        "input": "el registration hayefta7 yoom el 7ad 3al website",
+        "expected": "OBJECTIVE",
+        "legacy_pred": "OBJECTIVE",
+        "improved_pred": "OBJECTIVE",
+        "legacy_proc": "ال registration هيفتح يوم الحد عل website",
+        "improved_proc": "ال registration هيفتح يوم الحد على ال website"
+      },
+      {
+        "id": "sent_dev_066",
+        "input": "el emte7an makanesh sa3b abadan, kol el as2ela gat men el mo7adra",
+        "expected": "POSITIVE",
+        "legacy_pred": "POSITIVE",
+        "improved_pred": "POSITIVE",
+        "legacy_proc": "الامتحان مكانش صعب ابدا , كل الاسئلة gat من المحدرة",
+        "improved_proc": "الامتحان مكانش صعب ابدا , كل الاسئلة جات من المحدرة"
+      },
+      {
+        "id": "sent_dev_092",
+        "input": "howa el bank byefta7 yoom el sabt wla agaza rasmy?",
+        "expected": "OBJECTIVE",
+        "legacy_pred": "OBJECTIVE",
+        "improved_pred": "OBJECTIVE",
+        "legacy_proc": "هو البنك بيفتح يوم السبت ولا اجازة رسمي ?",
+        "improved_proc": "هو اوو ال bank بيفتح يوم السبت ولا اجازة رسمي ?"
+      },
+      {
+        "id": "sent_dev_094",
+        "input": "el dars el gay haykoon yoom el arba3 ba3d el dohr",
+        "expected": "OBJECTIVE",
+        "legacy_pred": "OBJECTIVE",
+        "improved_pred": "OBJECTIVE",
+        "legacy_proc": "الدرس الجاى هيكون يوم الاربع بعد الدهر",
+        "improved_proc": "الدرس الجاي haykoon yoom الاربع بعد الدهر"
+      }
+    ]
+  },
+  "phase05_136": {
+    "benchmark_sha256": "14466cacf9bf62328746c92b5ac46764574a4671cce4e49bf3eff1dbff07b227",
+    "legacy": {
+      "in_scope_count": 88,
+      "in_scope_accuracy": 0.659091,
+      "in_scope_macro_f1": 0.615079,
+      "in_scope_top3_accuracy": 0.818182,
+      "in_scope_false_rejection_count": 12,
+      "in_scope_false_rejection_rate": 0.136364,
+      "accuracy_by_mode": {
+        "arabic": 0.866667,
+        "arabic_english": 0.6875,
+        "franco": 0.708333,
+        "franco_english": 0.222222
+      },
+      "parallel_pairs": 24,
+      "arabic_franco_agreement_rate": 0.791667,
+      "both_correct_pairs": 17,
+      "special_count": 48,
+      "special_legacy_confidence_flagged_count": 13,
+      "special_legacy_confidence_flagged_rate": 0.270833,
+      "special_legacy_false_acceptance_rate": 0.729167,
+      "special_scope_flagged_count": 48,
+      "special_scope_flagged_rate": 1.0,
+      "special_scope_false_acceptance_rate": 0.0,
+      "special_breakdown": {
+        "negated_non_action": {
+          "total": 8,
+          "legacy_flagged": 2,
+          "scope_flagged": 8,
+          "scope_exact": 8
+        },
+        "ambiguous": {
+          "total": 12,
+          "legacy_flagged": 6,
+          "scope_flagged": 12,
+          "scope_exact": 11
+        },
+        "multi_intent": {
+          "total": 12,
+          "legacy_flagged": 1,
+          "scope_flagged": 12,
+          "scope_exact": 11
+        },
+        "out_of_domain": {
+          "total": 8,
+          "legacy_flagged": 2,
+          "scope_flagged": 8,
+          "scope_exact": 0
+        },
+        "non_actionable_chat": {
+          "total": 8,
+          "legacy_flagged": 2,
+          "scope_flagged": 8,
+          "scope_exact": 0
+        }
+      }
+    },
+    "improved": {
+      "in_scope_count": 88,
+      "in_scope_accuracy": 0.704545,
+      "in_scope_macro_f1": 0.650966,
+      "in_scope_top3_accuracy": 0.829545,
+      "in_scope_false_rejection_count": 14,
+      "in_scope_false_rejection_rate": 0.159091,
+      "accuracy_by_mode": {
+        "arabic": 0.866667,
+        "arabic_english": 0.6875,
+        "franco": 0.75,
+        "franco_english": 0.388889
+      },
+      "parallel_pairs": 24,
+      "arabic_franco_agreement_rate": 0.833333,
+      "both_correct_pairs": 18,
+      "special_count": 48,
+      "special_legacy_confidence_flagged_count": 16,
+      "special_legacy_confidence_flagged_rate": 0.333333,
+      "special_legacy_false_acceptance_rate": 0.666667,
+      "special_scope_flagged_count": 48,
+      "special_scope_flagged_rate": 1.0,
+      "special_scope_false_acceptance_rate": 0.0,
+      "special_breakdown": {
+        "negated_non_action": {
+          "total": 8,
+          "legacy_flagged": 2,
+          "scope_flagged": 8,
+          "scope_exact": 8
+        },
+        "ambiguous": {
+          "total": 12,
+          "legacy_flagged": 7,
+          "scope_flagged": 12,
+          "scope_exact": 9
+        },
+        "multi_intent": {
+          "total": 12,
+          "legacy_flagged": 2,
+          "scope_flagged": 12,
+          "scope_exact": 11
+        },
+        "out_of_domain": {
+          "total": 8,
+          "legacy_flagged": 3,
+          "scope_flagged": 8,
+          "scope_exact": 0
+        },
+        "non_actionable_chat": {
+          "total": 8,
+          "legacy_flagged": 2,
+          "scope_flagged": 8,
+          "scope_exact": 0
+        }
+      }
+    },
+    "num_changed_outputs": 38,
+    "diffs": [
+      {
+        "id": "int_dev_002",
+        "scope": "in_scope",
+        "text": "sa7eeny el sa3a 7 el sob7 bokra darory",
+        "legacy_intent": "alarm_set",
+        "improved_intent": "alarm_set",
+        "legacy_proc": "صحينى الساعة 7 الصبح بكرة دروري",
+        "improved_proc": "صحيني الساعة 7 الصبح بكرة دروري",
+        "scope_status": "in_scope_candidate"
+      },
+      {
+        "id": "int_dev_006",
+        "scope": "in_scope",
+        "text": "wareeny el monabehat elly shaghala delwa2ty",
+        "legacy_intent": "alarm_query",
+        "improved_intent": "alarm_query",
+        "legacy_proc": "ورينى المنابهات اللي شغالة دلوقتي",
+        "improved_proc": "وريني المنابهات اللي شغالة دلوقتي",
+        "scope_status": "in_scope_candidate"
+      },
+      {
+        "id": "int_dev_008",
+        "scope": "in_scope",
+        "text": "el gaw 3amel eh bokra fy eskenderia?",
+        "legacy_intent": "weather_query",
+        "improved_intent": "weather_query",
+        "legacy_proc": "الجو عامل إيه بكرة fy eskenderia ?",
+        "improved_proc": "الجو عامل إيه بكرة في اسكندريا ?",
+        "scope_status": "in_scope_candidate"
+      },
+      {
+        "id": "int_dev_012",
+        "scope": "in_scope",
+        "text": "deefly ma3ad ma3 el doctor yom el talat el sa3a 5",
+        "legacy_intent": "calendar_set",
+        "improved_intent": "calendar_set",
+        "legacy_proc": "ديفلي معاد مع الدكتور يوم الطلات الساعة 5",
+        "improved_proc": "ديفلى معاد مع ال doctor يوم الطلات الساعة 5",
+        "scope_status": "in_scope_candidate"
+      },
+      {
+        "id": "int_dev_032",
+        "scope": "in_scope",
+        "text": "e3mely fengan ahwa mazboot 3al makana",
+        "legacy_intent": "iot_coffee",
+        "improved_intent": "iot_coffee",
+        "legacy_proc": "اعملى فنجان اهوة مظبوط ع المكانة",
+        "improved_proc": "اعملي فنجان اهوة مظبوط ع المكانة",
+        "scope_status": "in_scope_candidate"
+      },
+      {
+        "id": "int_dev_034",
+        "scope": "in_scope",
+        "text": "otlobly pizza margherita kebeera delivery",
+        "legacy_intent": "takeaway_order",
+        "improved_intent": "takeaway_order",
+        "legacy_proc": "otlobly pizza مرغيرتا كبيرة delivery",
+        "improved_proc": "اطلبلى pizza margherita كبيرة delivery",
+        "scope_status": "in_scope_candidate"
+      },
+      {
+        "id": "int_dev_038",
+        "scope": "in_scope",
+        "text": "e7gezly taxi yewadeeny ma7atet ramses",
+        "legacy_intent": "calendar_set",
+        "improved_intent": "transport_taxi",
+        "legacy_proc": "احجزلى تاسي يوضينى محاطة رمسس",
+        "improved_proc": "احجزلي taxi يوضيني محاطة رمسس",
+        "scope_status": "in_scope_candidate"
+      },
+      {
+        "id": "int_dev_042",
+        "scope": "in_scope",
+        "text": "7ot 3eesh w laban fy ayemet el talabat",
+        "legacy_intent": "takeaway_order",
+        "improved_intent": "takeaway_order",
+        "legacy_proc": "حط عيش وحط عيش وحط عيش و laban fy أيمه الطلبات",
+        "improved_proc": "حط عيش ولبن في أيمه الطلبات",
+        "scope_status": "in_scope_candidate"
+      },
+      {
+        "id": "int_dev_046",
+        "scope": "in_scope",
+        "text": "el dollar bekamm masry el naharda?",
+        "legacy_intent": "play_radio",
+        "improved_intent": "general_quirky",
+        "legacy_proc": "ال dollar bekamm مصري النهاردة ?",
+        "improved_proc": "ال dollar بكم مصري النهاردة ?",
+        "scope_status": "non_actionable_candidate"
+      },
+      {
+        "id": "int_dev_048",
+        "scope": "in_scope",
+        "text": "olly akher akhbar el kora w match el ahly",
+        "legacy_intent": "news_query",
+        "improved_intent": "news_query",
+        "legacy_proc": "قوللى آخر اخبار الكره ومتش الاهلى",
+        "improved_proc": "قلى آخر اخبار الكره و match الأهلى",
+        "scope_status": "in_scope_candidate"
+      },
+      {
+        "id": "int_dev_053",
+        "scope": "in_scope",
+        "text": "اعملي add ل coffee و sugar في ال shopping list",
+        "legacy_intent": "play_music",
+        "improved_intent": "iot_coffee",
+        "legacy_proc": "اعملي add ل كوفي و sugar في ال shopping list",
+        "improved_proc": "اعملي add ل coffee و sugar في ال shopping list",
+        "scope_status": "in_scope_candidate"
+      },
+      {
+        "id": "int_dev_065",
+        "scope": "in_scope",
+        "text": "eb3at email l ahmed olo el meeting bokra el sa3a 10",
+        "legacy_intent": "email_sendemail",
+        "improved_intent": "email_sendemail",
+        "legacy_proc": "ابعت email l ahmed olo ال meeting بكرة الساعة 10",
+        "improved_proc": "ابعت email لأحمد قله ال meeting بكرة الساعة 10",
+        "scope_status": "in_scope_candidate"
+      },
+      {
+        "id": "int_dev_066",
+        "scope": "in_scope",
+        "text": "check el inbox shwaya shof feeh messages men el HR",
+        "legacy_intent": "social_query",
+        "improved_intent": "email_query",
+        "legacy_proc": "check الانبوك شوية شوف فيه messages men الحير",
+        "improved_proc": "check ال inbox شوية شوف فيه messages men ال HR",
+        "scope_status": "in_scope_candidate"
+      },
+      {
+        "id": "int_dev_067",
+        "scope": "in_scope",
+        "text": "a3ml cancel lel alarm bta3 el sob7",
+        "legacy_intent": "general_quirky",
+        "improved_intent": "general_quirky",
+        "legacy_proc": "أعمل cancel للألارم بتاع الصبح",
+        "improved_proc": "أعمل cancel لل alarm بتاع الصبح",
+        "scope_status": "uncertain"
+      },
+      {
+        "id": "int_dev_068",
+        "scope": "in_scope",
+        "text": "zabot alarm el sa3a 8 before el lecture",
+        "legacy_intent": "play_radio",
+        "improved_intent": "alarm_set",
+        "legacy_proc": "zabot alarm الساعة 8 before اللكتر",
+        "improved_proc": "زبوط alarm الساعة 8 before ال lecture",
+        "scope_status": "uncertain"
+      },
+      {
+        "id": "int_dev_070",
+        "scope": "in_scope",
+        "text": "efta7 el smart lights fel living room please",
+        "legacy_intent": "play_radio",
+        "improved_intent": "iot_hue_lightup",
+        "legacy_proc": "افتح السمارت ليجتس في ال living room please",
+        "improved_proc": "افتح ال smart lights في ال living room please",
+        "scope_status": "ambiguous"
+      },
+      {
+        "id": "int_dev_071",
+        "scope": "in_scope",
+        "text": "a2fel el lights bta3t el office خلاص",
+        "legacy_intent": "calendar_remove",
+        "improved_intent": "iot_hue_lightoff",
+        "legacy_proc": "اقفل الليجتز بتاعت ال office خلاص",
+        "improved_proc": "اقفل ال lights بتاعت ال office خلاص",
+        "scope_status": "ambiguous"
+      },
+      {
+        "id": "int_dev_072",
+        "scope": "in_scope",
+        "text": "e3mel dim lel lights shwaya 3ashan el movie",
+        "legacy_intent": "play_podcasts",
+        "improved_intent": "play_podcasts",
+        "legacy_proc": "أعمل ديم لليجتش شوية عشان ال movie",
+        "improved_proc": "أعمل dim لل lights شوية عشان ال movie",
+        "scope_status": "ambiguous"
+      },
+      {
+        "id": "int_dev_073",
+        "scope": "in_scope",
+        "text": "etlob Uber men el Maadi l Nasr City",
+        "legacy_intent": "transport_taxi",
+        "improved_intent": "transport_taxi",
+        "legacy_proc": "etlob Uber men المادي l Nasr City",
+        "improved_proc": "اطلب Uber men المادي ل Nasr City",
+        "scope_status": "in_scope_candidate"
+      },
+      {
+        "id": "int_dev_074",
+        "scope": "in_scope",
+        "text": "el weather forecast bokra feh rain wala sunny?",
+        "legacy_intent": "calendar_query",
+        "improved_intent": "calendar_query",
+        "legacy_proc": "ال weather forecast بكرة فيه rain ولا سنى ?",
+        "improved_proc": "ال weather forecast بكرة فيه rain ولا sunny ?",
+        "scope_status": "uncertain"
+      },
+      {
+        "id": "int_dev_076",
+        "scope": "in_scope",
+        "text": "deef milk w coffee lel shopping list bta3ty",
+        "legacy_intent": "play_music",
+        "improved_intent": "iot_coffee",
+        "legacy_proc": "ديف ميلك و كوفي لل shopping list بتعتى",
+        "improved_proc": "ديف milk و coffee لل shopping list بتعتى",
+        "scope_status": "in_scope_candidate"
+      },
+      {
+        "id": "int_dev_077",
+        "scope": "in_scope",
+        "text": "emsa7 el meeting men el calendar bta3y",
+        "legacy_intent": "general_quirky",
+        "improved_intent": "play_music",
+        "legacy_proc": "امصاح ال meeting men الكالندر بتاعي",
+        "improved_proc": "امصاح ال meeting men ال calendar بتاعي",
+        "scope_status": "ambiguous"
+      },
+      {
+        "id": "int_dev_078",
+        "scope": "in_scope",
+        "text": "eh el events elly mawgoda el weekend da?",
+        "legacy_intent": "calendar_query",
+        "improved_intent": "lists_query",
+        "legacy_proc": "إيه ال events اللي موجودة الويكند دة ?",
+        "improved_proc": "إيه ال events اللي موجودة ال weekend ده ?",
+        "scope_status": "in_scope_candidate"
+      },
+      {
+        "id": "int_dev_079",
+        "scope": "in_scope",
+        "text": "wareeny el traffic 3al bridge delwa2ty",
+        "legacy_intent": "email_query",
+        "improved_intent": "news_query",
+        "legacy_proc": "ورينى الترفيك ع البريدج دلوقتي",
+        "improved_proc": "وريني ال traffic على ال bridge دلوقتي",
+        "scope_status": "ambiguous"
+      },
+      {
+        "id": "int_dev_080",
+        "scope": "in_scope",
+        "text": "7awel 500 dollar l Egyptian pound",
+        "legacy_intent": "play_radio",
+        "improved_intent": "play_radio",
+        "legacy_proc": "حول 500 dollar l Egyptian pound",
+        "improved_proc": "حول 500 dollar ل Egyptian pound",
+        "scope_status": "uncertain"
+      },
+      {
+        "id": "int_dev_086",
+        "scope": "in_scope",
+        "text": "matb3atsh el email la shil el appointment men el calendar",
+        "legacy_intent": "email_sendemail",
+        "improved_intent": "email_sendemail",
+        "legacy_proc": "متبعتش ال email لا شيل ال appointment men الكالندر",
+        "improved_proc": "متبعتش ال email لا شيل ال appointment men ال calendar",
+        "scope_status": "uncertain"
+      },
+      {
+        "id": "int_dev_093",
+        "scope": "negated_non_action",
+        "text": "ana zakart tool el youm w msh 3ayez ashtery akl delivery",
+        "legacy_intent": "general_quirky",
+        "improved_intent": "general_quirky",
+        "legacy_proc": "أنا zakart tool اليوم ومش عايز اشترى اكل delivery",
+        "improved_proc": "أنا زكرت طول اليوم ومش عايز اشترى اكل delivery",
+        "scope_status": "non_actionable_candidate"
+      },
+      {
+        "id": "int_dev_103",
+        "scope": "ambiguous",
+        "text": "el alarm",
+        "legacy_intent": "transport_taxi",
+        "improved_intent": "play_radio",
+        "legacy_proc": "الألارم",
+        "improved_proc": "ال alarm",
+        "scope_status": "uncertain"
+      },
+      {
+        "id": "int_dev_104",
+        "scope": "ambiguous",
+        "text": "coffee please",
+        "legacy_intent": "iot_coffee",
+        "improved_intent": "iot_coffee",
+        "legacy_proc": "كوفي please",
+        "improved_proc": "coffee please",
+        "scope_status": "possible_out_of_scope"
+      },
+      {
+        "id": "int_dev_115",
+        "scope": "multi_intent",
+        "text": "sa7eeny el sa3a 6 w wareeny el gaw bokra",
+        "legacy_intent": "alarm_set",
+        "improved_intent": "alarm_set",
+        "legacy_proc": "صحينى الساعة 6 ووريني الجو بكرة",
+        "improved_proc": "صحيني الساعة 6 ووريني الجو بكرة",
+        "scope_status": "possible_multi_intent"
+      },
+      {
+        "id": "int_dev_116",
+        "scope": "multi_intent",
+        "text": "shaghal spotify w e3mel dim lel lights",
+        "legacy_intent": "play_music",
+        "improved_intent": "iot_wemo_on",
+        "legacy_proc": "شغال spotify واعمل ديم لليجتس",
+        "improved_proc": "شغال spotify واعمل dim لل lights",
+        "scope_status": "possible_multi_intent"
+      },
+      {
+        "id": "int_dev_117",
+        "scope": "multi_intent",
+        "text": "eb3at email l sara w deef meeting el khamees fel calendar",
+        "legacy_intent": "email_sendemail",
+        "improved_intent": "email_sendemail",
+        "legacy_proc": "ابعت email l sara وضيف meeting الخميس في الكالندر",
+        "improved_proc": "ابعت email لصرة وضيف meeting الخميس في ال calendar",
+        "scope_status": "possible_multi_intent"
+      },
+      {
+        "id": "int_dev_118",
+        "scope": "multi_intent",
+        "text": "otlobly pizza w e7gezly uber men el shareka",
+        "legacy_intent": "transport_taxi",
+        "improved_intent": "takeaway_order",
+        "legacy_proc": "otlobly pizza واحجزلى uber من الشاركة",
+        "improved_proc": "اطلبلى pizza واحجزلى uber men الشاركة",
+        "scope_status": "possible_multi_intent"
+      },
+      {
+        "id": "int_dev_124",
+        "scope": "out_of_domain",
+        "text": "اكتبلي كود Python يحل مشكلة KeyError في Pandas",
+        "legacy_intent": "social_post",
+        "improved_intent": "social_post",
+        "legacy_proc": "اكتبلي كود Python يحل مشكلة كيرر في Pandas",
+        "improved_proc": "اكتبلي كود Python يحل مشكلة KeyError في Pandas",
+        "scope_status": "possible_out_of_scope"
+      },
+      {
+        "id": "int_dev_126",
+        "scope": "out_of_domain",
+        "text": "3ayez a3ml check out lel credit card billing statement fel bank",
+        "legacy_intent": "social_post",
+        "improved_intent": "social_post",
+        "legacy_proc": "عايز أعمل check out لل credit card billing statement في البنك",
+        "improved_proc": "عايز أعمل check out لل credit card billing statement في ال bank",
+        "scope_status": "possible_out_of_scope"
+      },
+      {
+        "id": "int_dev_127",
+        "scope": "out_of_domain",
+        "text": "eb3atly PDF el 3a2d bta3 el shaqqa 3al WhatsApp law sama7t",
+        "legacy_intent": "email_sendemail",
+        "improved_intent": "email_sendemail",
+        "legacy_proc": "ابعتلى PDF العقد بتاع الشقه على WhatsApp لو صمحت",
+        "improved_proc": "ابعتلي PDF العقد بتاع الشقه على ال WhatsApp لو صمحت",
+        "scope_status": "possible_out_of_scope"
+      },
+      {
+        "id": "int_dev_133",
+        "scope": "non_actionable_chat",
+        "text": "ezayak ya sa7by 3amel eh el naharda?",
+        "legacy_intent": "general_quirky",
+        "improved_intent": "general_quirky",
+        "legacy_proc": "ازيك يا صحبى عامل إيه النهاردة ?",
+        "improved_proc": "ازيك يا صاحبي عامل إيه النهاردة ?",
+        "scope_status": "non_actionable_candidate"
+      },
+      {
+        "id": "int_dev_134",
+        "scope": "non_actionable_chat",
+        "text": "ana mabsoot awy eny khalast el project badry",
+        "legacy_intent": "general_quirky",
+        "improved_intent": "general_quirky",
+        "legacy_proc": "أنا مبسوط أوي انى خلاصت ال project badry",
+        "improved_proc": "أنا مبسوط أوي انى خلاصت ال project بدرى",
+        "scope_status": "non_actionable_candidate"
+      }
+    ]
+  }
+}

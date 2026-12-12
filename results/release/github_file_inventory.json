@@ -1,0 +1,635 @@
+{
+  "tracked_total_files": 358,
+  "tracked_total_bytes": 10564853,
+  "tracked_total_mb": 10.075,
+  "excluded_total_bytes": 41146620052,
+  "excluded_total_gb": 38.321,
+  "tracked_by_directory": {
+    "(root)": {
+      "files": 4,
+      "bytes": 23293,
+      "mb": 0.022
+    },
+    "backend": {
+      "files": 26,
+      "bytes": 75538,
+      "mb": 0.072
+    },
+    "checkpoints": {
+      "files": 1,
+      "bytes": 2,
+      "mb": 0.0
+    },
+    "configs": {
+      "files": 13,
+      "bytes": 42219,
+      "mb": 0.04
+    },
+    "data": {
+      "files": 4,
+      "bytes": 8,
+      "mb": 0.0
+    },
+    "docs": {
+      "files": 70,
+      "bytes": 473336,
+      "mb": 0.451
+    },
+    "frontend": {
+      "files": 44,
+      "bytes": 547627,
+      "mb": 0.522
+    },
+    "models": {
+      "files": 1,
+      "bytes": 2,
+      "mb": 0.0
+    },
+    "notebooks": {
+      "files": 11,
+      "bytes": 2238772,
+      "mb": 2.135
+    },
+    "reports": {
+      "files": 35,
+      "bytes": 4088970,
+      "mb": 3.9
+    },
+    "results": {
+      "files": 60,
+      "bytes": 2020460,
+      "mb": 1.927
+    },
+    "scripts": {
+      "files": 49,
+      "bytes": 656942,
+      "mb": 0.627
+    },
+    "src": {
+      "files": 31,
+      "bytes": 304206,
+      "mb": 0.29
+    },
+    "tests": {
+      "files": 9,
+      "bytes": 93478,
+      "mb": 0.089
+    }
+  },
+  "excluded_by_directory": {
+    "(root)": {
+      "files": 2,
+      "bytes": 1112856345,
+      "mb": 1061.3,
+      "matched_rules": [
+        "*.zip",
+        "/masrinlp-*.ipynb"
+      ]
+    },
+    ".cache": {
+      "files": 2909,
+      "bytes": 2951278876,
+      "mb": 2814.56,
+      "matched_rules": [
+        ".cache/"
+      ]
+    },
+    ".pytest_cache": {
+      "files": 5,
+      "bytes": 6619,
+      "mb": 0.01,
+      "matched_rules": [
+        ".pytest_cache/"
+      ]
+    },
+    ".tmp": {
+      "files": 3666,
+      "bytes": 250057527,
+      "mb": 238.47,
+      "matched_rules": [
+        "*.tmp"
+      ]
+    },
+    ".venv": {
+      "files": 39520,
+      "bytes": 5374063468,
+      "mb": 5125.11,
+      "matched_rules": [
+        ".venv/"
+      ]
+    },
+    "backend": {
+      "files": 24,
+      "bytes": 103092,
+      "mb": 0.1,
+      "matched_rules": [
+        "__pycache__/"
+      ]
+    },
+    "checkpoints": {
+      "files": 128,
+      "bytes": 26004890955,
+      "mb": 24800.2,
+      "matched_rules": [
+        "*.pt",
+        "*.safetensors",
+        "checkpoints/*",
+        "token*.json"
+      ]
+    },
+    "data": {
+      "files": 47,
+      "bytes": 53345855,
+      "mb": 50.87,
+      "matched_rules": [
+        "*.csv",
+        "*.parquet",
+        "data/custom/*",
+        "data/processed/*",
+        "data/raw/*",
+        "data/splits/*"
+      ]
+    },
+    "frontend": {
+      "files": 15981,
+      "bytes": 169660332,
+      "mb": 161.8,
+      "matched_rules": [
+        "frontend/dist/",
+        "frontend/node_modules/"
+      ]
+    },
+    "logs": {
+      "files": 7,
+      "bytes": 657305,
+      "mb": 0.63,
+      "matched_rules": [
+        "*.log",
+        "logs/"
+      ]
+    },
+    "models": {
+      "files": 100,
+      "bytes": 5211995783,
+      "mb": 4970.55,
+      "matched_rules": [
+        "*.joblib",
+        "*.pt",
+        "*.safetensors",
+        "*.zip",
+        "models/*",
+        "token*.json"
+      ]
+    },
+    "results": {
+      "files": 28,
+      "bytes": 16660297,
+      "mb": 15.89,
+      "matched_rules": [
+        "*.csv",
+        "token*.json"
+      ]
+    },
+    "scripts": {
+      "files": 7,
+      "bytes": 172521,
+      "mb": 0.16,
+      "matched_rules": [
+        "__pycache__/"
+      ]
+    },
+    "src": {
+      "files": 31,
+      "bytes": 401640,
+      "mb": 0.38,
+      "matched_rules": [
+        "__pycache__/"
+      ]
+    },
+    "tests": {
+      "files": 9,
+      "bytes": 469437,
+      "mb": 0.45,
+      "matched_rules": [
+        "__pycache__/"
+      ]
+    }
+  },
+  "large_tracked_ge_1mb": [],
+  "data_custom_files": [
+    {
+      "name": ".gitkeep",
+      "bytes": 2
+    },
+    {
+      "name": "phase03_dev_benchmark.json",
+      "bytes": 73695
+    },
+    {
+      "name": "phase04a_sentiment_dev_benchmark.json",
+      "bytes": 30983
+    },
+    {
+      "name": "phase04a_sentiment_dev_benchmark.manifest.json",
+      "bytes": 301
+    },
+    {
+      "name": "phase05_intent_dev_benchmark.json",
+      "bytes": 70159
+    },
+    {
+      "name": "phase05_intent_dev_benchmark.manifest.json",
+      "bytes": 568
+    },
+    {
+      "name": "phase06_eval_benchmark.json",
+      "bytes": 39284
+    },
+    {
+      "name": "phase06_eval_benchmark.manifest.json",
+      "bytes": 467
+    },
+    {
+      "name": "phase08b_franco_intent_probes.json",
+      "bytes": 5968
+    },
+    {
+      "name": "phase08b_sentiment_dev_probes.json",
+      "bytes": 5164
+    },
+    {
+      "name": "phase09_supplementary_challenge.json",
+      "bytes": 12318
+    },
+    {
+      "name": "phase09_supplementary_challenge.manifest.json",
+      "bytes": 222
+    }
+  ],
+  "hf_cached_readmes_head": [
+    {
+      "path": ".cache\\huggingface\\hub\\datasets--AmazonScience--massive\\snapshots\\ff6bd8e4b27c3543e4f8fe2108f32bb95a6f8740\\README.md",
+      "head": "---\nannotations_creators:\n- expert-generated\nlanguage_creators:\n- found\nlicense:\n- cc-by-4.0\nmultilinguality:\n- af-ZA\n- am-ET\n- ar-SA\n- az-AZ\n- bn-BD\n- ca-ES\n- cy-GB\n- da-DK\n- de-DE\n- el-GR\n- en-US\n- es-ES\n- fa-IR\n- fi-FI\n- fr-FR\n- he-IL\n- hi-IN\n- hu-HU\n- hy-AM\n- id-ID\n- is-IS\n- it-IT\n- ja-JP\n- jv-ID\n- ka-GE\n- km-KH\n- kn-IN\n- ko-KR\n- lv-LV\n- ml-IN\n- mn-MN\n- ms-MY\n- my-MM\n- nb-NO\n- nl-NL\n- pl-PL\n- pt-PT\n- ro-RO\n- ru-RU\n- sl-SL\n- sq-AL\n- sv-SE\n- sw-KE\n- ta-IN\n- te-IN\n- th-TH\n- tl-PH\n- tr-TR\n- ur-PK\n- vi-VN\n- zh-CN\n- zh-TW\nsize_categories:\n- 100K<n<1M\nsource_datasets:\n- original\ntask_categories:\n- text-classification\ntask_ids:\n- intent-classification\n- multi-class-classification\npaperswithcode_"
+    }
+  ],
+  "tracked_files_list": [
+    ".gitignore",
+    "README.md",
+    "requirements-lock.txt",
+    "requirements.txt",
+    "backend/.env.example",
+    "backend/__init__.py",
+    "backend/requirements.txt",
+    "backend/app/__init__.py",
+    "backend/app/config.py",
+    "backend/app/dependencies.py",
+    "backend/app/main.py",
+    "backend/app/progress.py",
+    "backend/app/exceptions/__init__.py",
+    "backend/app/exceptions/handlers.py",
+    "backend/app/middleware/__init__.py",
+    "backend/app/middleware/observability.py",
+    "backend/app/routes/__init__.py",
+    "backend/app/routes/analysis.py",
+    "backend/app/routes/health.py",
+    "backend/app/routes/intent.py",
+    "backend/app/routes/language.py",
+    "backend/app/routes/models.py",
+    "backend/app/routes/normalization.py",
+    "backend/app/routes/sentiment.py",
+    "backend/app/routes/transliteration.py",
+    "backend/app/schemas/__init__.py",
+    "backend/app/schemas/requests.py",
+    "backend/app/schemas/responses.py",
+    "backend/app/services/__init__.py",
+    "backend/app/services/inference_service.py",
+    "checkpoints/.gitkeep",
+    "configs/byt5_inference.json",
+    "configs/code_switching.json",
+    "configs/code_switching_v2.json",
+    "configs/engine.json",
+    "configs/intent.json",
+    "configs/language_detection.json",
+    "configs/language_detection_v2.json",
+    "configs/normalization.json",
+    "configs/normalization_v2.json",
+    "configs/pipeline.json",
+    "configs/pipeline_v2.json",
+    "configs/sentiment.json",
+    "configs/sentiment_transformer.json",
+    "data/custom/.gitkeep",
+    "data/processed/.gitkeep",
+    "data/raw/.gitkeep",
+    "data/splits/.gitkeep",
+    "docs/API_REFERENCE.md",
+    "docs/ARTIFACT_TRANSFER_MANIFEST.md",
+    "docs/BACKEND_ARCHITECTURE.md",
+    "docs/BACKEND_PERFORMANCE_REPORT.md",
+    "docs/DATASET_DOCUMENTATION.md",
+    "docs/DEMO_GUIDE.md",
+    "docs/DEVELOPMENT_ROADMAP.md",
+    "docs/FINAL_ENGINE_EVALUATION.md",
+    "docs/FINAL_ERROR_ANALYSIS.md",
+    "docs/FINAL_EVALUATION_PROTOCOL.md",
+    "docs/FINAL_INTENT_EVALUATION.md",
+    "docs/FINAL_MODEL_EVALUATION_REPORT.md",
+    "docs/FINAL_PROJECT_AUDIT.md",
+    "docs/FINAL_SENTIMENT_EVALUATION.md",
+    "docs/FINAL_TRANSLITERATION_EVALUATION.md",
+    "docs/FINAL_UI_REFINEMENT_REPORT.md",
+    "docs/FRANCO_INTENT_ERROR_PROPAGATION_REPORT.md",
+    "docs/FRONTEND_ARCHITECTURE.md",
+    "docs/FRONTEND_DESIGN_SYSTEM.md",
+    "docs/FRONTEND_INTEGRATION_CONTRACT.md",
+    "docs/FRONTEND_TESTING_REPORT.md",
+    "docs/FRONTEND_USER_GUIDE.md",
+    "docs/FULL_STACK_LAUNCH_GUIDE.md",
+    "docs/GITHUB_RELEASE_PLAN.md",
+    "docs/HARDWARE_AUDIT.md",
+    "docs/INSTALLATION_GUIDE.md",
+    "docs/INTENT_DATASET_REPORT.md",
+    "docs/INTENT_FAILURE_ANALYSIS.md",
+    "docs/INTENT_MODEL_COMPARISON.md",
+    "docs/INTENT_TRANSFORMER_TRAINING.md",
+    "docs/KNOWN_LIMITATIONS.md",
+    "docs/LANGUAGE_PROCESSING_PIPELINE.md",
+    "docs/LICENSE_AND_ATTRIBUTION_AUDIT.md",
+    "docs/MODEL_ARTIFACT_MANIFEST.md",
+    "docs/MODEL_CARD.md",
+    "docs/PHASE_03_FAILURE_ANALYSIS.md",
+    "docs/PHASE_03_IMPLEMENTATION_REPORT.md",
+    "docs/PHASE_04A_IMPLEMENTATION_REPORT.md",
+    "docs/PHASE_04B_IMPLEMENTATION_REPORT.md",
+    "docs/PHASE_05_IMPLEMENTATION_REPORT.md",
+    "docs/PHASE_05_PROGRESS.md",
+    "docs/PHASE_06_FAILURE_ANALYSIS.md",
+    "docs/PHASE_06_IMPLEMENTATION_REPORT.md",
+    "docs/PHASE_06_PROGRESS.md",
+    "docs/PHASE_06_RELIABILITY_REPORT.md",
+    "docs/PHASE_07_IMPLEMENTATION_REPORT.md",
+    "docs/PHASE_07_PROGRESS.md",
+    "docs/PHASE_08B_FAILURE_ANALYSIS.md",
+    "docs/PHASE_08B_IMPLEMENTATION_REPORT.md",
+    "docs/PHASE_08B_PROGRESS.md",
+    "docs/PHASE_08_IMPLEMENTATION_REPORT.md",
+    "docs/PHASE_08_PROGRESS.md",
+    "docs/PHASE_09_IMPLEMENTATION_REPORT.md",
+    "docs/PHASE_09_PROGRESS.md",
+    "docs/PHASE_10B_PROGRESS.md",
+    "docs/PHASE_10_IMPLEMENTATION_REPORT.md",
+    "docs/PHASE_10_PROGRESS.md",
+    "docs/PROJECT_ARCHITECTURE.md",
+    "docs/PROJECT_HANDOFF.md",
+    "docs/REPRODUCIBILITY_GUIDE.md",
+    "docs/SENTIMENT_DATASET_REPORT.md",
+    "docs/SENTIMENT_FAILURE_ANALYSIS.md",
+    "docs/SENTIMENT_MODEL_COMPARISON.md",
+    "docs/SENTIMENT_RELIABILITY_REPORT.md",
+    "docs/TRANSFORMER_SENTIMENT_EVALUATION.md",
+    "docs/TRANSFORMER_SENTIMENT_FAILURE_ANALYSIS.md",
+    "docs/TRANSFORMER_SENTIMENT_TRAINING.md",
+    "docs/UNIFIED_ENGINE_API_SCHEMA.md",
+    "docs/UNIFIED_ENGINE_ARCHITECTURE.md",
+    "docs/openapi_v1.json",
+    "frontend/.env.example",
+    "frontend/eslint.config.js",
+    "frontend/index.html",
+    "frontend/package-lock.json",
+    "frontend/package.json",
+    "frontend/postcss.config.js",
+    "frontend/tailwind.config.js",
+    "frontend/tsconfig.json",
+    "frontend/vite.config.ts",
+    "frontend/public/favicon.svg",
+    "frontend/src/App.tsx",
+    "frontend/src/main.tsx",
+    "frontend/src/vite-env.d.ts",
+    "frontend/src/api/client.ts",
+    "frontend/src/components/BrandLogo.tsx",
+    "frontend/src/components/CopyButton.tsx",
+    "frontend/src/components/IndependentEvaluationSection.tsx",
+    "frontend/src/components/IntentCard.tsx",
+    "frontend/src/components/SentimentCard.tsx",
+    "frontend/src/components/TechnicalDetailsCard.tsx",
+    "frontend/src/components/TextComposer.tsx",
+    "frontend/src/components/TokenHighlighter.tsx",
+    "frontend/src/contexts/AppContext.tsx",
+    "frontend/src/data/examples.ts",
+    "frontend/src/data/finalEvaluationData.json",
+    "frontend/src/data/researchMetrics.ts",
+    "frontend/src/hooks/useInferenceRequest.ts",
+    "frontend/src/i18n/translations.ts",
+    "frontend/src/layouts/AppLayout.tsx",
+    "frontend/src/pages/FrancoPage.tsx",
+    "frontend/src/pages/IntentPage.tsx",
+    "frontend/src/pages/LaboratoryPage.tsx",
+    "frontend/src/pages/OverviewPage.tsx",
+    "frontend/src/pages/SentimentPage.tsx",
+    "frontend/src/pages/SettingsPage.tsx",
+    "frontend/src/pages/TextProcessingPage.tsx",
+    "frontend/src/pages/WorkspacePage.tsx",
+    "frontend/src/styles/index.css",
+    "frontend/src/test/components.test.tsx",
+    "frontend/src/test/setup.ts",
+    "frontend/src/test/unicode.test.ts",
+    "frontend/src/types/masrinlp.ts",
+    "frontend/src/utils/cn.ts",
+    "frontend/src/utils/unicode.ts",
+    "models/.gitkeep",
+    "notebooks/colab/MasriNLP_01_Dataset_Engineering.ipynb",
+    "notebooks/colab/MasriNLP_02_Baseline_Models.ipynb",
+    "notebooks/colab/MasriNLP_03_Seq2Seq_LSTM.ipynb",
+    "notebooks/colab/MasriNLP_04_ByT5_LoRA.ipynb",
+    "notebooks/colab/MasriNLP_05_Short_Text_Engineering.ipynb",
+    "notebooks/colab/MasriNLP_06_ByT5_Short_Overfit_Test.ipynb",
+    "notebooks/colab/MasriNLP_07_ByT5_Gradient_Diagnostic.ipynb",
+    "notebooks/colab/MasriNLP_08_ByT5_Short_Pilot (1).ipynb",
+    "notebooks/colab/MasriNLP_09_ByT5_Expanded_Training(2).ipynb",
+    "notebooks/colab/MasriNLP_10A_Colab_Resume_Transfer.ipynb",
+    "notebooks/kaggle/masrinlp-10b-kaggle-resume-extracted.ipynb",
+    "reports/frontend/screenshots/01_overview_en_light_1440.png",
+    "reports/frontend/screenshots/02_overview_ar_dark_1440.png",
+    "reports/frontend/screenshots/03_workspace_franco_result_en_light_1440.png",
+    "reports/frontend/screenshots/04_workspace_mixed_uncertain_en_light_1440.png",
+    "reports/frontend/screenshots/05_workspace_oos_ar_dark_1440.png",
+    "reports/frontend/screenshots/06_franco_converter_en_light_1440.png",
+    "reports/frontend/screenshots/07_text_processing_norm_en_light_1440.png",
+    "reports/frontend/screenshots/08_sentiment_compare_en_light_1440.png",
+    "reports/frontend/screenshots/09_intent_catalog_en_light_1440.png",
+    "reports/frontend/screenshots/10_laboratory_en_dark_1440.png",
+    "reports/frontend/screenshots/11_settings_en_light_1440.png",
+    "reports/frontend/screenshots/12_mobile_overview_360.png",
+    "reports/frontend/screenshots/13_mobile_workspace_390.png",
+    "reports/intent/class_imbalance_and_duplicates.png",
+    "reports/intent/classical_intent_comparison.png",
+    "reports/intent/classical_vs_arabert_intent.png",
+    "reports/intent/egyptian_franco_dev_comparison.png",
+    "reports/intent/intent_confusion_matrix_top16.png",
+    "reports/intent/intent_distribution_top_bottom.png",
+    "reports/intent/intent_eda_summary.json",
+    "reports/intent/scenario_distribution_train_val.png",
+    "reports/intent/text_and_token_length_distribution.png",
+    "reports/intent/training_curves_arabert_intent.png",
+    "reports/sentiment/class_distribution_original_vs_cleaned.png",
+    "reports/sentiment/confusion_matrices_validation.png",
+    "reports/sentiment/duplicate_removal_stats.png",
+    "reports/sentiment/eda_summary.json",
+    "reports/sentiment/model_comparison_validation.png",
+    "reports/sentiment/most_frequent_words_by_class.png",
+    "reports/sentiment/split_class_distribution.png",
+    "reports/sentiment/text_length_distributions.png",
+    "reports/sentiment_transformer/classical_vs_transformer_validation.png",
+    "reports/sentiment_transformer/confusion_matrices_classical_vs_arabert.png",
+    "reports/sentiment_transformer/token_length_distribution.png",
+    "reports/sentiment_transformer/training_curves_arabert.png",
+    "results/phase03_pipeline_benchmark.json",
+    "results/backend/http_performance_benchmark.json",
+    "results/backend/live_http_examples.json",
+    "results/backend/openapi_v1.json",
+    "results/backend/phase07_progress.json",
+    "results/byt5_short_expanded_v1/best_metrics.json",
+    "results/byt5_short_expanded_v1/development_curves.png",
+    "results/byt5_short_expanded_v1/local_smoke_test_report.json",
+    "results/byt5_short_expanded_v1/run_config.json",
+    "results/byt5_short_expanded_v1/summary.json",
+    "results/engine/baseline_snapshot.json",
+    "results/engine/before_after_existing_benchmarks.json",
+    "results/engine/performance_and_concurrency_benchmark.json",
+    "results/engine/phase06_fresh_eval_results.json",
+    "results/engine/phase06_progress.json",
+    "results/engine/preprocessing_and_policy_audit.json",
+    "results/final_evaluation/computational_performance.json",
+    "results/final_evaluation/dataset_integrity_audit.json",
+    "results/final_evaluation/evaluation_protocol.json",
+    "results/final_evaluation/final_model_comparison.json",
+    "results/final_evaluation/frozen_artifact_manifest.json",
+    "results/final_evaluation/integrated_engine_evaluation.json",
+    "results/final_evaluation/intent_test_metrics.json",
+    "results/final_evaluation/phase09_progress.json",
+    "results/final_evaluation/sentiment_reliability_metrics.json",
+    "results/final_evaluation/sentiment_test_metrics.json",
+    "results/final_evaluation/transliteration_test_metrics.json",
+    "results/frontend/live_fullstack_e2e.json",
+    "results/frontend/phase08_progress.json",
+    "results/intent/arabert_intent_sqrt_inverse_freq_summary.json",
+    "results/intent/classical_cv_results.json",
+    "results/intent/classical_validation_metrics.json",
+    "results/intent/combined_resource_benchmark.json",
+    "results/intent/franco_and_cs_dev_evaluation.json",
+    "results/intent/gpu_feasibility_report.json",
+    "results/intent/model_comparison.json",
+    "results/intent/phase05_progress.json",
+    "results/intent/pilot_weighting_comparison.json",
+    "results/intent/unknown_intent_calibration.json",
+    "results/refinement/after_live_http_comparison.json",
+    "results/refinement/before_live_http_baseline.json",
+    "results/refinement/browser_qa_report.json",
+    "results/refinement/franco_intent_propagation_analysis.json",
+    "results/refinement/phase08b_artifact_manifest.json",
+    "results/refinement/phase08b_progress.json",
+    "results/refinement/sentiment_reliability_analysis.json",
+    "results/release/github_file_inventory.json",
+    "results/release/historical_phase09_mcnemar_before_fix.json",
+    "results/release/model_artifacts_checksums.json",
+    "results/release/phase10_progress.json",
+    "results/release/phase10b_progress.json",
+    "results/sentiment/cv_experiments.json",
+    "results/sentiment/franco_and_cs_dev_evaluation.json",
+    "results/sentiment/model_comparison.json",
+    "results/sentiment_transformer/exp_a_standard_ce_summary.json",
+    "results/sentiment_transformer/exp_b_weighted_ce_summary.json",
+    "results/sentiment_transformer/franco_and_cs_dev_evaluation.json",
+    "results/sentiment_transformer/gpu_feasibility_report.json",
+    "results/sentiment_transformer/model_comparison.json",
+    "results/sentiment_transformer/pilot_weighting_comparison.json",
+    "scripts/acquire_massive_intent.py",
+    "scripts/activate_env.ps1",
+    "scripts/analyze_arabert_tokenization.py",
+    "scripts/audit_phase06_prerequisites.py",
+    "scripts/audit_phase09_dataset_integrity.py",
+    "scripts/audit_phase10_release.py",
+    "scripts/benchmark_backend.py",
+    "scripts/build_phase09_summary_and_frontend_data.py",
+    "scripts/check_backend.ps1",
+    "scripts/check_frontend.ps1",
+    "scripts/demo_engine.py",
+    "scripts/demo_intent.py",
+    "scripts/demo_masrinlp.py",
+    "scripts/demo_sentiment.py",
+    "scripts/eda_astd_sentiment.py",
+    "scripts/eda_massive_intent.py",
+    "scripts/eval_phase09_engine_and_perf.py",
+    "scripts/eval_phase09_intent.py",
+    "scripts/eval_phase09_sentiment.py",
+    "scripts/eval_phase09_transliteration.py",
+    "scripts/evaluate_franco_sentiment.py",
+    "scripts/evaluate_intent_benchmark.py",
+    "scripts/evaluate_phase03_benchmark.py",
+    "scripts/evaluate_phase06.py",
+    "scripts/evaluate_transformer_sentiment.py",
+    "scripts/freeze_phase05_dev_benchmark.py",
+    "scripts/freeze_phase06_eval.py",
+    "scripts/freeze_phase09_protocol.py",
+    "scripts/generate_phase08b_manifest.py",
+    "scripts/gpu_feasibility_arabert.py",
+    "scripts/gpu_feasibility_intent.py",
+    "scripts/investigate_phase08b_diagnostics.py",
+    "scripts/prepare_astd_sentiment.py",
+    "scripts/prepare_massive_intent.py",
+    "scripts/probe_phase08b_before.py",
+    "scripts/smoke_test_byt5.py",
+    "scripts/start_backend.ps1",
+    "scripts/start_frontend.ps1",
+    "scripts/start_masrinlp.ps1",
+    "scripts/stop_backend.ps1",
+    "scripts/stop_frontend.ps1",
+    "scripts/stop_masrinlp.ps1",
+    "scripts/train_arabert_intent.py",
+    "scripts/train_arabert_sentiment.py",
+    "scripts/train_intent_classical.py",
+    "scripts/train_sentiment_models.py",
+    "scripts/verify_browser_cdp.mjs",
+    "scripts/verify_fullstack_e2e.py",
+    "scripts/verify_phase08b_after.py",
+    "src/__init__.py",
+    "src/code_switching/__init__.py",
+    "src/code_switching/handler.py",
+    "src/engine/__init__.py",
+    "src/engine/engine.py",
+    "src/engine/model_registry.py",
+    "src/engine/progress.py",
+    "src/engine/resource_manager.py",
+    "src/engine/schemas.py",
+    "src/intent/__init__.py",
+    "src/intent/intent_classifier.py",
+    "src/intent/preprocessing.py",
+    "src/intent/progress.py",
+    "src/intent/scope_evaluator.py",
+    "src/intent/taxonomy.py",
+    "src/intent/transformer_classifier.py",
+    "src/intent/transformer_trainer.py",
+    "src/language_detection/__init__.py",
+    "src/language_detection/detector.py",
+    "src/normalization/__init__.py",
+    "src/normalization/normalizer.py",
+    "src/pipeline/__init__.py",
+    "src/pipeline/processor.py",
+    "src/sentiment/__init__.py",
+    "src/sentiment/arabert_preprocessing.py",
+    "src/sentiment/preprocessing.py",
+    "src/sentiment/sentiment_classifier.py",
+    "src/sentiment/transformer_classifier.py",
+    "src/sentiment/transformer_trainer.py",
+    "src/transliteration/__init__.py",
+    "src/transliteration/byt5_inferencer.py",
+    "tests/test_byt5_inference.py",
+    "tests/test_phase03_pipeline.py",
+    "tests/test_phase04a_sentiment.py",
+    "tests/test_phase04b_transformer_sentiment.py",
+    "tests/test_phase05_intent.py",
+    "tests/test_phase06_engine.py",
+    "tests/test_phase07_backend.py",
+    "tests/test_phase08b_refinement.py",
+    "tests/test_phase10_release.py"
+  ]
+}

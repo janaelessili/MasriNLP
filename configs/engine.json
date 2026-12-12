@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "default_pipeline_profile": "improved",
+  "legacy_pipeline_config": "configs/pipeline.json",
+  "improved_pipeline_config": "configs/pipeline_v2.json",
+  "default_sentiment_backend": "auto",
+  "default_intent_backend": "auto",
+  "default_device": "auto",
+  "max_input_chars": 2000,
+  "max_concurrent_requests": 4,
+  "min_cuda_free_mib": 700.0,
+  "lazy_load_models": true,
+  "allow_silent_transformer_downgrade": false,
+  "allow_auto_download": false,
+  "execute_external_actions": false,
+  "include_raw_transliteration_by_default": false
+}

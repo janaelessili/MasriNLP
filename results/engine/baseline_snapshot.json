@@ -1,0 +1,30 @@
+{
+  "phase_06_baseline": true,
+  "regression_suite_baseline": "44 / 44 passed",
+  "locked_test_splits_untouched": {
+    "transliteration_test_local_files": [],
+    "sentiment_test_csv_sha256": "bdc075227d2d1667b0d805b11b3a5fe622c3a0c43c99db378f56f355d1c4b01b",
+    "intent_test_parquet_sha256": "fabc7afec26a29ec31c2deb016d47f9a4e38c33fa63c4b92b9f069e2b9f1054c"
+  },
+  "artifact_sha256": {
+    "models/byt5_short_expanded_v1/model.safetensors": "46321bdf7d7349ce5d6a9ad8735f7a2974058a9e451bc57169b99f989b58868a",
+    "models/sentiment/arabert_twitter/model.safetensors": "2342589a7c69743572e6cf2ff8e27492c92add9bbc9bc801f95f7d1165f19ea9",
+    "models/sentiment/selected/pipeline.joblib": "1990c659bb585a2ecd5670ed7ec03519dd7de27f9eb62231f7409486ead2ecaf",
+    "models/sentiment/logistic_regression/pipeline.joblib": "1990c659bb585a2ecd5670ed7ec03519dd7de27f9eb62231f7409486ead2ecaf",
+    "models/sentiment/linear_svm/pipeline.joblib": "5aa4a2b1270947a5fd2f142ca6906b0f9eff5def6a2f5212d6a66213c8cef524",
+    "models/sentiment/naive_bayes/pipeline.joblib": "323a74282837b2b3d6925a52269421fce0b1aa5a8f49794b747c0e8bc23ba5fd",
+    "models/sentiment/majority_baseline/pipeline.joblib": "796d0e262982b12d5238de8a38c118d314ef17c0c2b125ac504fa3329427f149",
+    "models/intent/arabert_intent/model.safetensors": "63c54da2415b4a8bcf6c6f1c18c0a27ba5a5cca816898949dbc19c605ec74356",
+    "models/intent/selected_classical/pipeline.joblib": "9b642baa7f464df8a917df1ea95a3190c44d2a00afd3497cfeeac718a67ea641",
+    "models/intent/logistic_regression/pipeline.joblib": "9b642baa7f464df8a917df1ea95a3190c44d2a00afd3497cfeeac718a67ea641",
+    "models/intent/linear_svm/pipeline.joblib": "b9193f4bec24f63590fe1f04114f6e90dd50dfd781d17b6cc1ecb2962e116684",
+    "models/intent/naive_bayes/pipeline.joblib": "4b75077bb8267210c0f3d65179a5962885602f1523dfa2db4346f639fcdb12e3",
+    "models/intent/majority_baseline/pipeline.joblib": "8889848a85d7c9c358570a850407de8ce553356b406fb0da6c93f8f2e9b8a9be",
+    "models/pretrained/arabertv02_twitter/model.safetensors": "17ef69f6e9186c214208a1f4187e1d10e6fa097b40bb33adb0bf85315cd7ee15",
+    "data/custom/phase03_dev_benchmark.json": "5267c2829e50f9e237bd6ced0c1cd29556f81eb3c797d6e973c3a275579e004d",
+    "data/custom/phase04a_sentiment_dev_benchmark.json": "e70bde5910e1d7a238e7df311ae8ccf2481477e66288917ac7f3fa79888e04d1",
+    "data/custom/phase05_intent_dev_benchmark.json": "14466cacf9bf62328746c92b5ac46764574a4671cce4e49bf3eff1dbff07b227",
+    "data/splits/sentiment/test.csv": "bdc075227d2d1667b0d805b11b3a5fe622c3a0c43c99db378f56f355d1c4b01b",
+    "data/splits/intent/test.parquet": "fabc7afec26a29ec31c2deb016d47f9a4e38c33fa63c4b92b9f069e2b9f1054c"
+  }
+}

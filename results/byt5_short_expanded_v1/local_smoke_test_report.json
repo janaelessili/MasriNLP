@@ -1,0 +1,245 @@
+{
+  "torch_version": "2.5.1+cu121",
+  "torch_cuda_version": "12.1",
+  "cuda_available": true,
+  "exported_validation_check": {
+    "samples": 1692,
+    "cer": 0.09489845094664372,
+    "wer": 0.37133947939262474,
+    "exact_match": 0.09810874704491726,
+    "eos_count": 1691,
+    "eos_rate": 0.9994089834515366,
+    "matches_summary_json": true
+  },
+  "runs": {
+    "cpu": {
+      "device": "cpu",
+      "load_time_s": 0.948,
+      "warmup_ms": 764.75,
+      "single_mean_ms": 584.15,
+      "single_min_ms": 401.05,
+      "single_max_ms": 773.47,
+      "batch4_total_ms": 3325.62,
+      "batch4_per_item_ms": 332.56,
+      "batch_matches_single": true,
+      "all_reached_eos": true,
+      "process_memory_before": {
+        "working_set_mib": 398.19,
+        "peak_working_set_mib": 398.19,
+        "private_pagefile_mib": 958.81
+      },
+      "process_memory_after_load": {
+        "working_set_mib": 460.51,
+        "peak_working_set_mib": 460.51,
+        "private_pagefile_mib": 2190.9
+      },
+      "process_memory_after_run": {
+        "working_set_mib": 1658.47,
+        "peak_working_set_mib": 1659.56,
+        "private_pagefile_mib": 2406.09
+      },
+      "gpu_memory": null,
+      "predictions": [
+        {
+          "input": "ana msh fahma 7aga",
+          "prediction": "انا مش فاهمة حاجة",
+          "reached_eos": true,
+          "latency_ms": 623.84,
+          "input_tokens": 60,
+          "generated_tokens": 32
+        },
+        {
+          "input": "ana 3ayza aroo7 el gam3a",
+          "prediction": "انا عايزة اروح الجامعة",
+          "reached_eos": true,
+          "latency_ms": 773.47,
+          "input_tokens": 66,
+          "generated_tokens": 42
+        },
+        {
+          "input": "enta 3amel eh",
+          "prediction": "انت عامل ايه",
+          "reached_eos": true,
+          "latency_ms": 461.88,
+          "input_tokens": 55,
+          "generated_tokens": 23
+        },
+        {
+          "input": "momken tsa3edny",
+          "prediction": "ممكن تساعدنى",
+          "reached_eos": true,
+          "latency_ms": 520.41,
+          "input_tokens": 57,
+          "generated_tokens": 24
+        },
+        {
+          "input": "ana ba7eb masr",
+          "prediction": "انا بحب مصر",
+          "reached_eos": true,
+          "latency_ms": 401.05,
+          "input_tokens": 56,
+          "generated_tokens": 21
+        },
+        {
+          "input": "el app msh sha8al",
+          "prediction": "الاب مش شغال",
+          "reached_eos": true,
+          "latency_ms": 447.67,
+          "input_tokens": 59,
+          "generated_tokens": 23
+        },
+        {
+          "input": "3ayza a3ml cancel",
+          "prediction": "عايزة اعمل كنسل",
+          "reached_eos": true,
+          "latency_ms": 551.08,
+          "input_tokens": 59,
+          "generated_tokens": 29
+        },
+        {
+          "input": "delwa2ty ana kwayesa",
+          "prediction": "دلوقتى انا كويسة",
+          "reached_eos": true,
+          "latency_ms": 629.66,
+          "input_tokens": 62,
+          "generated_tokens": 31
+        },
+        {
+          "input": "el mawdo3 da gamed bgd",
+          "prediction": "الموضوع ده جامد بجد",
+          "reached_eos": true,
+          "latency_ms": 706.88,
+          "input_tokens": 64,
+          "generated_tokens": 36
+        },
+        {
+          "input": "ana mesh 3arfa a3mel eh",
+          "prediction": "انا مش عارفه اعمل ايه",
+          "reached_eos": true,
+          "latency_ms": 725.55,
+          "input_tokens": 65,
+          "generated_tokens": 39
+        }
+      ]
+    },
+    "cuda": {
+      "device": "cuda",
+      "load_time_s": 1.299,
+      "warmup_ms": 1250.34,
+      "single_mean_ms": 163.29,
+      "single_min_ms": 119.5,
+      "single_max_ms": 224.16,
+      "batch4_total_ms": 662.35,
+      "batch4_per_item_ms": 66.23,
+      "batch_matches_single": true,
+      "all_reached_eos": true,
+      "process_memory_before": {
+        "working_set_mib": 1265.51,
+        "peak_working_set_mib": 1659.56,
+        "private_pagefile_mib": 1913.78
+      },
+      "process_memory_after_load": {
+        "working_set_mib": 2505.27,
+        "peak_working_set_mib": 3648.3,
+        "private_pagefile_mib": 5495.4
+      },
+      "process_memory_after_run": {
+        "working_set_mib": 4101.18,
+        "peak_working_set_mib": 4124.95,
+        "private_pagefile_mib": 7797.59
+      },
+      "gpu_memory": {
+        "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "total_vram_mib": 6143.5,
+        "free_vram_after_run_mib": 2993.0,
+        "allocated_after_load_mib": 1148.38,
+        "reserved_after_load_mib": 1258.0,
+        "peak_allocated_inference_mib": 1178.85,
+        "peak_reserved_inference_mib": 1284.0
+      },
+      "predictions": [
+        {
+          "input": "ana msh fahma 7aga",
+          "prediction": "انا مش فاهمة حاجة",
+          "reached_eos": true,
+          "latency_ms": 177.19,
+          "input_tokens": 60,
+          "generated_tokens": 32
+        },
+        {
+          "input": "ana 3ayza aroo7 el gam3a",
+          "prediction": "انا عايزة اروح الجامعة",
+          "reached_eos": true,
+          "latency_ms": 224.16,
+          "input_tokens": 66,
+          "generated_tokens": 42
+        },
+        {
+          "input": "enta 3amel eh",
+          "prediction": "انت عامل ايه",
+          "reached_eos": true,
+          "latency_ms": 125.55,
+          "input_tokens": 55,
+          "generated_tokens": 23
+        },
+        {
+          "input": "momken tsa3edny",
+          "prediction": "ممكن تساعدنى",
+          "reached_eos": true,
+          "latency_ms": 131.27,
+          "input_tokens": 57,
+          "generated_tokens": 24
+        },
+        {
+          "input": "ana ba7eb masr",
+          "prediction": "انا بحب مصر",
+          "reached_eos": true,
+          "latency_ms": 119.5,
+          "input_tokens": 56,
+          "generated_tokens": 21
+        },
+        {
+          "input": "el app msh sha8al",
+          "prediction": "الاب مش شغال",
+          "reached_eos": true,
+          "latency_ms": 125.9,
+          "input_tokens": 59,
+          "generated_tokens": 23
+        },
+        {
+          "input": "3ayza a3ml cancel",
+          "prediction": "عايزة اعمل كنسل",
+          "reached_eos": true,
+          "latency_ms": 162.99,
+          "input_tokens": 59,
+          "generated_tokens": 29
+        },
+        {
+          "input": "delwa2ty ana kwayesa",
+          "prediction": "دلوقتى انا كويسة",
+          "reached_eos": true,
+          "latency_ms": 167.08,
+          "input_tokens": 62,
+          "generated_tokens": 31
+        },
+        {
+          "input": "el mawdo3 da gamed bgd",
+          "prediction": "الموضوع ده جامد بجد",
+          "reached_eos": true,
+          "latency_ms": 189.56,
+          "input_tokens": 64,
+          "generated_tokens": 36
+        },
+        {
+          "input": "ana mesh 3arfa a3mel eh",
+          "prediction": "انا مش عارفه اعمل ايه",
+          "reached_eos": true,
+          "latency_ms": 209.71,
+          "input_tokens": 65,
+          "generated_tokens": 39
+        }
+      ]
+    }
+  },
+  "cpu_cuda_exact_agreement": true
+}

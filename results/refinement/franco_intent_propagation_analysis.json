@@ -1,0 +1,1344 @@
+{
+  "franco_spelling_traces": [
+    {
+      "id": "fr_01",
+      "text": "zabat el alarm el sa3a 8",
+      "first_token": "zabat",
+      "first_token_category": "FRANCO",
+      "first_token_evidence": [
+        "no_decisive_lexical_or_orthographic_match",
+        "contextual_franco_neighborhood"
+      ],
+      "first_token_uncertain": true,
+      "planned_segments": [
+        {
+          "type": "franco",
+          "src": "zabat",
+          "translit": true
+        },
+        {
+          "type": "proclitic",
+          "src": "الـ",
+          "translit": false
+        },
+        {
+          "type": "protected",
+          "src": "alarm",
+          "translit": false
+        },
+        {
+          "type": "franco",
+          "src": "el sa3a",
+          "translit": true
+        },
+        {
+          "type": "protected",
+          "src": "8",
+          "translit": false
+        }
+      ],
+      "isolated_first_token_byt5": "زبات",
+      "full_sentence_raw_byt5": "زبات الألارم الساعة 8",
+      "improved_cs_output": "زبات الـ alarm الساعة 8",
+      "improved_normalized": "زبات الـ alarm الساعة 8"
+    },
+    {
+      "id": "fr_02",
+      "text": "zabot el alarm el sa3a 8",
+      "first_token": "zabot",
+      "first_token_category": "FRANCO",
+      "first_token_evidence": [
+        "franco_lexicon_match"
+      ],
+      "first_token_uncertain": false,
+      "planned_segments": [
+        {
+          "type": "franco",
+          "src": "zabot",
+          "translit": true
+        },
+        {
+          "type": "proclitic",
+          "src": "الـ",
+          "translit": false
+        },
+        {
+          "type": "protected",
+          "src": "alarm",
+          "translit": false
+        },
+        {
+          "type": "franco",
+          "src": "el sa3a",
+          "translit": true
+        },
+        {
+          "type": "protected",
+          "src": "8",
+          "translit": false
+        }
+      ],
+      "isolated_first_token_byt5": "زبوط",
+      "full_sentence_raw_byt5": "زبوط الألارم الساعة 8",
+      "improved_cs_output": "زبوط الـ alarm الساعة 8",
+      "improved_normalized": "زبوط الـ alarm الساعة 8"
+    },
+    {
+      "id": "fr_03",
+      "text": "zabbat el alarm el sa3a 8",
+      "first_token": "zabbat",
+      "first_token_category": "FRANCO",
+      "first_token_evidence": [
+        "no_decisive_lexical_or_orthographic_match",
+        "contextual_franco_neighborhood"
+      ],
+      "first_token_uncertain": true,
+      "planned_segments": [
+        {
+          "type": "franco",
+          "src": "zabbat",
+          "translit": true
+        },
+        {
+          "type": "proclitic",
+          "src": "الـ",
+          "translit": false
+        },
+        {
+          "type": "protected",
+          "src": "alarm",
+          "translit": false
+        },
+        {
+          "type": "franco",
+          "src": "el sa3a",
+          "translit": true
+        },
+        {
+          "type": "protected",
+          "src": "8",
+          "translit": false
+        }
+      ],
+      "isolated_first_token_byt5": "زبات",
+      "full_sentence_raw_byt5": "زباط الألارم الساعة 8",
+      "improved_cs_output": "زبات الـ alarm الساعة 8",
+      "improved_normalized": "زبات الـ alarm الساعة 8"
+    },
+    {
+      "id": "fr_04",
+      "text": "zbt el alarm el sa3a 8",
+      "first_token": "zbt",
+      "first_token_category": "FRANCO",
+      "first_token_evidence": [
+        "no_decisive_lexical_or_orthographic_match",
+        "contextual_franco_neighborhood"
+      ],
+      "first_token_uncertain": true,
+      "planned_segments": [
+        {
+          "type": "franco",
+          "src": "zbt",
+          "translit": true
+        },
+        {
+          "type": "proclitic",
+          "src": "الـ",
+          "translit": false
+        },
+        {
+          "type": "protected",
+          "src": "alarm",
+          "translit": false
+        },
+        {
+          "type": "franco",
+          "src": "el sa3a",
+          "translit": true
+        },
+        {
+          "type": "protected",
+          "src": "8",
+          "translit": false
+        }
+      ],
+      "isolated_first_token_byt5": "زبت",
+      "full_sentence_raw_byt5": "زبت الألارم الساعة 8",
+      "improved_cs_output": "زبت الـ alarm الساعة 8",
+      "improved_normalized": "زبت الـ alarm الساعة 8"
+    },
+    {
+      "id": "fr_05",
+      "text": "azbot el alarm el sa3a 8",
+      "first_token": "azbot",
+      "first_token_category": "FRANCO",
+      "first_token_evidence": [
+        "no_decisive_lexical_or_orthographic_match",
+        "contextual_franco_neighborhood"
+      ],
+      "first_token_uncertain": true,
+      "planned_segments": [
+        {
+          "type": "franco",
+          "src": "azbot",
+          "translit": true
+        },
+        {
+          "type": "proclitic",
+          "src": "الـ",
+          "translit": false
+        },
+        {
+          "type": "protected",
+          "src": "alarm",
+          "translit": false
+        },
+        {
+          "type": "franco",
+          "src": "el sa3a",
+          "translit": true
+        },
+        {
+          "type": "protected",
+          "src": "8",
+          "translit": false
+        }
+      ],
+      "isolated_first_token_byt5": "ازبوط",
+      "full_sentence_raw_byt5": "ازبط الالارم الساعة 8",
+      "improved_cs_output": "ازبوط الـ alarm الساعة 8",
+      "improved_normalized": "ازبوط الـ alarm الساعة 8"
+    },
+    {
+      "id": "fr_06",
+      "text": "zabat el monabeh el sa3a 8",
+      "first_token": "zabat",
+      "first_token_category": "FRANCO",
+      "first_token_evidence": [
+        "no_decisive_lexical_or_orthographic_match",
+        "contextual_franco_neighborhood"
+      ],
+      "first_token_uncertain": true,
+      "planned_segments": [
+        {
+          "type": "franco",
+          "src": "zabat el monabeh el sa3a",
+          "translit": true
+        },
+        {
+          "type": "protected",
+          "src": "8",
+          "translit": false
+        }
+      ],
+      "isolated_first_token_byt5": "زبات",
+      "full_sentence_raw_byt5": "ظبط المنابيه الساعة 8",
+      "improved_cs_output": "ظبط المنابيه الساعة 8",
+      "improved_normalized": "ظبط المنابيه الساعة 8"
+    },
+    {
+      "id": "fr_07",
+      "text": "zabat",
+      "first_token": "zabat",
+      "first_token_category": "UNKNOWN",
+      "first_token_evidence": [
+        "no_decisive_lexical_or_orthographic_match"
+      ],
+      "first_token_uncertain": true,
+      "planned_segments": [
+        {
+          "type": "protected",
+          "src": "zabat",
+          "translit": false
+        }
+      ],
+      "isolated_first_token_byt5": "زبات",
+      "full_sentence_raw_byt5": "زبات",
+      "improved_cs_output": "zabat",
+      "improved_normalized": "zabat"
+    },
+    {
+      "id": "fr_08",
+      "text": "zabot",
+      "first_token": "zabot",
+      "first_token_category": "FRANCO",
+      "first_token_evidence": [
+        "franco_lexicon_match"
+      ],
+      "first_token_uncertain": false,
+      "planned_segments": [
+        {
+          "type": "franco",
+          "src": "zabot",
+          "translit": true
+        }
+      ],
+      "isolated_first_token_byt5": "زبوط",
+      "full_sentence_raw_byt5": "زبوط",
+      "improved_cs_output": "زبوط",
+      "improved_normalized": "زبوط"
+    },
+    {
+      "id": "fr_09",
+      "text": "zabbat",
+      "first_token": "zabbat",
+      "first_token_category": "UNKNOWN",
+      "first_token_evidence": [
+        "no_decisive_lexical_or_orthographic_match"
+      ],
+      "first_token_uncertain": true,
+      "planned_segments": [
+        {
+          "type": "protected",
+          "src": "zabbat",
+          "translit": false
+        }
+      ],
+      "isolated_first_token_byt5": "زبات",
+      "full_sentence_raw_byt5": "زبات",
+      "improved_cs_output": "zabbat",
+      "improved_normalized": "zabbat"
+    },
+    {
+      "id": "fr_10",
+      "text": "mazboot",
+      "first_token": "mazboot",
+      "first_token_category": "FRANCO",
+      "first_token_evidence": [
+        "franco_lexicon_match"
+      ],
+      "first_token_uncertain": false,
+      "planned_segments": [
+        {
+          "type": "franco",
+          "src": "mazboot",
+          "translit": true
+        }
+      ],
+      "isolated_first_token_byt5": "مظبوط",
+      "full_sentence_raw_byt5": "مظبوط",
+      "improved_cs_output": "مظبوط",
+      "improved_normalized": "مظبوط"
+    },
+    {
+      "id": "fr_11",
+      "text": "ana far7ana awy bel natiga",
+      "first_token": "ana",
+      "first_token_category": "FRANCO",
+      "first_token_evidence": [
+        "franco_lexicon_match"
+      ],
+      "first_token_uncertain": false,
+      "planned_segments": [
+        {
+          "type": "franco",
+          "src": "ana far7ana awy bel natiga",
+          "translit": true
+        }
+      ],
+      "isolated_first_token_byt5": "انا",
+      "full_sentence_raw_byt5": "انا فرحانة اوى بالنتيجة",
+      "improved_cs_output": "انا فرحانة اوى بالنتيجة",
+      "improved_normalized": "أنا فرحانة أوي بالنتيجة"
+    },
+    {
+      "id": "fr_12",
+      "text": "el mosalsal da gamed gedan",
+      "first_token": "el",
+      "first_token_category": "FRANCO",
+      "first_token_evidence": [
+        "franco_lexicon_match"
+      ],
+      "first_token_uncertain": false,
+      "planned_segments": [
+        {
+          "type": "franco",
+          "src": "el mosalsal da gamed gedan",
+          "translit": true
+        }
+      ],
+      "isolated_first_token_byt5": "ال",
+      "full_sentence_raw_byt5": "المسلسل ده جامد جدا",
+      "improved_cs_output": "المسلسل ده جامد جدا",
+      "improved_normalized": "المسلسل ده جامد جدا"
+    },
+    {
+      "id": "fr_13",
+      "text": "el taree2 za7ma awy delwa2ty",
+      "first_token": "el",
+      "first_token_category": "FRANCO",
+      "first_token_evidence": [
+        "franco_lexicon_match"
+      ],
+      "first_token_uncertain": false,
+      "planned_segments": [
+        {
+          "type": "franco",
+          "src": "el taree2 za7ma awy delwa2ty",
+          "translit": true
+        }
+      ],
+      "isolated_first_token_byt5": "ال",
+      "full_sentence_raw_byt5": "الطريق زحمة اوى دلوقتى",
+      "improved_cs_output": "الطريق زحمة اوى دلوقتى",
+      "improved_normalized": "الطريق زحمة أوي دلوقتي"
+    },
+    {
+      "id": "fr_14",
+      "text": "et2akhart 3al shoghl el naharda",
+      "first_token": "et2akhart",
+      "first_token_category": "FRANCO",
+      "first_token_evidence": [
+        "arabizi_digit_convention"
+      ],
+      "first_token_uncertain": false,
+      "planned_segments": [
+        {
+          "type": "franco",
+          "src": "et2akhart 3al shoghl el naharda",
+          "translit": true
+        }
+      ],
+      "isolated_first_token_byt5": "اتأخرت",
+      "full_sentence_raw_byt5": "اتأخرت ع الشغل النهاردة",
+      "improved_cs_output": "اتأخرت ع الشغل النهاردة",
+      "improved_normalized": "اتأخرت ع الشغل النهاردة"
+    },
+    {
+      "id": "fr_15",
+      "text": "ba3at el file lel modeer",
+      "first_token": "ba3at",
+      "first_token_category": "FRANCO",
+      "first_token_evidence": [
+        "arabizi_digit_convention"
+      ],
+      "first_token_uncertain": false,
+      "planned_segments": [
+        {
+          "type": "franco",
+          "src": "ba3at",
+          "translit": true
+        },
+        {
+          "type": "proclitic",
+          "src": "الـ",
+          "translit": false
+        },
+        {
+          "type": "protected",
+          "src": "file",
+          "translit": false
+        },
+        {
+          "type": "proclitic",
+          "src": "للـ",
+          "translit": false
+        },
+        {
+          "type": "protected",
+          "src": "modeer",
+          "translit": false
+        }
+      ],
+      "isolated_first_token_byt5": "بعت",
+      "full_sentence_raw_byt5": "بعت الفيل للمدير",
+      "improved_cs_output": "بعت الـ file للـ modeer",
+      "improved_normalized": "بعت الـ file للـ modeer"
+    },
+    {
+      "id": "fr_16",
+      "text": "7elw bas el battery da3efa",
+      "first_token": "7elw",
+      "first_token_category": "FRANCO",
+      "first_token_evidence": [
+        "arabizi_digit_convention",
+        "franco_lexicon_match"
+      ],
+      "first_token_uncertain": false,
+      "planned_segments": [
+        {
+          "type": "franco",
+          "src": "7elw bas",
+          "translit": true
+        },
+        {
+          "type": "proclitic",
+          "src": "الـ",
+          "translit": false
+        },
+        {
+          "type": "protected",
+          "src": "battery",
+          "translit": false
+        },
+        {
+          "type": "franco",
+          "src": "da3efa",
+          "translit": true
+        }
+      ],
+      "isolated_first_token_byt5": "حلو",
+      "full_sentence_raw_byt5": "حلو بس البطري دعيفة",
+      "improved_cs_output": "حلو بس الـ battery دعيفة",
+      "improved_normalized": "حلو بس الـ battery دعيفة"
+    }
+  ],
+  "alarm_minimal_pairs": {
+    "arabic_correct": {
+      "input": "ظبط المنبه الساعة 8",
+      "processed_text": "ظبط المنبه الساعة 8",
+      "intent": "alarm_set",
+      "top3": [
+        {
+          "rank": 1,
+          "intent": "alarm_set",
+          "intent_id": 48,
+          "intent_english": "Set Alarm",
+          "intent_arabic": "ضبط منبه",
+          "scenario": "alarm",
+          "score": 0.938408
+        },
+        {
+          "rank": 2,
+          "intent": "alarm_remove",
+          "intent_id": 52,
+          "intent_english": "Cancel or Remove Alarm",
+          "intent_arabic": "إلغاء أو حذف منبه",
+          "scenario": "alarm",
+          "score": 0.010706
+        },
+        {
+          "rank": 3,
+          "intent": "calendar_set",
+          "intent_id": 50,
+          "intent_english": "Add Calendar Event or Reminder",
+          "intent_arabic": "إضافة موعد أو تذكير في التقويم",
+          "scenario": "calendar",
+          "score": 0.006592
+        }
+      ],
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    "arabic_mixed_correct": {
+      "input": "ظبط الـ alarm الساعة 8",
+      "processed_text": "ظبط ال alarm الساعة 8",
+      "intent": "alarm_set",
+      "top3": [
+        {
+          "rank": 1,
+          "intent": "alarm_set",
+          "intent_id": 48,
+          "intent_english": "Set Alarm",
+          "intent_arabic": "ضبط منبه",
+          "scenario": "alarm",
+          "score": 0.834042
+        },
+        {
+          "rank": 2,
+          "intent": "calendar_set",
+          "intent_id": 50,
+          "intent_english": "Add Calendar Event or Reminder",
+          "intent_arabic": "إضافة موعد أو تذكير في التقويم",
+          "scenario": "calendar",
+          "score": 0.026001
+        },
+        {
+          "rank": 3,
+          "intent": "alarm_remove",
+          "intent_id": 52,
+          "intent_english": "Cancel or Remove Alarm",
+          "intent_arabic": "إلغاء أو حذف منبه",
+          "scenario": "alarm",
+          "score": 0.01239
+        }
+      ],
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    "arabizi_7_hint_3": {
+      "input": "zabat el alarm el sa3a 8",
+      "processed_text": "زبات ال alarm الساعة 8",
+      "intent": "alarm_set",
+      "top3": [
+        {
+          "rank": 1,
+          "intent": "alarm_set",
+          "intent_id": 48,
+          "intent_english": "Set Alarm",
+          "intent_arabic": "ضبط منبه",
+          "scenario": "alarm",
+          "score": 0.344355
+        },
+        {
+          "rank": 2,
+          "intent": "calendar_set",
+          "intent_id": 50,
+          "intent_english": "Add Calendar Event or Reminder",
+          "intent_arabic": "إضافة موعد أو تذكير في التقويم",
+          "scenario": "calendar",
+          "score": 0.216518
+        },
+        {
+          "rank": 3,
+          "intent": "calendar_query",
+          "intent_id": 32,
+          "intent_english": "Query Calendar Events",
+          "intent_arabic": "استعلام عن المواعيد والتقويم",
+          "scenario": "calendar",
+          "score": 0.185033
+        }
+      ],
+      "prediction_status": "low_confidence",
+      "scope_status": "uncertain",
+      "is_actionable_candidate": false
+    },
+    "arabizi_bot": {
+      "input": "zabot el alarm el sa3a 8",
+      "processed_text": "زبوط ال alarm الساعة 8",
+      "intent": "alarm_set",
+      "top3": [
+        {
+          "rank": 1,
+          "intent": "alarm_set",
+          "intent_id": 48,
+          "intent_english": "Set Alarm",
+          "intent_arabic": "ضبط منبه",
+          "scenario": "alarm",
+          "score": 0.790395
+        },
+        {
+          "rank": 2,
+          "intent": "calendar_set",
+          "intent_id": 50,
+          "intent_english": "Add Calendar Event or Reminder",
+          "intent_arabic": "إضافة موعد أو تذكير في التقويم",
+          "scenario": "calendar",
+          "score": 0.033423
+        },
+        {
+          "rank": 3,
+          "intent": "alarm_remove",
+          "intent_id": 52,
+          "intent_english": "Cancel or Remove Alarm",
+          "intent_arabic": "إلغاء أو حذف منبه",
+          "scenario": "alarm",
+          "score": 0.009674
+        }
+      ],
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    "arabizi_distorted_arabic_proxy": {
+      "input": "زبات الـ alarm الساعة 8",
+      "processed_text": "زبات ال alarm الساعة 8",
+      "intent": "alarm_set",
+      "top3": [
+        {
+          "rank": 1,
+          "intent": "alarm_set",
+          "intent_id": 48,
+          "intent_english": "Set Alarm",
+          "intent_arabic": "ضبط منبه",
+          "scenario": "alarm",
+          "score": 0.344355
+        },
+        {
+          "rank": 2,
+          "intent": "calendar_set",
+          "intent_id": 50,
+          "intent_english": "Add Calendar Event or Reminder",
+          "intent_arabic": "إضافة موعد أو تذكير في التقويم",
+          "scenario": "calendar",
+          "score": 0.216518
+        },
+        {
+          "rank": 3,
+          "intent": "calendar_query",
+          "intent_id": 32,
+          "intent_english": "Query Calendar Events",
+          "intent_arabic": "استعلام عن المواعيد والتقويم",
+          "scenario": "calendar",
+          "score": 0.185033
+        }
+      ],
+      "prediction_status": "low_confidence",
+      "scope_status": "uncertain",
+      "is_actionable_candidate": false
+    },
+    "arabic_colloquial_exact_spell": {
+      "input": "ظبط ال alarm الساعة 8",
+      "processed_text": "ظبط ال alarm الساعة 8",
+      "intent": "alarm_set",
+      "top3": [
+        {
+          "rank": 1,
+          "intent": "alarm_set",
+          "intent_id": 48,
+          "intent_english": "Set Alarm",
+          "intent_arabic": "ضبط منبه",
+          "scenario": "alarm",
+          "score": 0.834042
+        },
+        {
+          "rank": 2,
+          "intent": "calendar_set",
+          "intent_id": 50,
+          "intent_english": "Add Calendar Event or Reminder",
+          "intent_arabic": "إضافة موعد أو تذكير في التقويم",
+          "scenario": "calendar",
+          "score": 0.026001
+        },
+        {
+          "rank": 3,
+          "intent": "alarm_remove",
+          "intent_id": 52,
+          "intent_english": "Cancel or Remove Alarm",
+          "intent_arabic": "إلغاء أو حذف منبه",
+          "scenario": "alarm",
+          "score": 0.01239
+        }
+      ],
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    }
+  },
+  "parallel_intent_summary_by_mode": {
+    "arabic": {
+      "n": 10,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "coverage": 1.0,
+      "accepted_count": 10,
+      "accepted_accuracy": 1.0,
+      "false_acceptance_count": 0,
+      "false_rejection_count": 0,
+      "mean_top1_score": 0.8987
+    },
+    "franco": {
+      "n": 10,
+      "top1_accuracy": 0.9,
+      "top3_accuracy": 0.9,
+      "macro_f1": 0.8889,
+      "coverage": 0.9,
+      "accepted_count": 9,
+      "accepted_accuracy": 1.0,
+      "false_acceptance_count": 0,
+      "false_rejection_count": 0,
+      "mean_top1_score": 0.7553
+    },
+    "mixed_franco_english": {
+      "n": 10,
+      "top1_accuracy": 0.5,
+      "top3_accuracy": 0.8,
+      "macro_f1": 0.3852,
+      "coverage": 0.6,
+      "accepted_count": 6,
+      "accepted_accuracy": 0.3333,
+      "false_acceptance_count": 4,
+      "false_rejection_count": 3,
+      "mean_top1_score": 0.5676
+    },
+    "mixed_arabic_english": {
+      "n": 10,
+      "top1_accuracy": 0.7,
+      "top3_accuracy": 0.8,
+      "macro_f1": 0.6667,
+      "coverage": 0.9,
+      "accepted_count": 9,
+      "accepted_accuracy": 0.7778,
+      "false_acceptance_count": 2,
+      "false_rejection_count": 0,
+      "mean_top1_score": 0.7073
+    }
+  },
+  "parallel_intent_details": [
+    {
+      "group_id": "g01_alarm_set",
+      "mode": "arabic",
+      "input": "ظبط المنبه الساعة 8",
+      "processed_text": "ظبط المنبه الساعة 8",
+      "gold_intent": "alarm_set",
+      "pred_intent": "alarm_set",
+      "top1_score": 0.938408,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g02_alarm_set_alt",
+      "mode": "arabic",
+      "input": "صحيني الساعة سبعة الصبح بكرة",
+      "processed_text": "صحيني الساعة سبعة الصبح بكرة",
+      "gold_intent": "alarm_set",
+      "pred_intent": "alarm_set",
+      "top1_score": 0.934844,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g03_alarm_remove",
+      "mode": "arabic",
+      "input": "الغي منبه الساعة تسعة",
+      "processed_text": "الغي منبه الساعة تسعة",
+      "gold_intent": "alarm_remove",
+      "pred_intent": "alarm_remove",
+      "top1_score": 0.909483,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g04_calendar_query",
+      "mode": "arabic",
+      "input": "أنا عندي اجتماع بكرة",
+      "processed_text": "أنا عندي اجتماع بكرة",
+      "gold_intent": "calendar_query",
+      "pred_intent": "calendar_query",
+      "top1_score": 0.691644,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g05_calendar_set",
+      "mode": "arabic",
+      "input": "ضيف موعد للدكتور يوم التلات الساعة خمسة",
+      "processed_text": "ضيف موعد للدكتور يوم التلات الساعة خمسة",
+      "gold_intent": "calendar_set",
+      "pred_intent": "calendar_set",
+      "top1_score": 0.963441,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g06_email_send",
+      "mode": "arabic",
+      "input": "ابعت التقرير للمدير على البريد الإلكتروني",
+      "processed_text": "ابعت التقرير للمدير على البريد الإلكتروني",
+      "gold_intent": "email_sendemail",
+      "pred_intent": "email_sendemail",
+      "top1_score": 0.941372,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g07_weather_query",
+      "mode": "arabic",
+      "input": "الجو هيبقى عامل إيه بكرة في القاهرة",
+      "processed_text": "الجو هيبقى عامل إيه بكرة في القاهرة",
+      "gold_intent": "weather_query",
+      "pred_intent": "weather_query",
+      "top1_score": 0.970934,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g08_lights_off",
+      "mode": "arabic",
+      "input": "طفي نور الأوضة لو سمحت",
+      "processed_text": "طفي نور الأوضة لو سمحت",
+      "gold_intent": "iot_hue_lightoff",
+      "pred_intent": "iot_hue_lightoff",
+      "top1_score": 0.921952,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g09_volume_up",
+      "mode": "arabic",
+      "input": "علي صوت السماعة شوية",
+      "processed_text": "علي صوت السماعة شوية",
+      "gold_intent": "audio_volume_up",
+      "pred_intent": "audio_volume_up",
+      "top1_score": 0.769624,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g10_lists_add",
+      "mode": "arabic",
+      "input": "ضيف لبن وعيش لقائمة المشتريات",
+      "processed_text": "ضيف لبن وعيش لقائمة المشتريات",
+      "gold_intent": "lists_createoradd",
+      "pred_intent": "lists_createoradd",
+      "top1_score": 0.94543,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g01_alarm_set",
+      "mode": "franco",
+      "input": "zabat el monabeh el sa3a 8",
+      "processed_text": "ظبط المنابيه الساعة 8",
+      "gold_intent": "alarm_set",
+      "pred_intent": "alarm_set",
+      "top1_score": 0.937204,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g02_alarm_set_alt",
+      "mode": "franco",
+      "input": "sa7eeny el sa3a 7 el sob7 bokra",
+      "processed_text": "صحيني الساعة 7 الصبح بكرة",
+      "gold_intent": "alarm_set",
+      "pred_intent": "alarm_set",
+      "top1_score": 0.934931,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g03_alarm_remove",
+      "mode": "franco",
+      "input": "elghy monabeh el sa3a 9",
+      "processed_text": "الغي منابيه الساعة 9",
+      "gold_intent": "alarm_remove",
+      "pred_intent": "alarm_remove",
+      "top1_score": 0.582298,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g04_calendar_query",
+      "mode": "franco",
+      "input": "ana 3andy egtima3 bokra",
+      "processed_text": "أنا عندي اجتماع بكرة",
+      "gold_intent": "calendar_query",
+      "pred_intent": "calendar_query",
+      "top1_score": 0.691644,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g05_calendar_set",
+      "mode": "franco",
+      "input": "deef maw3ed lel doktor yom el talat el sa3a 5",
+      "processed_text": "ديف موعد للدكتور يوم الطلات الساعة 5",
+      "gold_intent": "calendar_set",
+      "pred_intent": "calendar_set",
+      "top1_score": 0.913974,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g06_email_send",
+      "mode": "franco",
+      "input": "eb3at el taqreer lel modeer 3al bareed",
+      "processed_text": "ابعت التقرير لل modeer على البريد",
+      "gold_intent": "email_sendemail",
+      "pred_intent": "email_sendemail",
+      "top1_score": 0.955987,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g07_weather_query",
+      "mode": "franco",
+      "input": "el gaw hayeb2a 3amel eh bokra fel qahira",
+      "processed_text": "الجو هيبقى عامل إيه بكرة في القهيرة",
+      "gold_intent": "weather_query",
+      "pred_intent": "weather_query",
+      "top1_score": 0.968674,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g08_lights_off",
+      "mode": "franco",
+      "input": "etfa noor el ooda law sama7t",
+      "processed_text": "اتفى نور القودة لو سمحت",
+      "gold_intent": "iot_hue_lightoff",
+      "pred_intent": "iot_hue_lightoff",
+      "top1_score": 0.604531,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g09_volume_up",
+      "mode": "franco",
+      "input": "3aly soot el sama3a shwaya",
+      "processed_text": "عالى صوت السماعة شوية",
+      "gold_intent": "audio_volume_up",
+      "pred_intent": "audio_volume_up",
+      "top1_score": 0.588488,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g10_lists_add",
+      "mode": "franco",
+      "input": "deef laban w 3esh le qaymet el moshtarayat",
+      "processed_text": "ديف لبان وعيش le qaymet المشتريات",
+      "gold_intent": "lists_createoradd",
+      "pred_intent": "takeaway_order",
+      "top1_score": 0.375397,
+      "top3_hit": false,
+      "prediction_status": "low_confidence",
+      "scope_status": "uncertain",
+      "is_actionable_candidate": false
+    },
+    {
+      "group_id": "g01_alarm_set",
+      "mode": "mixed_franco_english",
+      "input": "zabat el alarm el sa3a 8",
+      "processed_text": "زبات ال alarm الساعة 8",
+      "gold_intent": "alarm_set",
+      "pred_intent": "alarm_set",
+      "top1_score": 0.344355,
+      "top3_hit": true,
+      "prediction_status": "low_confidence",
+      "scope_status": "uncertain",
+      "is_actionable_candidate": false
+    },
+    {
+      "group_id": "g02_alarm_set_alt",
+      "mode": "mixed_franco_english",
+      "input": "set el alarm el sa3a 7 bokra",
+      "processed_text": "set ال alarm الساعة 7 بكرة",
+      "gold_intent": "alarm_set",
+      "pred_intent": "alarm_set",
+      "top1_score": 0.233952,
+      "top3_hit": true,
+      "prediction_status": "low_confidence",
+      "scope_status": "ambiguous",
+      "is_actionable_candidate": false
+    },
+    {
+      "group_id": "g03_alarm_remove",
+      "mode": "mixed_franco_english",
+      "input": "cancel el alarm el sa3a 9",
+      "processed_text": "cancel ال alarm الساعة 9",
+      "gold_intent": "alarm_remove",
+      "pred_intent": "alarm_set",
+      "top1_score": 0.262226,
+      "top3_hit": false,
+      "prediction_status": "low_confidence",
+      "scope_status": "uncertain",
+      "is_actionable_candidate": false
+    },
+    {
+      "group_id": "g04_calendar_query",
+      "mode": "mixed_franco_english",
+      "input": "ana 3andy meeting bokra",
+      "processed_text": "أنا عندي meeting بكرة",
+      "gold_intent": "calendar_query",
+      "pred_intent": "calendar_query",
+      "top1_score": 0.895511,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g05_calendar_set",
+      "mode": "mixed_franco_english",
+      "input": "ضيف event في الـ calendar يom el talat",
+      "processed_text": "ضيف event في ال calendar يom الطلات",
+      "gold_intent": "calendar_set",
+      "pred_intent": "lists_createoradd",
+      "top1_score": 0.502286,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g06_email_send",
+      "mode": "mixed_franco_english",
+      "input": "eb3at el report lel manager 3al email",
+      "processed_text": "ابعت ال report لل manager على ال email",
+      "gold_intent": "email_sendemail",
+      "pred_intent": "email_sendemail",
+      "top1_score": 0.966947,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g07_weather_query",
+      "mode": "mixed_franco_english",
+      "input": "eh el weather bokra fel qahira",
+      "processed_text": "إيه ال weather بكرة في القهيرة",
+      "gold_intent": "weather_query",
+      "pred_intent": "calendar_query",
+      "top1_score": 0.653039,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g08_lights_off",
+      "mode": "mixed_franco_english",
+      "input": "etfa el lights fel ooda",
+      "processed_text": "اتفى ال lights في الاوضة",
+      "gold_intent": "iot_hue_lightoff",
+      "pred_intent": "iot_hue_lightdim",
+      "top1_score": 0.51272,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g09_volume_up",
+      "mode": "mixed_franco_english",
+      "input": "3aly el volume shwaya",
+      "processed_text": "عالى ال volume شوية",
+      "gold_intent": "audio_volume_up",
+      "pred_intent": "audio_volume_up",
+      "top1_score": 0.421919,
+      "top3_hit": true,
+      "prediction_status": "ambiguous",
+      "scope_status": "ambiguous",
+      "is_actionable_candidate": false
+    },
+    {
+      "group_id": "g10_lists_add",
+      "mode": "mixed_franco_english",
+      "input": "deef milk le shopping list",
+      "processed_text": "ديف milk le shopping list",
+      "gold_intent": "lists_createoradd",
+      "pred_intent": "play_music",
+      "top1_score": 0.882813,
+      "top3_hit": false,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g01_alarm_set",
+      "mode": "mixed_arabic_english",
+      "input": "ظبط الـ alarm الساعة 8",
+      "processed_text": "ظبط ال alarm الساعة 8",
+      "gold_intent": "alarm_set",
+      "pred_intent": "alarm_set",
+      "top1_score": 0.834042,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g02_alarm_set_alt",
+      "mode": "mixed_arabic_english",
+      "input": "اعمل set للـ alarm الساعة 7 بكرة",
+      "processed_text": "اعمل set لل alarm الساعة 7 بكرة",
+      "gold_intent": "alarm_set",
+      "pred_intent": "alarm_set",
+      "top1_score": 0.445576,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g03_alarm_remove",
+      "mode": "mixed_arabic_english",
+      "input": "الغي الـ alarm بتاع الساعة 9",
+      "processed_text": "الغي ال alarm بتاع الساعة 9",
+      "gold_intent": "alarm_remove",
+      "pred_intent": "calendar_remove",
+      "top1_score": 0.467688,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g04_calendar_query",
+      "mode": "mixed_arabic_english",
+      "input": "أنا عندي meeting بكرة",
+      "processed_text": "أنا عندي meeting بكرة",
+      "gold_intent": "calendar_query",
+      "pred_intent": "calendar_query",
+      "top1_score": 0.895511,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g05_calendar_set",
+      "mode": "mixed_arabic_english",
+      "input": "ضيف meeting في الـ calendar يوم التلات الساعة 5",
+      "processed_text": "ضيف meeting في ال calendar يوم التلات الساعة 5",
+      "gold_intent": "calendar_set",
+      "pred_intent": "calendar_set",
+      "top1_score": 0.964071,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g06_email_send",
+      "mode": "mixed_arabic_english",
+      "input": "ابعت الـ report للـ manager على الـ email",
+      "processed_text": "ابعت ال report لل manager على ال email",
+      "gold_intent": "email_sendemail",
+      "pred_intent": "email_sendemail",
+      "top1_score": 0.966947,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g07_weather_query",
+      "mode": "mixed_arabic_english",
+      "input": "توقعات الـ weather إيه بكرة في القاهرة",
+      "processed_text": "توقعات ال weather إيه بكرة في القاهرة",
+      "gold_intent": "weather_query",
+      "pred_intent": "weather_query",
+      "top1_score": 0.975565,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g08_lights_off",
+      "mode": "mixed_arabic_english",
+      "input": "اطفي الـ lights في الأوضة",
+      "processed_text": "اطفي ال lights في الأوضة",
+      "gold_intent": "iot_hue_lightoff",
+      "pred_intent": "iot_hue_lightoff",
+      "top1_score": 0.821655,
+      "top3_hit": true,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    },
+    {
+      "group_id": "g09_volume_up",
+      "mode": "mixed_arabic_english",
+      "input": "علي الـ volume شوية لو سمحت",
+      "processed_text": "علي ال volume شوية لو سمحت",
+      "gold_intent": "audio_volume_up",
+      "pred_intent": "iot_hue_lightchange",
+      "top1_score": 0.071738,
+      "top3_hit": false,
+      "prediction_status": "low_confidence",
+      "scope_status": "ambiguous",
+      "is_actionable_candidate": false
+    },
+    {
+      "group_id": "g10_lists_add",
+      "mode": "mixed_arabic_english",
+      "input": "ضيف milk للـ shopping list",
+      "processed_text": "ضيف milk لل shopping list",
+      "gold_intent": "lists_createoradd",
+      "pred_intent": "play_music",
+      "top1_score": 0.629972,
+      "top3_hit": false,
+      "prediction_status": "confident",
+      "scope_status": "in_scope_candidate",
+      "is_actionable_candidate": true
+    }
+  ],
+  "pipeline_raw_translit_ablation": [
+    {
+      "text": "ana far7ana awy bel natiga",
+      "routed_segments_count": 1,
+      "franco_segments_count": 1,
+      "raw_required_second_byt5_pass": false,
+      "with_raw_mean_ms": 258.55,
+      "without_raw_mean_ms": 262.15,
+      "speedup_ms": -3.6,
+      "speedup_pct": -1.39,
+      "raw_output": "انا فرحانة اوى بالنتيجة",
+      "cs_normalized_output": "أنا فرحانة أوي بالنتيجة"
+    },
+    {
+      "text": "zabat el alarm el sa3a 8",
+      "routed_segments_count": 5,
+      "franco_segments_count": 2,
+      "raw_required_second_byt5_pass": true,
+      "with_raw_mean_ms": 314.49,
+      "without_raw_mean_ms": 86.79,
+      "speedup_ms": 227.71,
+      "speedup_pct": 72.4,
+      "raw_output": "زبات الألارم الساعة 8",
+      "cs_normalized_output": "زبات الـ alarm الساعة 8"
+    },
+    {
+      "text": "ana 3andy meeting bokra",
+      "routed_segments_count": 3,
+      "franco_segments_count": 2,
+      "raw_required_second_byt5_pass": true,
+      "with_raw_mean_ms": 317.22,
+      "without_raw_mean_ms": 105.36,
+      "speedup_ms": 211.86,
+      "speedup_pct": 66.79,
+      "raw_output": "انا عندى ميتنج بكره",
+      "cs_normalized_output": "أنا عندي meeting بكرة"
+    },
+    {
+      "text": "eb3at el report lel manager 3al email",
+      "routed_segments_count": 7,
+      "franco_segments_count": 1,
+      "raw_required_second_byt5_pass": true,
+      "with_raw_mean_ms": 393.25,
+      "without_raw_mean_ms": 59.86,
+      "speedup_ms": 333.39,
+      "speedup_pct": 84.78,
+      "raw_output": "ابعت الريبورت للمناجر ع الايميل",
+      "cs_normalized_output": "ابعت الـ report للـ manager على الـ email"
+    },
+    {
+      "text": "ana msh fahma 7aga",
+      "routed_segments_count": 1,
+      "franco_segments_count": 1,
+      "raw_required_second_byt5_pass": false,
+      "with_raw_mean_ms": 184.8,
+      "without_raw_mean_ms": 186.81,
+      "speedup_ms": -2.02,
+      "speedup_pct": -1.09,
+      "raw_output": "انا مش فاهمة حاجة",
+      "cs_normalized_output": "أنا مش فاهمة حاجة"
+    }
+  ]
+}

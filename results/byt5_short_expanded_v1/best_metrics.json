@@ -1,0 +1,14 @@
+{
+  "metrics": {
+    "epoch": 2,
+    "updates": 6206,
+    "train_loss": 0.15723771895088381,
+    "CER": 0.09001297016861219,
+    "WER": 0.36757693974859124,
+    "Exact_Match": 0.08984375,
+    "Samples": 256,
+    "EOS_count": 256,
+    "EOS_rate": 1.0
+  },
+  "model_path": "/content/drive/MyDrive/MasriNLP/models/byt5_short_expanded_v1/best_step_6206_10787f62"
+}

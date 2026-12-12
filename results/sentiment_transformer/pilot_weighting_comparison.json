@@ -1,0 +1,430 @@
+{
+  "purpose": "Bounded 1-epoch class-imbalance weighting pilot on train.csv -> validation.csv (test split untouched).",
+  "recommended_experiment_b_weight_mode": "sqrt_inverse_freq",
+  "runs": [
+    {
+      "experiment_name": "pilot_a_none",
+      "status": "completed",
+      "resumed_from_checkpoint": false,
+      "resume_start_step": 0,
+      "final_global_step": 250,
+      "stopped_early": false,
+      "best_epoch": 1,
+      "best_val_macro_f1": 0.465812,
+      "best_val_metrics": {
+        "loss": 0.691559,
+        "num_samples": 997,
+        "accuracy": 0.739218,
+        "balanced_accuracy": 0.461444,
+        "macro_precision": 0.613904,
+        "macro_recall": 0.461444,
+        "macro_f1": 0.465812,
+        "weighted_f1": 0.700069,
+        "per_class": {
+          "POSITIVE": {
+            "precision": 0.6,
+            "recall": 0.265823,
+            "f1": 0.368421,
+            "support": 79
+          },
+          "NEGATIVE": {
+            "precision": 0.564767,
+            "recall": 0.64881,
+            "f1": 0.603878,
+            "support": 168
+          },
+          "MIXED": {
+            "precision": 0.5,
+            "recall": 0.024096,
+            "f1": 0.045977,
+            "support": 83
+          },
+          "OBJECTIVE": {
+            "precision": 0.79085,
+            "recall": 0.907046,
+            "f1": 0.844972,
+            "support": 667
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "POSITIVE",
+            "NEGATIVE",
+            "MIXED",
+            "OBJECTIVE"
+          ],
+          "matrix": [
+            [
+              21,
+              1,
+              0,
+              57
+            ],
+            [
+              2,
+              109,
+              0,
+              57
+            ],
+            [
+              2,
+              33,
+              2,
+              46
+            ],
+            [
+              10,
+              50,
+              2,
+              605
+            ]
+          ]
+        },
+        "eval_batch_mean_latency_ms": 17.579,
+        "eval_per_sample_mean_latency_ms": 0.5642
+      },
+      "class_weight_mode": "none",
+      "class_weights_train_only": {
+        "POSITIVE": 1.0,
+        "NEGATIVE": 1.0,
+        "MIXED": 1.0,
+        "OBJECTIVE": 1.0
+      },
+      "total_parameters": 135196420,
+      "trainable_parameters": 135196420,
+      "train_samples": 7979,
+      "val_samples": 997,
+      "train_duration_s": 83.26,
+      "peak_gpu_allocated_mib": 2602.87,
+      "peak_gpu_reserved_mib": 2870.0,
+      "dataset_hashes": {
+        "train_csv_sha256": "8e652f5bd560570074eb3735dd03012174310d86986569d697300524cf58271f",
+        "val_csv_sha256": "57c5214ded68d69b068e1d45823fc4cb3b793f22a678a29829613ce2a87caa00"
+      },
+      "config": {
+        "experiment_name": "pilot_a_none",
+        "weighted_loss_mode": "none",
+        "max_epochs": 1,
+        "max_length": 128,
+        "micro_batch_size": 8,
+        "gradient_accumulation_steps": 4,
+        "effective_batch_size": 32,
+        "learning_rate": 2e-05,
+        "weight_decay": 0.01,
+        "max_grad_norm": 1.0,
+        "warmup_ratio": 0.1,
+        "early_stopping_patience": 1,
+        "seed": 42,
+        "fp16": true,
+        "gradient_checkpointing": false,
+        "base_model_dir": "models/pretrained/arabertv02_twitter",
+        "base_model_revision": "0decc2e761667f0aea7aa94546ada5a32a6e5bb8"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "global_step": 250,
+          "train_loss": 0.784557,
+          "val_loss": 0.691559,
+          "val_accuracy": 0.739218,
+          "val_balanced_accuracy": 0.461444,
+          "val_macro_f1": 0.465812,
+          "val_weighted_f1": 0.700069,
+          "val_pos_f1": 0.368421,
+          "val_neg_f1": 0.603878,
+          "val_mixed_f1": 0.045977,
+          "val_obj_f1": 0.844972,
+          "val_mixed_recall": 0.024096,
+          "epoch_duration_s": 41.86,
+          "lr_end": 0.0
+        }
+      ],
+      "latest_checkpoint_dir": "checkpoints/sentiment/pilot_a_none/latest",
+      "best_checkpoint_dir": "checkpoints/sentiment/pilot_a_none/best",
+      "test_split_accessed": false
+    },
+    {
+      "experiment_name": "pilot_b1_sqrt_inverse_freq",
+      "status": "completed",
+      "resumed_from_checkpoint": false,
+      "resume_start_step": 0,
+      "final_global_step": 250,
+      "stopped_early": false,
+      "best_epoch": 1,
+      "best_val_macro_f1": 0.540475,
+      "best_val_metrics": {
+        "loss": 0.743043,
+        "num_samples": 997,
+        "accuracy": 0.718154,
+        "balanced_accuracy": 0.551279,
+        "macro_precision": 0.575618,
+        "macro_recall": 0.551279,
+        "macro_f1": 0.540475,
+        "weighted_f1": 0.713053,
+        "per_class": {
+          "POSITIVE": {
+            "precision": 0.426966,
+            "recall": 0.481013,
+            "f1": 0.452381,
+            "support": 79
+          },
+          "NEGATIVE": {
+            "precision": 0.519313,
+            "recall": 0.720238,
+            "f1": 0.603491,
+            "support": 168
+          },
+          "MIXED": {
+            "precision": 0.516129,
+            "recall": 0.192771,
+            "f1": 0.280702,
+            "support": 83
+          },
+          "OBJECTIVE": {
+            "precision": 0.840062,
+            "recall": 0.811094,
+            "f1": 0.825324,
+            "support": 667
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "POSITIVE",
+            "NEGATIVE",
+            "MIXED",
+            "OBJECTIVE"
+          ],
+          "matrix": [
+            [
+              38,
+              2,
+              2,
+              37
+            ],
+            [
+              4,
+              121,
+              5,
+              38
+            ],
+            [
+              4,
+              35,
+              16,
+              28
+            ],
+            [
+              43,
+              75,
+              8,
+              541
+            ]
+          ]
+        },
+        "eval_batch_mean_latency_ms": 17.039,
+        "eval_per_sample_mean_latency_ms": 0.5469
+      },
+      "class_weight_mode": "sqrt_inverse_freq",
+      "class_weights_train_only": {
+        "POSITIVE": 1.328284,
+        "NEGATIVE": 0.913696,
+        "MIXED": 1.299933,
+        "OBJECTIVE": 0.458087
+      },
+      "total_parameters": 135196420,
+      "trainable_parameters": 135196420,
+      "train_samples": 7979,
+      "val_samples": 997,
+      "train_duration_s": 82.39,
+      "peak_gpu_allocated_mib": 2602.72,
+      "peak_gpu_reserved_mib": 2890.0,
+      "dataset_hashes": {
+        "train_csv_sha256": "8e652f5bd560570074eb3735dd03012174310d86986569d697300524cf58271f",
+        "val_csv_sha256": "57c5214ded68d69b068e1d45823fc4cb3b793f22a678a29829613ce2a87caa00"
+      },
+      "config": {
+        "experiment_name": "pilot_b1_sqrt_inverse_freq",
+        "weighted_loss_mode": "sqrt_inverse_freq",
+        "max_epochs": 1,
+        "max_length": 128,
+        "micro_batch_size": 8,
+        "gradient_accumulation_steps": 4,
+        "effective_batch_size": 32,
+        "learning_rate": 2e-05,
+        "weight_decay": 0.01,
+        "max_grad_norm": 1.0,
+        "warmup_ratio": 0.1,
+        "early_stopping_patience": 1,
+        "seed": 42,
+        "fp16": true,
+        "gradient_checkpointing": false,
+        "base_model_dir": "models/pretrained/arabertv02_twitter",
+        "base_model_revision": "0decc2e761667f0aea7aa94546ada5a32a6e5bb8"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "global_step": 250,
+          "train_loss": 0.980004,
+          "val_loss": 0.743043,
+          "val_accuracy": 0.718154,
+          "val_balanced_accuracy": 0.551279,
+          "val_macro_f1": 0.540475,
+          "val_weighted_f1": 0.713053,
+          "val_pos_f1": 0.452381,
+          "val_neg_f1": 0.603491,
+          "val_mixed_f1": 0.280702,
+          "val_obj_f1": 0.825324,
+          "val_mixed_recall": 0.192771,
+          "epoch_duration_s": 41.58,
+          "lr_end": 0.0
+        }
+      ],
+      "latest_checkpoint_dir": "checkpoints/sentiment/pilot_b1_sqrt_inverse_freq/latest",
+      "best_checkpoint_dir": "checkpoints/sentiment/pilot_b1_sqrt_inverse_freq/best",
+      "test_split_accessed": false
+    },
+    {
+      "experiment_name": "pilot_b2_inverse_freq",
+      "status": "completed",
+      "resumed_from_checkpoint": false,
+      "resume_start_step": 0,
+      "final_global_step": 250,
+      "stopped_early": false,
+      "best_epoch": 1,
+      "best_val_macro_f1": 0.532726,
+      "best_val_metrics": {
+        "loss": 0.895871,
+        "num_samples": 997,
+        "accuracy": 0.642929,
+        "balanced_accuracy": 0.600597,
+        "macro_precision": 0.510021,
+        "macro_recall": 0.600597,
+        "macro_f1": 0.532726,
+        "weighted_f1": 0.664981,
+        "per_class": {
+          "POSITIVE": {
+            "precision": 0.333333,
+            "recall": 0.56962,
+            "f1": 0.420561,
+            "support": 79
+          },
+          "NEGATIVE": {
+            "precision": 0.460432,
+            "recall": 0.761905,
+            "f1": 0.573991,
+            "support": 168
+          },
+          "MIXED": {
+            "precision": 0.353535,
+            "recall": 0.421687,
+            "f1": 0.384615,
+            "support": 83
+          },
+          "OBJECTIVE": {
+            "precision": 0.892784,
+            "recall": 0.649175,
+            "f1": 0.751736,
+            "support": 667
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "POSITIVE",
+            "NEGATIVE",
+            "MIXED",
+            "OBJECTIVE"
+          ],
+          "matrix": [
+            [
+              45,
+              4,
+              10,
+              20
+            ],
+            [
+              6,
+              128,
+              11,
+              23
+            ],
+            [
+              7,
+              32,
+              35,
+              9
+            ],
+            [
+              77,
+              114,
+              43,
+              433
+            ]
+          ]
+        },
+        "eval_batch_mean_latency_ms": 16.818,
+        "eval_per_sample_mean_latency_ms": 0.5398
+      },
+      "class_weight_mode": "inverse_freq",
+      "class_weights_train_only": {
+        "POSITIVE": 3.141339,
+        "NEGATIVE": 1.486401,
+        "MIXED": 3.008673,
+        "OBJECTIVE": 0.373619
+      },
+      "total_parameters": 135196420,
+      "trainable_parameters": 135196420,
+      "train_samples": 7979,
+      "val_samples": 997,
+      "train_duration_s": 113.34,
+      "peak_gpu_allocated_mib": 2602.72,
+      "peak_gpu_reserved_mib": 2890.0,
+      "dataset_hashes": {
+        "train_csv_sha256": "8e652f5bd560570074eb3735dd03012174310d86986569d697300524cf58271f",
+        "val_csv_sha256": "57c5214ded68d69b068e1d45823fc4cb3b793f22a678a29829613ce2a87caa00"
+      },
+      "config": {
+        "experiment_name": "pilot_b2_inverse_freq",
+        "weighted_loss_mode": "inverse_freq",
+        "max_epochs": 1,
+        "max_length": 128,
+        "micro_batch_size": 8,
+        "gradient_accumulation_steps": 4,
+        "effective_batch_size": 32,
+        "learning_rate": 2e-05,
+        "weight_decay": 0.01,
+        "max_grad_norm": 1.0,
+        "warmup_ratio": 0.1,
+        "early_stopping_patience": 1,
+        "seed": 42,
+        "fp16": true,
+        "gradient_checkpointing": false,
+        "base_model_dir": "models/pretrained/arabertv02_twitter",
+        "base_model_revision": "0decc2e761667f0aea7aa94546ada5a32a6e5bb8"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "global_step": 250,
+          "train_loss": 1.085829,
+          "val_loss": 0.895871,
+          "val_accuracy": 0.642929,
+          "val_balanced_accuracy": 0.600597,
+          "val_macro_f1": 0.532726,
+          "val_weighted_f1": 0.664981,
+          "val_pos_f1": 0.420561,
+          "val_neg_f1": 0.573991,
+          "val_mixed_f1": 0.384615,
+          "val_obj_f1": 0.751736,
+          "val_mixed_recall": 0.421687,
+          "epoch_duration_s": 71.02,
+          "lr_end": 0.0
+        }
+      ],
+      "latest_checkpoint_dir": "checkpoints/sentiment/pilot_b2_inverse_freq/latest",
+      "best_checkpoint_dir": "checkpoints/sentiment/pilot_b2_inverse_freq/best",
+      "test_split_accessed": false
+    }
+  ],
+  "test_split_accessed": false
+}

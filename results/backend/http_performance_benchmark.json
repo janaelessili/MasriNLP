@@ -1,0 +1,393 @@
+{
+  "cold_and_lazy_verification": {
+    "ready_before_first_inference": {
+      "byt5_transliteration": {
+        "name": "byt5_short_expanded_v1",
+        "task": "transliteration",
+        "state": "unloaded_lazy",
+        "artifacts_present": true,
+        "device": null,
+        "load_count": 0,
+        "error": null
+      },
+      "sentiment_transformer": {
+        "name": "arabert_twitter_sentiment",
+        "task": "sentiment",
+        "state": "unloaded_lazy",
+        "artifacts_present": true,
+        "device": null,
+        "load_count": 0,
+        "error": null
+      },
+      "sentiment_classical": {
+        "name": "lr_char_C1.0_cwbalanced",
+        "task": "sentiment",
+        "state": "unloaded_lazy",
+        "artifacts_present": true,
+        "device": null,
+        "load_count": 0,
+        "error": null
+      },
+      "intent_transformer": {
+        "name": "arabert_intent_sqrt_inverse_freq",
+        "task": "intent",
+        "state": "unloaded_lazy",
+        "artifacts_present": true,
+        "device": null,
+        "load_count": 0,
+        "error": null
+      },
+      "intent_classical": {
+        "name": "lr_word_char_C3.0_balanced",
+        "task": "intent",
+        "state": "unloaded_lazy",
+        "artifacts_present": true,
+        "device": null,
+        "load_count": 0,
+        "error": null
+      }
+    },
+    "first_arabic_cold_http_ms": 6259.22,
+    "byt5_state_after_arabic_only": "unloaded_lazy",
+    "first_franco_load_http_ms": 316.46,
+    "single_pass_analyze_byt5_increment": 1
+  },
+  "cuda_http_warm": {
+    "overall_ms": {
+      "count": 24,
+      "mean": 191.78,
+      "median": 121.89,
+      "p95": 408.93,
+      "min": 21.35,
+      "max": 474.55
+    },
+    "arabic_english_no_byt5_ms": {
+      "count": 12,
+      "mean": 28.13,
+      "median": 29.82,
+      "p95": 33.63,
+      "min": 21.35,
+      "max": 33.84
+    },
+    "franco_with_byt5_ms": {
+      "count": 12,
+      "mean": 355.44,
+      "median": 367.94,
+      "p95": 410.79,
+      "min": 209.94,
+      "max": 474.55
+    }
+  },
+  "cpu_http_warm": {
+    "overall_8_items_ms": {
+      "count": 8,
+      "mean": 917.16,
+      "median": 1194.03,
+      "p95": 1521.4,
+      "min": 68.2,
+      "max": 1577.29
+    },
+    "arabic_4_items_ms": {
+      "count": 4,
+      "mean": 439.52,
+      "median": 175.44,
+      "p95": 278.36,
+      "min": 68.2,
+      "max": 1339.0
+    },
+    "franco_4_items_ms": {
+      "count": 4,
+      "mean": 1394.81,
+      "median": 1476.44,
+      "p95": 1521.4,
+      "min": 1049.06,
+      "max": 1577.29
+    }
+  },
+  "single_task_vs_full_http_ms": {
+    "detect_language_franco_6": {
+      "count": 6,
+      "mean": 22.64,
+      "median": 3.56,
+      "p95": 5.52,
+      "min": 3.29,
+      "max": 116.5
+    },
+    "normalize_arabic_6": {
+      "count": 6,
+      "mean": 11.74,
+      "median": 3.77,
+      "p95": 10.72,
+      "min": 2.9,
+      "max": 46.32
+    },
+    "sentiment_arabic_6": {
+      "count": 6,
+      "mean": 42.13,
+      "median": 42.25,
+      "p95": 43.19,
+      "min": 38.54,
+      "max": 46.55
+    },
+    "intent_arabic_6": {
+      "count": 6,
+      "mean": 35.53,
+      "median": 27.91,
+      "p95": 56.04,
+      "min": 21.98,
+      "max": 57.24
+    },
+    "transliterate_franco_6": {
+      "count": 6,
+      "mean": 374.67,
+      "median": 369.12,
+      "p95": 397.28,
+      "min": 277.71,
+      "max": 476.12
+    },
+    "full_analyze_arabic_12": {
+      "count": 12,
+      "mean": 28.13,
+      "median": 29.82,
+      "p95": 33.63,
+      "min": 21.35,
+      "max": 33.84
+    },
+    "full_analyze_franco_12": {
+      "count": 12,
+      "mean": 355.44,
+      "median": 367.94,
+      "p95": 410.79,
+      "min": 209.94,
+      "max": 474.55
+    }
+  },
+  "concurrency_within_limit": {
+    "workers": 8,
+    "requests": 8,
+    "http_200_count": 8,
+    "wall_time_ms": 2126.74,
+    "latency_ms": {
+      "count": 8,
+      "mean": 883.51,
+      "median": 1022.57,
+      "p95": 1372.94,
+      "min": 18.91,
+      "max": 1378.49
+    }
+  },
+  "overload_behavior_test": {
+    "workers": 20,
+    "requests": 20,
+    "http_200_count": 8,
+    "http_503_overloaded_count": 12,
+    "wall_time_ms": 4951.95,
+    "sample_503_error": {
+      "error": "server_overloaded",
+      "message": "Server inference queue saturated (8/8 requests in flight); retry shortly.",
+      "status_code": 503,
+      "request_id": "320d771b-fe47-42fc-8be6-86c69631c851",
+      "details": null
+    }
+  },
+  "server_resources_cuda_only": {
+    "pipeline_stats": {
+      "improved": {
+        "total_requests": 35,
+        "byt5_invocation_count": 18
+      }
+    },
+    "fallback_count": 0,
+    "resources": {
+      "process_rss_mib": 4237.81,
+      "process_peak_rss_mib": 5377.92,
+      "system_total_ram_mib": 16109.12,
+      "system_avail_ram_mib": 3768.82,
+      "cuda_available": true,
+      "cuda_allocated_mib": 2190.31,
+      "cuda_reserved_mib": 2380.0,
+      "cuda_free_mib": 1897.0,
+      "cuda_total_mib": 6143.5,
+      "active_requests": 0,
+      "peak_active_requests": 1,
+      "max_concurrent_requests": 4
+    }
+  },
+  "server_resources_final": {
+    "ready": {
+      "ready": true,
+      "initialization_state": "ready",
+      "cuda_available": true,
+      "active_requests": 0,
+      "max_concurrent_requests": 4,
+      "queued_requests": 0,
+      "max_queued_requests": 4,
+      "components": {
+        "byt5_transliteration": {
+          "name": "byt5_short_expanded_v1",
+          "task": "transliteration",
+          "state": "loaded",
+          "artifacts_present": true,
+          "device": "cuda",
+          "load_count": 1,
+          "error": null
+        },
+        "sentiment_transformer": {
+          "name": "arabert_twitter_sentiment",
+          "task": "sentiment",
+          "state": "loaded",
+          "artifacts_present": true,
+          "device": "cuda",
+          "load_count": 1,
+          "error": null
+        },
+        "sentiment_classical": {
+          "name": "lr_char_C1.0_cwbalanced",
+          "task": "sentiment",
+          "state": "unloaded_lazy",
+          "artifacts_present": true,
+          "device": null,
+          "load_count": 0,
+          "error": null
+        },
+        "intent_transformer": {
+          "name": "arabert_intent_sqrt_inverse_freq",
+          "task": "intent",
+          "state": "loaded",
+          "artifacts_present": true,
+          "device": "cuda",
+          "load_count": 1,
+          "error": null
+        },
+        "intent_classical": {
+          "name": "lr_word_char_C3.0_balanced",
+          "task": "intent",
+          "state": "unloaded_lazy",
+          "artifacts_present": true,
+          "device": null,
+          "load_count": 0,
+          "error": null
+        }
+      },
+      "warnings": []
+    },
+    "models_inventory": {
+      "schema_version": "1.0.0",
+      "engine_initialized": true,
+      "models": [
+        {
+          "model_key": "byt5_transliteration",
+          "task": "transliteration",
+          "architecture": "google/byt5-small (FP32 fine-tuned)",
+          "backend": "transformer",
+          "state": "loaded",
+          "artifacts_present": true,
+          "device": "cuda",
+          "load_count": 1,
+          "validated_metrics": {
+            "CER": 0.094898,
+            "WER": 0.371339,
+            "Exact_Match": 0.098109,
+            "EOS_rate": 0.999409
+          },
+          "notes": "Lazily loaded on first FRANCO span; skipped automatically on pure Arabic/English."
+        },
+        {
+          "model_key": "sentiment_transformer",
+          "task": "sentiment",
+          "architecture": "aubmindlab/bert-base-arabertv02-twitter",
+          "backend": "transformer",
+          "state": "loaded",
+          "artifacts_present": true,
+          "device": "cuda",
+          "load_count": 1,
+          "validated_metrics": {
+            "accuracy": 0.737212,
+            "macro_f1": 0.605893,
+            "weighted_f1": 0.741242
+          },
+          "notes": "4-class ASTD classifier (`exp_b_weighted_ce`, MIXED preserved separate from OBJECTIVE). Uncalibrated softmax."
+        },
+        {
+          "model_key": "sentiment_classical",
+          "task": "sentiment",
+          "architecture": "Char N-gram TF-IDF + Balanced Logistic Regression",
+          "backend": "classical",
+          "state": "unloaded_lazy",
+          "artifacts_present": true,
+          "device": null,
+          "load_count": 0,
+          "validated_metrics": {
+            "accuracy": 0.597793,
+            "macro_f1": 0.43776,
+            "weighted_f1": 0.62293
+          },
+          "notes": "Fast CPU classical baseline preserved for comparison."
+        },
+        {
+          "model_key": "intent_transformer",
+          "task": "intent",
+          "architecture": "aubmindlab/bert-base-arabertv02-twitter",
+          "backend": "transformer",
+          "state": "loaded",
+          "artifacts_present": true,
+          "device": "cuda",
+          "load_count": 1,
+          "validated_metrics": {
+            "accuracy": 0.821938,
+            "macro_f1": 0.768737,
+            "weighted_f1": 0.818364,
+            "top3_accuracy": 0.934088
+          },
+          "notes": "MASSIVE ar-SA 60-intent classifier (`arabert_intent_sqrt_inverse_freq`); 0 val support on music_dislikeness."
+        },
+        {
+          "model_key": "intent_classical",
+          "task": "intent",
+          "architecture": "Word+Char TF-IDF + Balanced Logistic Regression",
+          "backend": "classical",
+          "state": "unloaded_lazy",
+          "artifacts_present": true,
+          "device": null,
+          "load_count": 0,
+          "validated_metrics": {
+            "accuracy": 0.786522,
+            "macro_f1": 0.769822,
+            "weighted_f1": 0.78882,
+            "top3_accuracy": 0.918347
+          },
+          "notes": "CPU classical baseline holding slight unweighted Macro F1 margin (0.7698 vs 0.7687)."
+        }
+      ],
+      "resources": {
+        "pipeline_stats": {
+          "improved": {
+            "total_requests": 69,
+            "byt5_invocation_count": 36
+          }
+        },
+        "fallback_count": 0,
+        "resources": {
+          "process_rss_mib": 6081.52,
+          "process_peak_rss_mib": 6083.2,
+          "system_total_ram_mib": 16109.12,
+          "system_avail_ram_mib": 1928.99,
+          "cuda_available": true,
+          "cuda_allocated_mib": 2214.68,
+          "cuda_reserved_mib": 2400.0,
+          "cuda_free_mib": 1853.0,
+          "cuda_total_mib": 6143.5,
+          "active_requests": 0,
+          "peak_active_requests": 4,
+          "max_concurrent_requests": 4
+        }
+      }
+    }
+  },
+  "direct_masri_engine_phase06_reference": {
+    "cuda_warm_overall_mean_ms": 182.66,
+    "cuda_arabic_mean_ms": 11.33,
+    "cuda_franco_mean_ms": 353.99,
+    "note": "Direct engine numbers reflect Phase 06 mixed probe set; HTTP numbers reflect FastAPI JSON/Pydantic + Uvicorn localhost overhead on this benchmark's probe sets."
+  }
+}

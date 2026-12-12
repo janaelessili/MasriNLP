@@ -1,0 +1,2546 @@
+{
+  "evaluated_utc": "2026-12-12T18:08:21Z",
+  "dataset": "data/splits/test.csv",
+  "n_samples": 1800,
+  "reference_policy_note": "test.csv contains paragraph-length Egyptian-SFT-Mixture examples (min=44 words, median=73 words, median Arabic chars=331). Raw single-pass ByT5 models have frozen max_new_tokens=320 byte tokens (~150-160 Arabic chars), causing systematic EOS truncation on long paragraphs. The Enhanced MasriNLP Pipeline chunks long Franco spans (max_franco_chunk_chars=180) and preserves English code-switched words even where Arabic SFT targets transliterated them.",
+  "overall_1800": {
+    "rule_based": {
+      "samples": 1800,
+      "cer": 0.364607,
+      "cer_95_bootstrap_ci": [
+        0.362491,
+        0.366788
+      ],
+      "wer": 0.993908,
+      "wer_95_bootstrap_ci": [
+        0.98749,
+        1.000296
+      ],
+      "exact_match": 0.0,
+      "exact_match_count": 0,
+      "exact_match_95_wilson_ci": [
+        0.0,
+        0.00213
+      ],
+      "char_edits": {
+        "total_edits": 218172,
+        "ref_chars": 598376,
+        "pred_chars": 714121,
+        "insertions": 128010,
+        "deletions": 12265,
+        "substitutions": 77897,
+        "matches": 508214,
+        "length_ratio_pred_to_ref": 1.1934
+      },
+      "word_edits": {
+        "total_edits": 114040,
+        "ref_words": 114739,
+        "pred_words": 132265,
+        "insertions": 18387,
+        "deletions": 861,
+        "substitutions": 94792,
+        "matches": 19086,
+        "length_ratio_pred_to_ref": 1.1527
+      },
+      "output_length_stats": {
+        "pred_chars_mean": 396.73,
+        "pred_chars_median": 396.0,
+        "pred_chars_p95": 462.0,
+        "pred_chars_max": 751,
+        "pred_words_mean": 73.48,
+        "pred_words_median": 73.0,
+        "pred_words_max": 118
+      },
+      "mean_latency_ms_per_sample": 0.593,
+      "total_eval_seconds": 1.07
+    },
+    "seq2seq_lstm": {
+      "samples": 1800,
+      "cer": 0.940061,
+      "cer_95_bootstrap_ci": [
+        0.894098,
+        0.98531
+      ],
+      "wer": 1.254395,
+      "wer_95_bootstrap_ci": [
+        1.202025,
+        1.305074
+      ],
+      "exact_match": 0.0,
+      "exact_match_count": 0,
+      "exact_match_95_wilson_ci": [
+        0.0,
+        0.00213
+      ],
+      "char_edits": {
+        "total_edits": 562510,
+        "ref_chars": 598376,
+        "pred_chars": 977596,
+        "insertions": 424137,
+        "deletions": 44917,
+        "substitutions": 93456,
+        "matches": 460003,
+        "length_ratio_pred_to_ref": 1.6337
+      },
+      "word_edits": {
+        "total_edits": 143928,
+        "ref_words": 114739,
+        "pred_words": 188304,
+        "insertions": 81862,
+        "deletions": 8297,
+        "substitutions": 53769,
+        "matches": 52673,
+        "length_ratio_pred_to_ref": 1.6412
+      },
+      "output_length_stats": {
+        "pred_chars_mean": 543.11,
+        "pred_chars_median": 337.0,
+        "pred_chars_p95": 1076.15,
+        "pred_chars_max": 1598,
+        "pred_words_mean": 104.61,
+        "pred_words_median": 64.0,
+        "pred_words_max": 521
+      },
+      "mean_latency_ms_per_sample": 19.143,
+      "total_eval_seconds": 34.46,
+      "eos_count": 1251,
+      "eos_rate": 0.695
+    },
+    "byt5_short_pilot": {
+      "samples": 1800,
+      "cer": 0.680611,
+      "cer_95_bootstrap_ci": [
+        0.676305,
+        0.684852
+      ],
+      "wer": 0.825508,
+      "wer_95_bootstrap_ci": [
+        0.821727,
+        0.82936
+      ],
+      "exact_match": 0.0,
+      "exact_match_count": 0,
+      "exact_match_95_wilson_ci": [
+        0.0,
+        0.00213
+      ],
+      "char_edits": {
+        "total_edits": 407261,
+        "ref_chars": 598376,
+        "pred_chars": 228377,
+        "insertions": 3381,
+        "deletions": 373380,
+        "substitutions": 30500,
+        "matches": 194496,
+        "length_ratio_pred_to_ref": 0.3817
+      },
+      "word_edits": {
+        "total_edits": 94718,
+        "ref_words": 114739,
+        "pred_words": 44360,
+        "insertions": 612,
+        "deletions": 70991,
+        "substitutions": 23115,
+        "matches": 20633,
+        "length_ratio_pred_to_ref": 0.3866
+      },
+      "output_length_stats": {
+        "pred_chars_mean": 126.88,
+        "pred_chars_median": 129.0,
+        "pred_chars_p95": 178.0,
+        "pred_chars_max": 269,
+        "pred_words_mean": 24.64,
+        "pred_words_median": 25.0,
+        "pred_words_max": 112
+      },
+      "mean_latency_ms_per_sample": 222.662,
+      "total_eval_seconds": 400.79,
+      "eos_count": 1541,
+      "eos_rate": 0.856111,
+      "single_item_cuda_latency_ms_n50": 1213.67
+    },
+    "byt5_short_expanded_selected": {
+      "samples": 1800,
+      "cer": 0.561378,
+      "cer_95_bootstrap_ci": [
+        0.556825,
+        0.565711
+      ],
+      "wer": 0.700721,
+      "wer_95_bootstrap_ci": [
+        0.695767,
+        0.705659
+      ],
+      "exact_match": 0.0,
+      "exact_match_count": 0,
+      "exact_match_95_wilson_ci": [
+        0.0,
+        0.00213
+      ],
+      "char_edits": {
+        "total_edits": 335915,
+        "ref_chars": 598376,
+        "pred_chars": 289280,
+        "insertions": 3721,
+        "deletions": 312817,
+        "substitutions": 19377,
+        "matches": 266182,
+        "length_ratio_pred_to_ref": 0.4834
+      },
+      "word_edits": {
+        "total_edits": 80400,
+        "ref_words": 114739,
+        "pred_words": 56488,
+        "insertions": 801,
+        "deletions": 59052,
+        "substitutions": 20547,
+        "matches": 35140,
+        "length_ratio_pred_to_ref": 0.4923
+      },
+      "output_length_stats": {
+        "pred_chars_mean": 160.71,
+        "pred_chars_median": 176.0,
+        "pred_chars_p95": 183.0,
+        "pred_chars_max": 202,
+        "pred_words_mean": 31.38,
+        "pred_words_median": 33.0,
+        "pred_words_max": 48
+      },
+      "mean_latency_ms_per_sample": 227.315,
+      "total_eval_seconds": 409.17,
+      "eos_count": 706,
+      "eos_rate": 0.392222,
+      "single_item_cuda_latency_ms_n50": 1641.17
+    },
+    "enhanced_pipeline_v2_normalized": {
+      "samples": 1800,
+      "cer": 0.304997,
+      "cer_95_bootstrap_ci": [
+        0.300147,
+        0.310174
+      ],
+      "wer": 0.559853,
+      "wer_95_bootstrap_ci": [
+        0.554169,
+        0.566071
+      ],
+      "exact_match": 0.0,
+      "exact_match_count": 0,
+      "exact_match_95_wilson_ci": [
+        0.0,
+        0.00213
+      ],
+      "char_edits": {
+        "total_edits": 182503,
+        "ref_chars": 598376,
+        "pred_chars": 621696,
+        "insertions": 39419,
+        "deletions": 16099,
+        "substitutions": 126985,
+        "matches": 455292,
+        "length_ratio_pred_to_ref": 1.039
+      },
+      "word_edits": {
+        "total_edits": 64237,
+        "ref_words": 114739,
+        "pred_words": 115765,
+        "insertions": 4529,
+        "deletions": 3503,
+        "substitutions": 56205,
+        "matches": 55031,
+        "length_ratio_pred_to_ref": 1.0089
+      },
+      "output_length_stats": {
+        "pred_chars_mean": 345.39,
+        "pred_chars_median": 343.0,
+        "pred_chars_p95": 401.0,
+        "pred_chars_max": 687,
+        "pred_words_mean": 64.31,
+        "pred_words_median": 64.0,
+        "pred_words_max": 108
+      },
+      "mean_latency_ms_per_sample": 1258.085,
+      "total_eval_seconds": 2264.55,
+      "single_item_median_ms": 1137.64,
+      "single_item_p95_ms": 1863.67
+    },
+    "enhanced_pipeline_v2_code_switched_raw_norm": {
+      "samples": 1800,
+      "cer": 0.296297,
+      "cer_95_bootstrap_ci": [
+        0.291375,
+        0.301669
+      ],
+      "wer": 0.521906,
+      "wer_95_bootstrap_ci": [
+        0.515963,
+        0.528233
+      ],
+      "exact_match": 0.0,
+      "exact_match_count": 0,
+      "exact_match_95_wilson_ci": [
+        0.0,
+        0.00213
+      ],
+      "char_edits": {
+        "total_edits": 177297,
+        "ref_chars": 598376,
+        "pred_chars": 623163,
+        "insertions": 39930,
+        "deletions": 15143,
+        "substitutions": 122224,
+        "matches": 461009,
+        "length_ratio_pred_to_ref": 1.0414
+      },
+      "word_edits": {
+        "total_edits": 59883,
+        "ref_words": 114739,
+        "pred_words": 115765,
+        "insertions": 4549,
+        "deletions": 3523,
+        "substitutions": 51811,
+        "matches": 59405,
+        "length_ratio_pred_to_ref": 1.0089
+      },
+      "output_length_stats": {
+        "pred_chars_mean": 346.2,
+        "pred_chars_median": 344.0,
+        "pred_chars_p95": 402.0,
+        "pred_chars_max": 697,
+        "pred_words_mean": 64.31,
+        "pred_words_median": 64.0,
+        "pred_words_max": 108
+      },
+      "mean_latency_ms_per_sample": 1258.085,
+      "total_eval_seconds": 2264.55
+    }
+  },
+  "paired_bootstrap_deltas_95_ci": {
+    "byt5_expanded_minus_rule_based": {
+      "cer_delta": 0.196771,
+      "cer_delta_95_ci": [
+        0.192323,
+        0.201501
+      ],
+      "wer_delta": -0.293187,
+      "wer_delta_95_ci": [
+        -0.300273,
+        -0.286445
+      ],
+      "exact_match_delta": 0.0,
+      "exact_match_delta_95_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "byt5_expanded_minus_seq2seq_lstm": {
+      "cer_delta": -0.378683,
+      "cer_delta_95_ci": [
+        -0.423612,
+        -0.332188
+      ],
+      "wer_delta": -0.553674,
+      "wer_delta_95_ci": [
+        -0.603662,
+        -0.50151
+      ],
+      "exact_match_delta": 0.0,
+      "exact_match_delta_95_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "byt5_expanded_minus_byt5_pilot": {
+      "cer_delta": -0.119233,
+      "cer_delta_95_ci": [
+        -0.12408,
+        -0.114645
+      ],
+      "wer_delta": -0.124787,
+      "wer_delta_95_ci": [
+        -0.12972,
+        -0.12005
+      ],
+      "exact_match_delta": 0.0,
+      "exact_match_delta_95_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "enhanced_pipeline_minus_byt5_expanded": {
+      "cer_delta": -0.256381,
+      "cer_delta_95_ci": [
+        -0.26242,
+        -0.250438
+      ],
+      "wer_delta": -0.140868,
+      "wer_delta_95_ci": [
+        -0.146444,
+        -0.135233
+      ],
+      "exact_match_delta": 0.0,
+      "exact_match_delta_95_ci": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "stratified_breakdowns": {
+    "length_medium_21_to_60_words": {
+      "rule_based": {
+        "samples": 47,
+        "cer": 0.382145,
+        "cer_95_bootstrap_ci": [
+          0.361118,
+          0.404213
+        ],
+        "wer": 0.86032,
+        "wer_95_bootstrap_ci": [
+          0.837845,
+          0.882189
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.075558
+        ],
+        "char_edits": {
+          "total_edits": 5308,
+          "ref_chars": 13890,
+          "pred_chars": 15231,
+          "insertions": 2270,
+          "deletions": 929,
+          "substitutions": 2109,
+          "matches": 10852,
+          "length_ratio_pred_to_ref": 1.0965
+        },
+        "word_edits": {
+          "total_edits": 2476,
+          "ref_words": 2878,
+          "pred_words": 2598,
+          "insertions": 35,
+          "deletions": 315,
+          "substitutions": 2126,
+          "matches": 437,
+          "length_ratio_pred_to_ref": 0.9027
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 324.06,
+          "pred_chars_median": 325,
+          "pred_chars_p95": 386.7,
+          "pred_chars_max": 405,
+          "pred_words_mean": 55.28,
+          "pred_words_median": 57,
+          "pred_words_max": 60
+        },
+        "mean_latency_ms_per_sample": 0.593,
+        "total_eval_seconds": 0.03
+      },
+      "seq2seq_lstm": {
+        "samples": 47,
+        "cer": 1.518575,
+        "cer_95_bootstrap_ci": [
+          1.145397,
+          1.904744
+        ],
+        "wer": 1.732453,
+        "wer_95_bootstrap_ci": [
+          1.349015,
+          2.124424
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.075558
+        ],
+        "char_edits": {
+          "total_edits": 21093,
+          "ref_chars": 13890,
+          "pred_chars": 29386,
+          "insertions": 16682,
+          "deletions": 1186,
+          "substitutions": 3225,
+          "matches": 9479,
+          "length_ratio_pred_to_ref": 2.1156
+        },
+        "word_edits": {
+          "total_edits": 4986,
+          "ref_words": 2878,
+          "pred_words": 5432,
+          "insertions": 2986,
+          "deletions": 432,
+          "substitutions": 1568,
+          "matches": 878,
+          "length_ratio_pred_to_ref": 1.8874
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 625.23,
+          "pred_chars_median": 328,
+          "pred_chars_p95": 1099.7,
+          "pred_chars_max": 1132,
+          "pred_words_mean": 115.57,
+          "pred_words_median": 59,
+          "pred_words_max": 337
+        },
+        "mean_latency_ms_per_sample": 19.143,
+        "total_eval_seconds": 0.9,
+        "eos_count": 25,
+        "eos_rate": 0.531915
+      },
+      "byt5_short_pilot": {
+        "samples": 47,
+        "cer": 0.684089,
+        "cer_95_bootstrap_ci": [
+          0.655742,
+          0.711841
+        ],
+        "wer": 0.873176,
+        "wer_95_bootstrap_ci": [
+          0.843469,
+          0.911241
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.075558
+        ],
+        "char_edits": {
+          "total_edits": 9502,
+          "ref_chars": 13890,
+          "pred_chars": 5643,
+          "insertions": 58,
+          "deletions": 8305,
+          "substitutions": 1139,
+          "matches": 4446,
+          "length_ratio_pred_to_ref": 0.4063
+        },
+        "word_edits": {
+          "total_edits": 2513,
+          "ref_words": 2878,
+          "pred_words": 1194,
+          "insertions": 52,
+          "deletions": 1736,
+          "substitutions": 725,
+          "matches": 417,
+          "length_ratio_pred_to_ref": 0.4149
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 120.06,
+          "pred_chars_median": 119,
+          "pred_chars_p95": 183.0,
+          "pred_chars_max": 269,
+          "pred_words_mean": 25.4,
+          "pred_words_median": 23,
+          "pred_words_max": 112
+        },
+        "mean_latency_ms_per_sample": 222.662,
+        "total_eval_seconds": 10.47,
+        "eos_count": 41,
+        "eos_rate": 0.87234
+      },
+      "byt5_short_expanded_selected": {
+        "samples": 47,
+        "cer": 0.551332,
+        "cer_95_bootstrap_ci": [
+          0.524958,
+          0.578908
+        ],
+        "wer": 0.771022,
+        "wer_95_bootstrap_ci": [
+          0.741662,
+          0.802965
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.075558
+        ],
+        "char_edits": {
+          "total_edits": 7658,
+          "ref_chars": 13890,
+          "pred_chars": 7219,
+          "insertions": 103,
+          "deletions": 6774,
+          "substitutions": 781,
+          "matches": 6335,
+          "length_ratio_pred_to_ref": 0.5197
+        },
+        "word_edits": {
+          "total_edits": 2219,
+          "ref_words": 2878,
+          "pred_words": 1372,
+          "insertions": 8,
+          "deletions": 1514,
+          "substitutions": 697,
+          "matches": 667,
+          "length_ratio_pred_to_ref": 0.4767
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 153.6,
+          "pred_chars_median": 160,
+          "pred_chars_p95": 192.4,
+          "pred_chars_max": 202,
+          "pred_words_mean": 29.19,
+          "pred_words_median": 31,
+          "pred_words_max": 46
+        },
+        "mean_latency_ms_per_sample": 227.315,
+        "total_eval_seconds": 10.68,
+        "eos_count": 28,
+        "eos_rate": 0.595745
+      },
+      "enhanced_pipeline_v2_normalized": {
+        "samples": 47,
+        "cer": 0.381281,
+        "cer_95_bootstrap_ci": [
+          0.343075,
+          0.420887
+        ],
+        "wer": 0.680681,
+        "wer_95_bootstrap_ci": [
+          0.64221,
+          0.718067
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.075558
+        ],
+        "char_edits": {
+          "total_edits": 5296,
+          "ref_chars": 13890,
+          "pred_chars": 13559,
+          "insertions": 713,
+          "deletions": 1044,
+          "substitutions": 3539,
+          "matches": 9307,
+          "length_ratio_pred_to_ref": 0.9762
+        },
+        "word_edits": {
+          "total_edits": 1959,
+          "ref_words": 2878,
+          "pred_words": 2415,
+          "insertions": 22,
+          "deletions": 485,
+          "substitutions": 1452,
+          "matches": 941,
+          "length_ratio_pred_to_ref": 0.8391
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 288.49,
+          "pred_chars_median": 295,
+          "pred_chars_p95": 343.8,
+          "pred_chars_max": 367,
+          "pred_words_mean": 51.38,
+          "pred_words_median": 52,
+          "pred_words_max": 60
+        },
+        "mean_latency_ms_per_sample": 1258.085,
+        "total_eval_seconds": 59.13
+      },
+      "enhanced_pipeline_v2_code_switched_raw_norm": {
+        "samples": 47,
+        "cer": 0.371274,
+        "cer_95_bootstrap_ci": [
+          0.330437,
+          0.412238
+        ],
+        "wer": 0.653231,
+        "wer_95_bootstrap_ci": [
+          0.609807,
+          0.696143
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.075558
+        ],
+        "char_edits": {
+          "total_edits": 5157,
+          "ref_chars": 13890,
+          "pred_chars": 13652,
+          "insertions": 744,
+          "deletions": 982,
+          "substitutions": 3431,
+          "matches": 9477,
+          "length_ratio_pred_to_ref": 0.9829
+        },
+        "word_edits": {
+          "total_edits": 1880,
+          "ref_words": 2878,
+          "pred_words": 2415,
+          "insertions": 24,
+          "deletions": 487,
+          "substitutions": 1369,
+          "matches": 1022,
+          "length_ratio_pred_to_ref": 0.8391
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 290.47,
+          "pred_chars_median": 296,
+          "pred_chars_p95": 347.3,
+          "pred_chars_max": 367,
+          "pred_words_mean": 51.38,
+          "pred_words_median": 52,
+          "pred_words_max": 60
+        },
+        "mean_latency_ms_per_sample": 1258.085,
+        "total_eval_seconds": 59.13
+      }
+    },
+    "length_61_to_80_words": {
+      "rule_based": {
+        "samples": 1459,
+        "cer": 0.362459,
+        "cer_95_bootstrap_ci": [
+          0.360124,
+          0.365066
+        ],
+        "wer": 0.967407,
+        "wer_95_bootstrap_ci": [
+          0.961624,
+          0.973232
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.002626
+        ],
+        "char_edits": {
+          "total_edits": 172980,
+          "ref_chars": 477240,
+          "pred_chars": 568067,
+          "insertions": 100640,
+          "deletions": 9813,
+          "substitutions": 62527,
+          "matches": 404900,
+          "length_ratio_pred_to_ref": 1.1903
+        },
+        "word_edits": {
+          "total_edits": 89429,
+          "ref_words": 92442,
+          "pred_words": 104771,
+          "insertions": 12863,
+          "deletions": 534,
+          "substitutions": 76032,
+          "matches": 15876,
+          "length_ratio_pred_to_ref": 1.1334
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 389.35,
+          "pred_chars_median": 390,
+          "pred_chars_p95": 439.1,
+          "pred_chars_max": 497,
+          "pred_words_mean": 71.81,
+          "pred_words_median": 72,
+          "pred_words_max": 80
+        },
+        "mean_latency_ms_per_sample": 0.593,
+        "total_eval_seconds": 0.86
+      },
+      "seq2seq_lstm": {
+        "samples": 1459,
+        "cer": 0.927693,
+        "cer_95_bootstrap_ci": [
+          0.877113,
+          0.977068
+        ],
+        "wer": 1.236462,
+        "wer_95_bootstrap_ci": [
+          1.181932,
+          1.292018
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.002626
+        ],
+        "char_edits": {
+          "total_edits": 442732,
+          "ref_chars": 477240,
+          "pred_chars": 778911,
+          "insertions": 337167,
+          "deletions": 35496,
+          "substitutions": 70069,
+          "matches": 371675,
+          "length_ratio_pred_to_ref": 1.6321
+        },
+        "word_edits": {
+          "total_edits": 114301,
+          "ref_words": 92442,
+          "pred_words": 151339,
+          "insertions": 65649,
+          "deletions": 6752,
+          "substitutions": 41900,
+          "matches": 43790,
+          "length_ratio_pred_to_ref": 1.6371
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 533.87,
+          "pred_chars_median": 329,
+          "pred_chars_p95": 1072.3,
+          "pred_chars_max": 1598,
+          "pred_words_mean": 103.73,
+          "pred_words_median": 63,
+          "pred_words_max": 521
+        },
+        "mean_latency_ms_per_sample": 19.143,
+        "total_eval_seconds": 27.93,
+        "eos_count": 1023,
+        "eos_rate": 0.701165
+      },
+      "byt5_short_pilot": {
+        "samples": 1459,
+        "cer": 0.674472,
+        "cer_95_bootstrap_ci": [
+          0.669231,
+          0.679156
+        ],
+        "wer": 0.818968,
+        "wer_95_bootstrap_ci": [
+          0.814849,
+          0.822966
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.002626
+        ],
+        "char_edits": {
+          "total_edits": 321885,
+          "ref_chars": 477240,
+          "pred_chars": 185343,
+          "insertions": 2737,
+          "deletions": 294634,
+          "substitutions": 24514,
+          "matches": 158092,
+          "length_ratio_pred_to_ref": 0.3884
+        },
+        "word_edits": {
+          "total_edits": 75707,
+          "ref_words": 92442,
+          "pred_words": 36170,
+          "insertions": 429,
+          "deletions": 56701,
+          "substitutions": 18577,
+          "matches": 17164,
+          "length_ratio_pred_to_ref": 0.3913
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 127.03,
+          "pred_chars_median": 129,
+          "pred_chars_p95": 178.0,
+          "pred_chars_max": 211,
+          "pred_words_mean": 24.79,
+          "pred_words_median": 25,
+          "pred_words_max": 89
+        },
+        "mean_latency_ms_per_sample": 222.662,
+        "total_eval_seconds": 324.86,
+        "eos_count": 1242,
+        "eos_rate": 0.851268
+      },
+      "byt5_short_expanded_selected": {
+        "samples": 1459,
+        "cer": 0.552864,
+        "cer_95_bootstrap_ci": [
+          0.548257,
+          0.557917
+        ],
+        "wer": 0.691039,
+        "wer_95_bootstrap_ci": [
+          0.686088,
+          0.69575
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.002626
+        ],
+        "char_edits": {
+          "total_edits": 263849,
+          "ref_chars": 477240,
+          "pred_chars": 234511,
+          "insertions": 2927,
+          "deletions": 245656,
+          "substitutions": 15266,
+          "matches": 216318,
+          "length_ratio_pred_to_ref": 0.4914
+        },
+        "word_edits": {
+          "total_edits": 63881,
+          "ref_words": 92442,
+          "pred_words": 46131,
+          "insertions": 598,
+          "deletions": 46909,
+          "substitutions": 16374,
+          "matches": 29159,
+          "length_ratio_pred_to_ref": 0.499
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 160.73,
+          "pred_chars_median": 176,
+          "pred_chars_p95": 183.0,
+          "pred_chars_max": 202,
+          "pred_words_mean": 31.62,
+          "pred_words_median": 33,
+          "pred_words_max": 48
+        },
+        "mean_latency_ms_per_sample": 227.315,
+        "total_eval_seconds": 331.65,
+        "eos_count": 573,
+        "eos_rate": 0.392735
+      },
+      "enhanced_pipeline_v2_normalized": {
+        "samples": 1459,
+        "cer": 0.30387,
+        "cer_95_bootstrap_ci": [
+          0.298543,
+          0.30915
+        ],
+        "wer": 0.551351,
+        "wer_95_bootstrap_ci": [
+          0.545211,
+          0.556937
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.002626
+        ],
+        "char_edits": {
+          "total_edits": 145019,
+          "ref_chars": 477240,
+          "pred_chars": 495353,
+          "insertions": 30936,
+          "deletions": 12823,
+          "substitutions": 101260,
+          "matches": 363157,
+          "length_ratio_pred_to_ref": 1.038
+        },
+        "word_edits": {
+          "total_edits": 50968,
+          "ref_words": 92442,
+          "pred_words": 92661,
+          "insertions": 3044,
+          "deletions": 2825,
+          "substitutions": 45099,
+          "matches": 44518,
+          "length_ratio_pred_to_ref": 1.0024
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 339.52,
+          "pred_chars_median": 338,
+          "pred_chars_p95": 388.0,
+          "pred_chars_max": 455,
+          "pred_words_mean": 63.51,
+          "pred_words_median": 63,
+          "pred_words_max": 81
+        },
+        "mean_latency_ms_per_sample": 1258.085,
+        "total_eval_seconds": 1835.55
+      },
+      "enhanced_pipeline_v2_code_switched_raw_norm": {
+        "samples": 1459,
+        "cer": 0.294908,
+        "cer_95_bootstrap_ci": [
+          0.289508,
+          0.300329
+        ],
+        "wer": 0.511975,
+        "wer_95_bootstrap_ci": [
+          0.505589,
+          0.517921
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.002626
+        ],
+        "char_edits": {
+          "total_edits": 140742,
+          "ref_chars": 477240,
+          "pred_chars": 496597,
+          "insertions": 31386,
+          "deletions": 12029,
+          "substitutions": 97327,
+          "matches": 367884,
+          "length_ratio_pred_to_ref": 1.0406
+        },
+        "word_edits": {
+          "total_edits": 47328,
+          "ref_words": 92442,
+          "pred_words": 92661,
+          "insertions": 3061,
+          "deletions": 2842,
+          "substitutions": 41425,
+          "matches": 48175,
+          "length_ratio_pred_to_ref": 1.0024
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 340.37,
+          "pred_chars_median": 339,
+          "pred_chars_p95": 389.1,
+          "pred_chars_max": 537,
+          "pred_words_mean": 63.51,
+          "pred_words_median": 63,
+          "pred_words_max": 81
+        },
+        "mean_latency_ms_per_sample": 1258.085,
+        "total_eval_seconds": 1835.55
+      }
+    },
+    "length_gt_80_words": {
+      "rule_based": {
+        "samples": 294,
+        "cer": 0.371893,
+        "cer_95_bootstrap_ci": [
+          0.367398,
+          0.376607
+        ],
+        "wer": 1.139863,
+        "wer_95_bootstrap_ci": [
+          1.126889,
+          1.15162
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.012898
+        ],
+        "char_edits": {
+          "total_edits": 39884,
+          "ref_chars": 107246,
+          "pred_chars": 130823,
+          "insertions": 25100,
+          "deletions": 1523,
+          "substitutions": 13261,
+          "matches": 92462,
+          "length_ratio_pred_to_ref": 1.2198
+        },
+        "word_edits": {
+          "total_edits": 22135,
+          "ref_words": 19419,
+          "pred_words": 24896,
+          "insertions": 5489,
+          "deletions": 12,
+          "substitutions": 16634,
+          "matches": 2773,
+          "length_ratio_pred_to_ref": 1.282
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 444.98,
+          "pred_chars_median": 443.0,
+          "pred_chars_p95": 493.7,
+          "pred_chars_max": 751,
+          "pred_words_mean": 84.68,
+          "pred_words_median": 84.0,
+          "pred_words_max": 118
+        },
+        "mean_latency_ms_per_sample": 0.593,
+        "total_eval_seconds": 0.17
+      },
+      "seq2seq_lstm": {
+        "samples": 294,
+        "cer": 0.920174,
+        "cer_95_bootstrap_ci": [
+          0.827723,
+          1.014014
+        ],
+        "wer": 1.268912,
+        "wer_95_bootstrap_ci": [
+          1.156599,
+          1.381239
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.012898
+        ],
+        "char_edits": {
+          "total_edits": 98685,
+          "ref_chars": 107246,
+          "pred_chars": 169299,
+          "insertions": 70288,
+          "deletions": 8235,
+          "substitutions": 20162,
+          "matches": 78849,
+          "length_ratio_pred_to_ref": 1.5786
+        },
+        "word_edits": {
+          "total_edits": 24641,
+          "ref_words": 19419,
+          "pred_words": 31533,
+          "insertions": 13227,
+          "deletions": 1113,
+          "substitutions": 10301,
+          "matches": 8005,
+          "length_ratio_pred_to_ref": 1.6238
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 575.85,
+          "pred_chars_median": 370.0,
+          "pred_chars_p95": 1100.0,
+          "pred_chars_max": 1598,
+          "pred_words_mean": 107.26,
+          "pred_words_median": 70.0,
+          "pred_words_max": 421
+        },
+        "mean_latency_ms_per_sample": 19.143,
+        "total_eval_seconds": 5.63,
+        "eos_count": 203,
+        "eos_rate": 0.690476
+      },
+      "byt5_short_pilot": {
+        "samples": 294,
+        "cer": 0.707476,
+        "cer_95_bootstrap_ci": [
+          0.697646,
+          0.716686
+        ],
+        "wer": 0.84958,
+        "wer_95_bootstrap_ci": [
+          0.840779,
+          0.85729
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.012898
+        ],
+        "char_edits": {
+          "total_edits": 75874,
+          "ref_chars": 107246,
+          "pred_chars": 37391,
+          "insertions": 586,
+          "deletions": 70441,
+          "substitutions": 4847,
+          "matches": 31958,
+          "length_ratio_pred_to_ref": 0.3486
+        },
+        "word_edits": {
+          "total_edits": 16498,
+          "ref_words": 19419,
+          "pred_words": 6996,
+          "insertions": 131,
+          "deletions": 12554,
+          "substitutions": 3813,
+          "matches": 3052,
+          "length_ratio_pred_to_ref": 0.3603
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 127.18,
+          "pred_chars_median": 129.5,
+          "pred_chars_p95": 177.0,
+          "pred_chars_max": 194,
+          "pred_words_mean": 23.8,
+          "pred_words_median": 24.0,
+          "pred_words_max": 48
+        },
+        "mean_latency_ms_per_sample": 222.662,
+        "total_eval_seconds": 65.46,
+        "eos_count": 258,
+        "eos_rate": 0.877551
+      },
+      "byt5_short_expanded_selected": {
+        "samples": 294,
+        "cer": 0.600563,
+        "cer_95_bootstrap_ci": [
+          0.591506,
+          0.609882
+        ],
+        "wer": 0.736392,
+        "wer_95_bootstrap_ci": [
+          0.725183,
+          0.747246
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.012898
+        ],
+        "char_edits": {
+          "total_edits": 64408,
+          "ref_chars": 107246,
+          "pred_chars": 47550,
+          "insertions": 691,
+          "deletions": 60387,
+          "substitutions": 3330,
+          "matches": 43529,
+          "length_ratio_pred_to_ref": 0.4434
+        },
+        "word_edits": {
+          "total_edits": 14300,
+          "ref_words": 19419,
+          "pred_words": 8985,
+          "insertions": 195,
+          "deletions": 10629,
+          "substitutions": 3476,
+          "matches": 5314,
+          "length_ratio_pred_to_ref": 0.4627
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 161.73,
+          "pred_chars_median": 175.0,
+          "pred_chars_p95": 183.35,
+          "pred_chars_max": 194,
+          "pred_words_mean": 30.56,
+          "pred_words_median": 32.0,
+          "pred_words_max": 42
+        },
+        "mean_latency_ms_per_sample": 227.315,
+        "total_eval_seconds": 66.83,
+        "eos_count": 105,
+        "eos_rate": 0.357143
+      },
+      "enhanced_pipeline_v2_normalized": {
+        "samples": 294,
+        "cer": 0.300132,
+        "cer_95_bootstrap_ci": [
+          0.28772,
+          0.314525
+        ],
+        "wer": 0.582419,
+        "wer_95_bootstrap_ci": [
+          0.565331,
+          0.601302
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.012898
+        ],
+        "char_edits": {
+          "total_edits": 32188,
+          "ref_chars": 107246,
+          "pred_chars": 112784,
+          "insertions": 7770,
+          "deletions": 2232,
+          "substitutions": 22186,
+          "matches": 82828,
+          "length_ratio_pred_to_ref": 1.0516
+        },
+        "word_edits": {
+          "total_edits": 11310,
+          "ref_words": 19419,
+          "pred_words": 20689,
+          "insertions": 1463,
+          "deletions": 193,
+          "substitutions": 9654,
+          "matches": 9572,
+          "length_ratio_pred_to_ref": 1.0654
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 383.62,
+          "pred_chars_median": 380.0,
+          "pred_chars_p95": 430.7,
+          "pred_chars_max": 687,
+          "pred_words_mean": 70.37,
+          "pred_words_median": 70.0,
+          "pred_words_max": 108
+        },
+        "mean_latency_ms_per_sample": 1258.085,
+        "total_eval_seconds": 369.88
+      },
+      "enhanced_pipeline_v2_code_switched_raw_norm": {
+        "samples": 294,
+        "cer": 0.292766,
+        "cer_95_bootstrap_ci": [
+          0.28028,
+          0.307245
+        ],
+        "wer": 0.549719,
+        "wer_95_bootstrap_ci": [
+          0.531501,
+          0.570452
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.012898
+        ],
+        "char_edits": {
+          "total_edits": 31398,
+          "ref_chars": 107246,
+          "pred_chars": 112914,
+          "insertions": 7800,
+          "deletions": 2132,
+          "substitutions": 21466,
+          "matches": 83648,
+          "length_ratio_pred_to_ref": 1.0529
+        },
+        "word_edits": {
+          "total_edits": 10675,
+          "ref_words": 19419,
+          "pred_words": 20689,
+          "insertions": 1464,
+          "deletions": 194,
+          "substitutions": 9017,
+          "matches": 10208,
+          "length_ratio_pred_to_ref": 1.0654
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 384.06,
+          "pred_chars_median": 380.5,
+          "pred_chars_p95": 430.7,
+          "pred_chars_max": 697,
+          "pred_words_mean": 70.37,
+          "pred_words_median": 70.0,
+          "pred_words_max": 108
+        },
+        "mean_latency_ms_per_sample": 1258.085,
+        "total_eval_seconds": 369.88
+      }
+    },
+    "ref_pure_arabic_no_latin": {
+      "rule_based": {
+        "samples": 1538,
+        "cer": 0.361972,
+        "cer_95_bootstrap_ci": [
+          0.359751,
+          0.3644
+        ],
+        "wer": 0.999623,
+        "wer_95_bootstrap_ci": [
+          0.993422,
+          1.006236
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.002491
+        ],
+        "char_edits": {
+          "total_edits": 184956,
+          "ref_chars": 510968,
+          "pred_chars": 612334,
+          "insertions": 111091,
+          "deletions": 9725,
+          "substitutions": 64140,
+          "matches": 437103,
+          "length_ratio_pred_to_ref": 1.1984
+        },
+        "word_edits": {
+          "total_edits": 98027,
+          "ref_words": 98064,
+          "pred_words": 113564,
+          "insertions": 16175,
+          "deletions": 675,
+          "substitutions": 81177,
+          "matches": 16212,
+          "length_ratio_pred_to_ref": 1.1581
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 398.14,
+          "pred_chars_median": 397.0,
+          "pred_chars_p95": 463.0,
+          "pred_chars_max": 751,
+          "pred_words_mean": 73.84,
+          "pred_words_median": 74.0,
+          "pred_words_max": 118
+        },
+        "mean_latency_ms_per_sample": 0.593,
+        "total_eval_seconds": 0.91
+      },
+      "seq2seq_lstm": {
+        "samples": 1538,
+        "cer": 0.917658,
+        "cer_95_bootstrap_ci": [
+          0.869135,
+          0.973277
+        ],
+        "wer": 1.237804,
+        "wer_95_bootstrap_ci": [
+          1.181728,
+          1.301307
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.002491
+        ],
+        "char_edits": {
+          "total_edits": 468894,
+          "ref_chars": 510968,
+          "pred_chars": 828194,
+          "insertions": 354539,
+          "deletions": 37313,
+          "substitutions": 77042,
+          "matches": 396613,
+          "length_ratio_pred_to_ref": 1.6208
+        },
+        "word_edits": {
+          "total_edits": 121384,
+          "ref_words": 98064,
+          "pred_words": 160070,
+          "insertions": 68818,
+          "deletions": 6812,
+          "substitutions": 45754,
+          "matches": 45498,
+          "length_ratio_pred_to_ref": 1.6323
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 538.49,
+          "pred_chars_median": 337.0,
+          "pred_chars_p95": 1072.0,
+          "pred_chars_max": 1598,
+          "pred_words_mean": 104.08,
+          "pred_words_median": 65.0,
+          "pred_words_max": 521
+        },
+        "mean_latency_ms_per_sample": 19.143,
+        "total_eval_seconds": 29.44,
+        "eos_count": 1079,
+        "eos_rate": 0.70156
+      },
+      "byt5_short_pilot": {
+        "samples": 1538,
+        "cer": 0.677189,
+        "cer_95_bootstrap_ci": [
+          0.672504,
+          0.681651
+        ],
+        "wer": 0.824298,
+        "wer_95_bootstrap_ci": [
+          0.820119,
+          0.828282
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.002491
+        ],
+        "char_edits": {
+          "total_edits": 346022,
+          "ref_chars": 510968,
+          "pred_chars": 196898,
+          "insertions": 2967,
+          "deletions": 317037,
+          "substitutions": 26018,
+          "matches": 167913,
+          "length_ratio_pred_to_ref": 0.3853
+        },
+        "word_edits": {
+          "total_edits": 80834,
+          "ref_words": 98064,
+          "pred_words": 38258,
+          "insertions": 503,
+          "deletions": 60309,
+          "substitutions": 20022,
+          "matches": 17733,
+          "length_ratio_pred_to_ref": 0.3901
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 128.02,
+          "pred_chars_median": 129.5,
+          "pred_chars_p95": 178.0,
+          "pred_chars_max": 211,
+          "pred_words_mean": 24.88,
+          "pred_words_median": 25.0,
+          "pred_words_max": 89
+        },
+        "mean_latency_ms_per_sample": 222.662,
+        "total_eval_seconds": 342.45,
+        "eos_count": 1304,
+        "eos_rate": 0.847854
+      },
+      "byt5_short_expanded_selected": {
+        "samples": 1538,
+        "cer": 0.559501,
+        "cer_95_bootstrap_ci": [
+          0.554874,
+          0.563997
+        ],
+        "wer": 0.700114,
+        "wer_95_bootstrap_ci": [
+          0.695282,
+          0.704834
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.002491
+        ],
+        "char_edits": {
+          "total_edits": 285887,
+          "ref_chars": 510968,
+          "pred_chars": 247680,
+          "insertions": 3185,
+          "deletions": 266473,
+          "substitutions": 16229,
+          "matches": 228266,
+          "length_ratio_pred_to_ref": 0.4847
+        },
+        "word_edits": {
+          "total_edits": 68656,
+          "ref_words": 98064,
+          "pred_words": 48449,
+          "insertions": 711,
+          "deletions": 50326,
+          "substitutions": 17619,
+          "matches": 30119,
+          "length_ratio_pred_to_ref": 0.4941
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 161.04,
+          "pred_chars_median": 176.0,
+          "pred_chars_p95": 182.0,
+          "pred_chars_max": 202,
+          "pred_words_mean": 31.5,
+          "pred_words_median": 33.0,
+          "pred_words_max": 48
+        },
+        "mean_latency_ms_per_sample": 227.315,
+        "total_eval_seconds": 349.61,
+        "eos_count": 589,
+        "eos_rate": 0.382965
+      },
+      "enhanced_pipeline_v2_normalized": {
+        "samples": 1538,
+        "cer": 0.302964,
+        "cer_95_bootstrap_ci": [
+          0.297704,
+          0.30825
+        ],
+        "wer": 0.560777,
+        "wer_95_bootstrap_ci": [
+          0.554396,
+          0.567131
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.002491
+        ],
+        "char_edits": {
+          "total_edits": 154805,
+          "ref_chars": 510968,
+          "pred_chars": 531628,
+          "insertions": 33751,
+          "deletions": 13091,
+          "substitutions": 107963,
+          "matches": 389914,
+          "length_ratio_pred_to_ref": 1.0404
+        },
+        "word_edits": {
+          "total_edits": 54992,
+          "ref_words": 98064,
+          "pred_words": 99086,
+          "insertions": 3913,
+          "deletions": 2891,
+          "substitutions": 48188,
+          "matches": 46985,
+          "length_ratio_pred_to_ref": 1.0104
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 345.66,
+          "pred_chars_median": 344.0,
+          "pred_chars_p95": 402.0,
+          "pred_chars_max": 687,
+          "pred_words_mean": 64.43,
+          "pred_words_median": 64.5,
+          "pred_words_max": 108
+        },
+        "mean_latency_ms_per_sample": 1258.085,
+        "total_eval_seconds": 1934.93
+      },
+      "enhanced_pipeline_v2_code_switched_raw_norm": {
+        "samples": 1538,
+        "cer": 0.2936,
+        "cer_95_bootstrap_ci": [
+          0.288169,
+          0.299107
+        ],
+        "wer": 0.521863,
+        "wer_95_bootstrap_ci": [
+          0.514945,
+          0.528513
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.002491
+        ],
+        "char_edits": {
+          "total_edits": 150020,
+          "ref_chars": 510968,
+          "pred_chars": 532593,
+          "insertions": 33936,
+          "deletions": 12311,
+          "substitutions": 103773,
+          "matches": 394884,
+          "length_ratio_pred_to_ref": 1.0423
+        },
+        "word_edits": {
+          "total_edits": 51176,
+          "ref_words": 98064,
+          "pred_words": 99086,
+          "insertions": 3929,
+          "deletions": 2907,
+          "substitutions": 44340,
+          "matches": 50817,
+          "length_ratio_pred_to_ref": 1.0104
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 346.29,
+          "pred_chars_median": 344.5,
+          "pred_chars_p95": 402.15,
+          "pred_chars_max": 697,
+          "pred_words_mean": 64.43,
+          "pred_words_median": 64.5,
+          "pred_words_max": 108
+        },
+        "mean_latency_ms_per_sample": 1258.085,
+        "total_eval_seconds": 1934.93
+      }
+    },
+    "ref_contains_latin_code_switched": {
+      "rule_based": {
+        "samples": 262,
+        "cer": 0.380011,
+        "cer_95_bootstrap_ci": [
+          0.373496,
+          0.387747
+        ],
+        "wer": 0.9603,
+        "wer_95_bootstrap_ci": [
+          0.946647,
+          0.974251
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.01445
+        ],
+        "char_edits": {
+          "total_edits": 33216,
+          "ref_chars": 87408,
+          "pred_chars": 101787,
+          "insertions": 16919,
+          "deletions": 2540,
+          "substitutions": 13757,
+          "matches": 71111,
+          "length_ratio_pred_to_ref": 1.1645
+        },
+        "word_edits": {
+          "total_edits": 16013,
+          "ref_words": 16675,
+          "pred_words": 18701,
+          "insertions": 2212,
+          "deletions": 186,
+          "substitutions": 13615,
+          "matches": 2874,
+          "length_ratio_pred_to_ref": 1.1215
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 388.5,
+          "pred_chars_median": 387.0,
+          "pred_chars_p95": 450.95,
+          "pred_chars_max": 483,
+          "pred_words_mean": 71.38,
+          "pred_words_median": 71.0,
+          "pred_words_max": 89
+        },
+        "mean_latency_ms_per_sample": 0.593,
+        "total_eval_seconds": 0.16
+      },
+      "seq2seq_lstm": {
+        "samples": 262,
+        "cer": 1.071023,
+        "cer_95_bootstrap_ci": [
+          0.938788,
+          1.202984
+        ],
+        "wer": 1.351964,
+        "wer_95_bootstrap_ci": [
+          1.210688,
+          1.501275
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.01445
+        ],
+        "char_edits": {
+          "total_edits": 93616,
+          "ref_chars": 87408,
+          "pred_chars": 149402,
+          "insertions": 69598,
+          "deletions": 7604,
+          "substitutions": 16414,
+          "matches": 63390,
+          "length_ratio_pred_to_ref": 1.7092
+        },
+        "word_edits": {
+          "total_edits": 22544,
+          "ref_words": 16675,
+          "pred_words": 28234,
+          "insertions": 13044,
+          "deletions": 1485,
+          "substitutions": 8015,
+          "matches": 7175,
+          "length_ratio_pred_to_ref": 1.6932
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 570.24,
+          "pred_chars_median": 337.5,
+          "pred_chars_p95": 1099.8,
+          "pred_chars_max": 1598,
+          "pred_words_mean": 107.76,
+          "pred_words_median": 63.5,
+          "pred_words_max": 328
+        },
+        "mean_latency_ms_per_sample": 19.143,
+        "total_eval_seconds": 5.02,
+        "eos_count": 172,
+        "eos_rate": 0.656489
+      },
+      "byt5_short_pilot": {
+        "samples": 262,
+        "cer": 0.700611,
+        "cer_95_bootstrap_ci": [
+          0.69043,
+          0.710391
+        ],
+        "wer": 0.832624,
+        "wer_95_bootstrap_ci": [
+          0.822279,
+          0.843906
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.01445
+        ],
+        "char_edits": {
+          "total_edits": 61239,
+          "ref_chars": 87408,
+          "pred_chars": 31479,
+          "insertions": 414,
+          "deletions": 56343,
+          "substitutions": 4482,
+          "matches": 26583,
+          "length_ratio_pred_to_ref": 0.3601
+        },
+        "word_edits": {
+          "total_edits": 13884,
+          "ref_words": 16675,
+          "pred_words": 6102,
+          "insertions": 109,
+          "deletions": 10682,
+          "substitutions": 3093,
+          "matches": 2900,
+          "length_ratio_pred_to_ref": 0.3659
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 120.15,
+          "pred_chars_median": 120.0,
+          "pred_chars_p95": 176.95,
+          "pred_chars_max": 269,
+          "pred_words_mean": 23.29,
+          "pred_words_median": 23.0,
+          "pred_words_max": 112
+        },
+        "mean_latency_ms_per_sample": 222.662,
+        "total_eval_seconds": 58.34,
+        "eos_count": 237,
+        "eos_rate": 0.90458
+      },
+      "byt5_short_expanded_selected": {
+        "samples": 262,
+        "cer": 0.57235,
+        "cer_95_bootstrap_ci": [
+          0.560889,
+          0.583778
+        ],
+        "wer": 0.704288,
+        "wer_95_bootstrap_ci": [
+          0.692778,
+          0.71623
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.01445
+        ],
+        "char_edits": {
+          "total_edits": 50028,
+          "ref_chars": 87408,
+          "pred_chars": 41600,
+          "insertions": 536,
+          "deletions": 46344,
+          "substitutions": 3148,
+          "matches": 37916,
+          "length_ratio_pred_to_ref": 0.4759
+        },
+        "word_edits": {
+          "total_edits": 11744,
+          "ref_words": 16675,
+          "pred_words": 8039,
+          "insertions": 90,
+          "deletions": 8726,
+          "substitutions": 2928,
+          "matches": 5021,
+          "length_ratio_pred_to_ref": 0.4821
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 158.78,
+          "pred_chars_median": 176.0,
+          "pred_chars_p95": 187.0,
+          "pred_chars_max": 200,
+          "pred_words_mean": 30.68,
+          "pred_words_median": 33.0,
+          "pred_words_max": 43
+        },
+        "mean_latency_ms_per_sample": 227.315,
+        "total_eval_seconds": 59.56,
+        "eos_count": 117,
+        "eos_rate": 0.446565
+      },
+      "enhanced_pipeline_v2_normalized": {
+        "samples": 262,
+        "cer": 0.316882,
+        "cer_95_bootstrap_ci": [
+          0.305236,
+          0.330359
+        ],
+        "wer": 0.554423,
+        "wer_95_bootstrap_ci": [
+          0.541103,
+          0.569395
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.01445
+        ],
+        "char_edits": {
+          "total_edits": 27698,
+          "ref_chars": 87408,
+          "pred_chars": 90068,
+          "insertions": 5668,
+          "deletions": 3008,
+          "substitutions": 19022,
+          "matches": 65378,
+          "length_ratio_pred_to_ref": 1.0304
+        },
+        "word_edits": {
+          "total_edits": 9245,
+          "ref_words": 16675,
+          "pred_words": 16679,
+          "insertions": 616,
+          "deletions": 612,
+          "substitutions": 8017,
+          "matches": 8046,
+          "length_ratio_pred_to_ref": 1.0002
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 343.77,
+          "pred_chars_median": 342.0,
+          "pred_chars_p95": 394.9,
+          "pred_chars_max": 499,
+          "pred_words_mean": 63.66,
+          "pred_words_median": 63.0,
+          "pred_words_max": 75
+        },
+        "mean_latency_ms_per_sample": 1258.085,
+        "total_eval_seconds": 329.62
+      },
+      "enhanced_pipeline_v2_code_switched_raw_norm": {
+        "samples": 262,
+        "cer": 0.312065,
+        "cer_95_bootstrap_ci": [
+          0.299881,
+          0.326778
+        ],
+        "wer": 0.522159,
+        "wer_95_bootstrap_ci": [
+          0.508606,
+          0.536968
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.01445
+        ],
+        "char_edits": {
+          "total_edits": 27277,
+          "ref_chars": 87408,
+          "pred_chars": 90570,
+          "insertions": 5994,
+          "deletions": 2832,
+          "substitutions": 18451,
+          "matches": 66125,
+          "length_ratio_pred_to_ref": 1.0362
+        },
+        "word_edits": {
+          "total_edits": 8707,
+          "ref_words": 16675,
+          "pred_words": 16679,
+          "insertions": 620,
+          "deletions": 616,
+          "substitutions": 7471,
+          "matches": 8588,
+          "length_ratio_pred_to_ref": 1.0002
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 345.69,
+          "pred_chars_median": 343.0,
+          "pred_chars_p95": 398.9,
+          "pred_chars_max": 537,
+          "pred_words_mean": 63.66,
+          "pred_words_median": 63.0,
+          "pred_words_max": 75
+        },
+        "mean_latency_ms_per_sample": 1258.085,
+        "total_eval_seconds": 329.62
+      }
+    },
+    "direction_franco_to_arabic": {
+      "rule_based": {
+        "samples": 867,
+        "cer": 0.363896,
+        "cer_95_bootstrap_ci": [
+          0.361004,
+          0.366894
+        ],
+        "wer": 0.99228,
+        "wer_95_bootstrap_ci": [
+          0.983895,
+          1.000652
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.004411
+        ],
+        "char_edits": {
+          "total_edits": 104866,
+          "ref_chars": 288176,
+          "pred_chars": 344133,
+          "insertions": 61589,
+          "deletions": 5632,
+          "substitutions": 37645,
+          "matches": 244899,
+          "length_ratio_pred_to_ref": 1.1942
+        },
+        "word_edits": {
+          "total_edits": 54882,
+          "ref_words": 55309,
+          "pred_words": 63666,
+          "insertions": 8788,
+          "deletions": 431,
+          "substitutions": 45663,
+          "matches": 9215,
+          "length_ratio_pred_to_ref": 1.1511
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 396.92,
+          "pred_chars_median": 396,
+          "pred_chars_p95": 459.0,
+          "pred_chars_max": 552,
+          "pred_words_mean": 73.43,
+          "pred_words_median": 73,
+          "pred_words_max": 104
+        },
+        "mean_latency_ms_per_sample": 0.593,
+        "total_eval_seconds": 0.51
+      },
+      "seq2seq_lstm": {
+        "samples": 867,
+        "cer": 0.906172,
+        "cer_95_bootstrap_ci": [
+          0.841571,
+          0.978764
+        ],
+        "wer": 1.231554,
+        "wer_95_bootstrap_ci": [
+          1.157837,
+          1.313556
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.004411
+        ],
+        "char_edits": {
+          "total_edits": 261137,
+          "ref_chars": 288176,
+          "pred_chars": 463557,
+          "insertions": 196638,
+          "deletions": 21257,
+          "substitutions": 43242,
+          "matches": 223677,
+          "length_ratio_pred_to_ref": 1.6086
+        },
+        "word_edits": {
+          "total_edits": 68116,
+          "ref_words": 55309,
+          "pred_words": 90160,
+          "insertions": 38795,
+          "deletions": 3944,
+          "substitutions": 25377,
+          "matches": 25988,
+          "length_ratio_pred_to_ref": 1.6301
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 534.67,
+          "pred_chars_median": 335,
+          "pred_chars_p95": 1072.0,
+          "pred_chars_max": 1598,
+          "pred_words_mean": 103.99,
+          "pred_words_median": 64,
+          "pred_words_max": 521
+        },
+        "mean_latency_ms_per_sample": 19.143,
+        "total_eval_seconds": 16.6,
+        "eos_count": 610,
+        "eos_rate": 0.703576
+      },
+      "byt5_short_pilot": {
+        "samples": 867,
+        "cer": 0.677891,
+        "cer_95_bootstrap_ci": [
+          0.671642,
+          0.683756
+        ],
+        "wer": 0.822651,
+        "wer_95_bootstrap_ci": [
+          0.817048,
+          0.828287
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.004411
+        ],
+        "char_edits": {
+          "total_edits": 195352,
+          "ref_chars": 288176,
+          "pred_chars": 110840,
+          "insertions": 1629,
+          "deletions": 178965,
+          "substitutions": 14758,
+          "matches": 94453,
+          "length_ratio_pred_to_ref": 0.3846
+        },
+        "word_edits": {
+          "total_edits": 45500,
+          "ref_words": 55309,
+          "pred_words": 21668,
+          "insertions": 343,
+          "deletions": 33984,
+          "substitutions": 11173,
+          "matches": 10152,
+          "length_ratio_pred_to_ref": 0.3918
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 127.84,
+          "pred_chars_median": 130,
+          "pred_chars_p95": 178.0,
+          "pred_chars_max": 269,
+          "pred_words_mean": 24.99,
+          "pred_words_median": 25,
+          "pred_words_max": 112
+        },
+        "mean_latency_ms_per_sample": 222.662,
+        "total_eval_seconds": 193.05,
+        "eos_count": 734,
+        "eos_rate": 0.846597
+      },
+      "byt5_short_expanded_selected": {
+        "samples": 867,
+        "cer": 0.560862,
+        "cer_95_bootstrap_ci": [
+          0.554716,
+          0.567292
+        ],
+        "wer": 0.701803,
+        "wer_95_bootstrap_ci": [
+          0.695369,
+          0.708338
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.004411
+        ],
+        "char_edits": {
+          "total_edits": 161627,
+          "ref_chars": 288176,
+          "pred_chars": 139846,
+          "insertions": 1752,
+          "deletions": 150082,
+          "substitutions": 9793,
+          "matches": 128301,
+          "length_ratio_pred_to_ref": 0.4853
+        },
+        "word_edits": {
+          "total_edits": 38816,
+          "ref_words": 55309,
+          "pred_words": 27222,
+          "insertions": 398,
+          "deletions": 28485,
+          "substitutions": 9933,
+          "matches": 16891,
+          "length_ratio_pred_to_ref": 0.4922
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 161.3,
+          "pred_chars_median": 176,
+          "pred_chars_p95": 183.0,
+          "pred_chars_max": 196,
+          "pred_words_mean": 31.4,
+          "pred_words_median": 33,
+          "pred_words_max": 48
+        },
+        "mean_latency_ms_per_sample": 227.315,
+        "total_eval_seconds": 197.08,
+        "eos_count": 332,
+        "eos_rate": 0.38293
+      },
+      "enhanced_pipeline_v2_normalized": {
+        "samples": 867,
+        "cer": 0.303259,
+        "cer_95_bootstrap_ci": [
+          0.296673,
+          0.309699
+        ],
+        "wer": 0.556383,
+        "wer_95_bootstrap_ci": [
+          0.547971,
+          0.564143
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.004411
+        ],
+        "char_edits": {
+          "total_edits": 87392,
+          "ref_chars": 288176,
+          "pred_chars": 299441,
+          "insertions": 18765,
+          "deletions": 7500,
+          "substitutions": 61127,
+          "matches": 219549,
+          "length_ratio_pred_to_ref": 1.0391
+        },
+        "word_edits": {
+          "total_edits": 30773,
+          "ref_words": 55309,
+          "pred_words": 55726,
+          "insertions": 2088,
+          "deletions": 1671,
+          "substitutions": 27014,
+          "matches": 26624,
+          "length_ratio_pred_to_ref": 1.0075
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 345.38,
+          "pred_chars_median": 344,
+          "pred_chars_p95": 398.0,
+          "pred_chars_max": 469,
+          "pred_words_mean": 64.27,
+          "pred_words_median": 64,
+          "pred_words_max": 85
+        },
+        "mean_latency_ms_per_sample": 1258.085,
+        "total_eval_seconds": 1090.76
+      },
+      "enhanced_pipeline_v2_code_switched_raw_norm": {
+        "samples": 867,
+        "cer": 0.294792,
+        "cer_95_bootstrap_ci": [
+          0.287868,
+          0.301876
+        ],
+        "wer": 0.51789,
+        "wer_95_bootstrap_ci": [
+          0.50898,
+          0.526342
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.004411
+        ],
+        "char_edits": {
+          "total_edits": 84952,
+          "ref_chars": 288176,
+          "pred_chars": 300316,
+          "insertions": 19170,
+          "deletions": 7030,
+          "substitutions": 58752,
+          "matches": 222394,
+          "length_ratio_pred_to_ref": 1.0421
+        },
+        "word_edits": {
+          "total_edits": 28644,
+          "ref_words": 55309,
+          "pred_words": 55726,
+          "insertions": 2099,
+          "deletions": 1682,
+          "substitutions": 24863,
+          "matches": 28764,
+          "length_ratio_pred_to_ref": 1.0075
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 346.39,
+          "pred_chars_median": 344,
+          "pred_chars_p95": 400.0,
+          "pred_chars_max": 537,
+          "pred_words_mean": 64.27,
+          "pred_words_median": 64,
+          "pred_words_max": 85
+        },
+        "mean_latency_ms_per_sample": 1258.085,
+        "total_eval_seconds": 1090.76
+      }
+    },
+    "direction_arabic_to_franco": {
+      "rule_based": {
+        "samples": 933,
+        "cer": 0.365268,
+        "cer_95_bootstrap_ci": [
+          0.36203,
+          0.368335
+        ],
+        "wer": 0.995423,
+        "wer_95_bootstrap_ci": [
+          0.987437,
+          1.003446
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.0041
+        ],
+        "char_edits": {
+          "total_edits": 113306,
+          "ref_chars": 310200,
+          "pred_chars": 369988,
+          "insertions": 66421,
+          "deletions": 6633,
+          "substitutions": 40252,
+          "matches": 263315,
+          "length_ratio_pred_to_ref": 1.1927
+        },
+        "word_edits": {
+          "total_edits": 59158,
+          "ref_words": 59430,
+          "pred_words": 68599,
+          "insertions": 9599,
+          "deletions": 430,
+          "substitutions": 49129,
+          "matches": 9871,
+          "length_ratio_pred_to_ref": 1.1543
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 396.56,
+          "pred_chars_median": 396,
+          "pred_chars_p95": 462.4,
+          "pred_chars_max": 751,
+          "pred_words_mean": 73.53,
+          "pred_words_median": 73,
+          "pred_words_max": 118
+        },
+        "mean_latency_ms_per_sample": 0.593,
+        "total_eval_seconds": 0.55
+      },
+      "seq2seq_lstm": {
+        "samples": 933,
+        "cer": 0.971544,
+        "cer_95_bootstrap_ci": [
+          0.904534,
+          1.031701
+        ],
+        "wer": 1.275652,
+        "wer_95_bootstrap_ci": [
+          1.204686,
+          1.340577
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.0041
+        ],
+        "char_edits": {
+          "total_edits": 301373,
+          "ref_chars": 310200,
+          "pred_chars": 514039,
+          "insertions": 227499,
+          "deletions": 23660,
+          "substitutions": 50214,
+          "matches": 236326,
+          "length_ratio_pred_to_ref": 1.6571
+        },
+        "word_edits": {
+          "total_edits": 75812,
+          "ref_words": 59430,
+          "pred_words": 98144,
+          "insertions": 43067,
+          "deletions": 4353,
+          "substitutions": 28392,
+          "matches": 26685,
+          "length_ratio_pred_to_ref": 1.6514
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 550.95,
+          "pred_chars_median": 339,
+          "pred_chars_p95": 1096.0,
+          "pred_chars_max": 1598,
+          "pred_words_mean": 105.19,
+          "pred_words_median": 65,
+          "pred_words_max": 471
+        },
+        "mean_latency_ms_per_sample": 19.143,
+        "total_eval_seconds": 17.86,
+        "eos_count": 641,
+        "eos_rate": 0.687031
+      },
+      "byt5_short_pilot": {
+        "samples": 933,
+        "cer": 0.683137,
+        "cer_95_bootstrap_ci": [
+          0.677015,
+          0.689051
+        ],
+        "wer": 0.828168,
+        "wer_95_bootstrap_ci": [
+          0.822634,
+          0.833231
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.0041
+        ],
+        "char_edits": {
+          "total_edits": 211909,
+          "ref_chars": 310200,
+          "pred_chars": 117537,
+          "insertions": 1752,
+          "deletions": 194415,
+          "substitutions": 15742,
+          "matches": 100043,
+          "length_ratio_pred_to_ref": 0.3789
+        },
+        "word_edits": {
+          "total_edits": 49218,
+          "ref_words": 59430,
+          "pred_words": 22692,
+          "insertions": 269,
+          "deletions": 37007,
+          "substitutions": 11942,
+          "matches": 10481,
+          "length_ratio_pred_to_ref": 0.3818
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 125.98,
+          "pred_chars_median": 128,
+          "pred_chars_p95": 177.4,
+          "pred_chars_max": 211,
+          "pred_words_mean": 24.32,
+          "pred_words_median": 24,
+          "pred_words_max": 64
+        },
+        "mean_latency_ms_per_sample": 222.662,
+        "total_eval_seconds": 207.74,
+        "eos_count": 807,
+        "eos_rate": 0.864952
+      },
+      "byt5_short_expanded_selected": {
+        "samples": 933,
+        "cer": 0.561857,
+        "cer_95_bootstrap_ci": [
+          0.55574,
+          0.567602
+        ],
+        "wer": 0.699714,
+        "wer_95_bootstrap_ci": [
+          0.693221,
+          0.706011
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.0041
+        ],
+        "char_edits": {
+          "total_edits": 174288,
+          "ref_chars": 310200,
+          "pred_chars": 149434,
+          "insertions": 1969,
+          "deletions": 162735,
+          "substitutions": 9584,
+          "matches": 137881,
+          "length_ratio_pred_to_ref": 0.4817
+        },
+        "word_edits": {
+          "total_edits": 41584,
+          "ref_words": 59430,
+          "pred_words": 29266,
+          "insertions": 403,
+          "deletions": 30567,
+          "substitutions": 10614,
+          "matches": 18249,
+          "length_ratio_pred_to_ref": 0.4924
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 160.17,
+          "pred_chars_median": 176,
+          "pred_chars_p95": 183.0,
+          "pred_chars_max": 202,
+          "pred_words_mean": 31.37,
+          "pred_words_median": 33,
+          "pred_words_max": 48
+        },
+        "mean_latency_ms_per_sample": 227.315,
+        "total_eval_seconds": 212.09,
+        "eos_count": 374,
+        "eos_rate": 0.400857
+      },
+      "enhanced_pipeline_v2_normalized": {
+        "samples": 933,
+        "cer": 0.306612,
+        "cer_95_bootstrap_ci": [
+          0.299455,
+          0.313617
+        ],
+        "wer": 0.563083,
+        "wer_95_bootstrap_ci": [
+          0.554963,
+          0.571391
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.0041
+        ],
+        "char_edits": {
+          "total_edits": 95111,
+          "ref_chars": 310200,
+          "pred_chars": 322255,
+          "insertions": 20654,
+          "deletions": 8599,
+          "substitutions": 65858,
+          "matches": 235743,
+          "length_ratio_pred_to_ref": 1.0389
+        },
+        "word_edits": {
+          "total_edits": 33464,
+          "ref_words": 59430,
+          "pred_words": 60039,
+          "insertions": 2441,
+          "deletions": 1832,
+          "substitutions": 29191,
+          "matches": 28407,
+          "length_ratio_pred_to_ref": 1.0102
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 345.4,
+          "pred_chars_median": 343,
+          "pred_chars_p95": 404.4,
+          "pred_chars_max": 687,
+          "pred_words_mean": 64.35,
+          "pred_words_median": 64,
+          "pred_words_max": 108
+        },
+        "mean_latency_ms_per_sample": 1258.085,
+        "total_eval_seconds": 1173.79
+      },
+      "enhanced_pipeline_v2_code_switched_raw_norm": {
+        "samples": 933,
+        "cer": 0.297695,
+        "cer_95_bootstrap_ci": [
+          0.290566,
+          0.304701
+        ],
+        "wer": 0.525644,
+        "wer_95_bootstrap_ci": [
+          0.516328,
+          0.534423
+        ],
+        "exact_match": 0.0,
+        "exact_match_count": 0,
+        "exact_match_95_wilson_ci": [
+          0.0,
+          0.0041
+        ],
+        "char_edits": {
+          "total_edits": 92345,
+          "ref_chars": 310200,
+          "pred_chars": 322847,
+          "insertions": 20760,
+          "deletions": 8113,
+          "substitutions": 63472,
+          "matches": 238615,
+          "length_ratio_pred_to_ref": 1.0408
+        },
+        "word_edits": {
+          "total_edits": 31239,
+          "ref_words": 59430,
+          "pred_words": 60039,
+          "insertions": 2450,
+          "deletions": 1841,
+          "substitutions": 26948,
+          "matches": 30641,
+          "length_ratio_pred_to_ref": 1.0102
+        },
+        "output_length_stats": {
+          "pred_chars_mean": 346.03,
+          "pred_chars_median": 344,
+          "pred_chars_p95": 405.0,
+          "pred_chars_max": 697,
+          "pred_words_mean": 64.35,
+          "pred_words_median": 64,
+          "pred_words_max": 108
+        },
+        "mean_latency_ms_per_sample": 1258.085,
+        "total_eval_seconds": 1173.79
+      }
+    }
+  }
+}

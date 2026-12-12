@@ -1,0 +1,52 @@
+{
+  "phase": "08B",
+  "status": "complete",
+  "stage": "phase_08b_complete",
+  "updated_at_utc": "2026-12-12T16:08:00Z",
+  "live_servers": {
+    "backend_pid_stub": 22252,
+    "backend_url": "http://127.0.0.1:8000",
+    "frontend_pid": 13324,
+    "frontend_url": "http://localhost:5173"
+  },
+  "completed_stages": [
+    "stage_1_audit",
+    "stage_2_investigations",
+    "stage_3_backend_refinements",
+    "stage_4_frontend_refinements",
+    "stage_5_tests_and_cdp_browser_qa",
+    "stage_6_reports_and_handover"
+  ],
+  "verification_summary": {
+    "python_pytest_passed": 59,
+    "python_pytest_failed": 0,
+    "python_pytest_warnings": 2,
+    "vitest_passed": 16,
+    "vitest_failed": 0,
+    "tsc_passed": true,
+    "eslint_passed": true,
+    "vite_build_passed": true,
+    "cdp_browser_passed": true,
+    "cdp_viewports_checked": 40,
+    "cdp_screenshots_captured": 13,
+    "live_http_e2e_assertions_passed": 70,
+    "baseline_hashes_checked": 19,
+    "baseline_hash_diffs": 0,
+    "extended_hashes_checked": 18
+  },
+  "artifacts_created": [
+    "docs/SENTIMENT_RELIABILITY_REPORT.md",
+    "docs/FRANCO_INTENT_ERROR_PROPAGATION_REPORT.md",
+    "docs/FINAL_UI_REFINEMENT_REPORT.md",
+    "docs/PHASE_08B_FAILURE_ANALYSIS.md",
+    "docs/PHASE_08B_IMPLEMENTATION_REPORT.md",
+    "docs/PHASE_08B_PROGRESS.md",
+    "results/refinement/phase08b_progress.json",
+    "results/refinement/before_live_http_baseline.json",
+    "results/refinement/sentiment_reliability_analysis.json",
+    "results/refinement/franco_intent_propagation_analysis.json",
+    "results/refinement/after_live_http_comparison.json",
+    "results/refinement/phase08b_artifact_manifest.json",
+    "results/refinement/browser_qa_report.json"
+  ]
+}

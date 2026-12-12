@@ -1,0 +1,46 @@
+{
+  "dataset_name": "ASTD",
+  "raw_dir": "data/raw/sentiment/astd",
+  "processed_dir": "data/processed/sentiment",
+  "splits_dir": "data/splits/sentiment",
+  "reports_dir": "reports/sentiment",
+  "models_dir": "models/sentiment",
+  "results_dir": "results/sentiment",
+  "random_seed": 42,
+  "split_ratios": {
+    "train": 0.8,
+    "validation": 0.1,
+    "test": 0.1
+  },
+  "canonical_labels": [
+    "POSITIVE",
+    "NEGATIVE",
+    "MIXED",
+    "OBJECTIVE"
+  ],
+  "raw_to_canonical_label": {
+    "POS": "POSITIVE",
+    "NEG": "NEGATIVE",
+    "NEUTRAL": "MIXED",
+    "OBJ": "OBJECTIVE"
+  },
+  "label_semantics_notes": {
+    "POS": "Subjective positive sentiment",
+    "NEG": "Subjective negative sentiment",
+    "NEUTRAL": "Subjective mixed sentiment (mapped to MIXED per EMNLP 2015 paper count=832 and AraTweet.py/README semantics; NOT objective/neutral)",
+    "OBJ": "Objective / factual statements without subjective sentiment"
+  },
+  "preprocessing": {
+    "nfkc_normalize": true,
+    "strip_diacritics": true,
+    "strip_tatweel": true,
+    "split_hashtag_underscores": true,
+    "collapse_arabic_elongation_to": 2,
+    "preserve_negation": true,
+    "preserve_intensifiers": true,
+    "preserve_emojis": true,
+    "preserve_emotion_punctuation": true,
+    "preserve_contrast_markers": true,
+    "remove_stopwords": false
+  }
+}

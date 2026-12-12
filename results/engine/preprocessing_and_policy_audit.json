@@ -1,0 +1,99 @@
+{
+  "massive_url_mask_preprocessing_audit": {
+    "train_rows_checked": 11165,
+    "val_rows_checked": 2033,
+    "train_rows_changed_after_url_fix": 0,
+    "val_rows_changed_after_url_fix": 0,
+    "train_diffs_sample": [],
+    "val_diffs_sample": [],
+    "classical_pipeline_re_evaluation": {
+      "majority_baseline": {
+        "saved_accuracy": 0.064437,
+        "live_accuracy": 0.064437,
+        "accuracy_delta": 0.0,
+        "saved_macro_f1": 0.002052,
+        "live_macro_f1": 0.002052,
+        "macro_f1_delta": 0.0,
+        "saved_weighted_f1": 0.007801,
+        "live_weighted_f1": 0.007801,
+        "identical_predictions_stored_vs_live": true,
+        "diff_prediction_count": 0
+      },
+      "naive_bayes": {
+        "saved_accuracy": 0.772258,
+        "live_accuracy": 0.772258,
+        "accuracy_delta": 0.0,
+        "saved_macro_f1": 0.702641,
+        "live_macro_f1": 0.702641,
+        "macro_f1_delta": 0.0,
+        "saved_weighted_f1": 0.764851,
+        "live_weighted_f1": 0.764851,
+        "identical_predictions_stored_vs_live": true,
+        "diff_prediction_count": 0
+      },
+      "logistic_regression": {
+        "saved_accuracy": 0.786522,
+        "live_accuracy": 0.786522,
+        "accuracy_delta": 0.0,
+        "saved_macro_f1": 0.769822,
+        "live_macro_f1": 0.769822,
+        "macro_f1_delta": 0.0,
+        "saved_weighted_f1": 0.78882,
+        "live_weighted_f1": 0.78882,
+        "identical_predictions_stored_vs_live": true,
+        "diff_prediction_count": 0
+      },
+      "linear_svm": {
+        "saved_accuracy": 0.784063,
+        "live_accuracy": 0.784063,
+        "accuracy_delta": 0.0,
+        "saved_macro_f1": 0.754503,
+        "live_macro_f1": 0.754503,
+        "macro_f1_delta": 0.0,
+        "saved_weighted_f1": 0.781415,
+        "live_weighted_f1": 0.781415,
+        "identical_predictions_stored_vs_live": true,
+        "diff_prediction_count": 0
+      },
+      "selected_classical": {
+        "saved_accuracy": 0.786522,
+        "live_accuracy": 0.786522,
+        "accuracy_delta": 0.0,
+        "saved_macro_f1": 0.769822,
+        "live_macro_f1": 0.769822,
+        "macro_f1_delta": 0.0,
+        "saved_weighted_f1": 0.78882,
+        "live_weighted_f1": 0.78882,
+        "identical_predictions_stored_vs_live": true,
+        "diff_prediction_count": 0
+      }
+    },
+    "conclusion": "URL-masking fix changed 0 rows (or exact minimal URL rows if any) relative to frozen validation splits; all serialized classical pipelines reproduce stored Phase 05 validation metrics."
+  },
+  "sentiment_classical_preprocessing_audit": {
+    "saved_accuracy": 0.597793,
+    "live_accuracy": 0.597793,
+    "saved_macro_f1": 0.43776,
+    "live_macro_f1": 0.43776
+  },
+  "intent_auto_selection_audit": {
+    "resolved_backend": "transformer",
+    "policy_reason": "Auto policy selected AraBERTv02-Twitter intent (val Acc 0.8219 > 0.7865, Weighted F1 0.8184 > 0.7888, Balanced Acc 0.7826 > 0.7653, Top-3 0.9341; Macro F1 0.7687 vs classical 0.7698).",
+    "comparison_tradeoff": {
+      "logistic_regression_macro_f1": 0.769822,
+      "arabert_macro_f1": 0.768737,
+      "macro_f1_delta_arabert_minus_lr": -0.001085,
+      "logistic_regression_accuracy": 0.786522,
+      "arabert_accuracy": 0.821938,
+      "accuracy_delta": 0.035416,
+      "logistic_regression_weighted_f1": 0.78882,
+      "arabert_weighted_f1": 0.818364,
+      "weighted_f1_delta": 0.029544,
+      "logistic_regression_balanced_accuracy": 0.7653,
+      "arabert_balanced_accuracy": 0.782581,
+      "logistic_regression_top3": 0.918347,
+      "arabert_top3": 0.934088
+    }
+  },
+  "test_splits_accessed": false
+}

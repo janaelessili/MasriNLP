@@ -1,0 +1,54 @@
+{
+  "phase": "08",
+  "status": "PHASE 08 PARTIALLY COMPLETE",
+  "updated_at_utc": "2026-12-12T13:52:00Z",
+  "frontend_url": "http://localhost:5173",
+  "backend_url": "http://127.0.0.1:8000",
+  "toolchain": {
+    "node": "v24.14.0",
+    "npm": "11.9.0",
+    "installed_npm_packages": 378,
+    "react": "18.3.1",
+    "typescript": "5.7.2",
+    "vite": "5.4.21",
+    "tailwindcss": "3.4.17",
+    "recharts": "2.15.1",
+    "lucide_react": "0.468.0",
+    "vitest": "2.1.8"
+  },
+  "checks": {
+    "typecheck": "passed",
+    "eslint": "passed",
+    "vitest": {
+      "files_passed": 2,
+      "tests_passed": 13,
+      "tests_failed": 0
+    },
+    "vite_build": {
+      "passed": true,
+      "duration_s": 3.12
+    },
+    "live_fullstack_e2e": {
+      "passed": true,
+      "assertions_passed": 70,
+      "artifact": "results/frontend/live_fullstack_e2e.json",
+      "cuda_allocated_mib": 2190.62,
+      "cuda_reserved_mib": 2380.0,
+      "process_rss_mib": 6756.82
+    },
+    "python_pytest": {
+      "passed": 56,
+      "failed": 0,
+      "warnings": 2,
+      "duration_s": 288.82
+    },
+    "baseline_sha256_integrity": {
+      "checked": 19,
+      "diffs": 0
+    },
+    "chrome_devtools_visual_qa": {
+      "status": "unavailable",
+      "reason": "Could not find DevToolsActivePort for chrome (ENOENT); heavyweight Playwright/Chromium download avoided per storage constraints"
+    }
+  }
+}

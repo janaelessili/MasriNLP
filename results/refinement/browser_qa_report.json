@@ -1,0 +1,340 @@
+{
+  "captured_utc": "2026-12-12T19:50:11.491Z",
+  "browser_executable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "frontend_url": "http://localhost:5173",
+  "viewport_overflow_checks": [
+    {
+      "route": "/",
+      "viewport": "desktop_1440",
+      "scrollWidth": 1425,
+      "innerWidth": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "viewport": "laptop_1280",
+      "scrollWidth": 1265,
+      "innerWidth": 1280,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "viewport": "tablet_768",
+      "scrollWidth": 753,
+      "innerWidth": 768,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "viewport": "mobile_390",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "viewport": "mobile_360",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false
+    },
+    {
+      "route": "/workspace",
+      "viewport": "desktop_1440",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/workspace",
+      "viewport": "laptop_1280",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false
+    },
+    {
+      "route": "/workspace",
+      "viewport": "tablet_768",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflow": false
+    },
+    {
+      "route": "/workspace",
+      "viewport": "mobile_390",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false
+    },
+    {
+      "route": "/workspace",
+      "viewport": "mobile_360",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false
+    },
+    {
+      "route": "/franco",
+      "viewport": "desktop_1440",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/franco",
+      "viewport": "laptop_1280",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false
+    },
+    {
+      "route": "/franco",
+      "viewport": "tablet_768",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflow": false
+    },
+    {
+      "route": "/franco",
+      "viewport": "mobile_390",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false
+    },
+    {
+      "route": "/franco",
+      "viewport": "mobile_360",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false
+    },
+    {
+      "route": "/text-processing",
+      "viewport": "desktop_1440",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/text-processing",
+      "viewport": "laptop_1280",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false
+    },
+    {
+      "route": "/text-processing",
+      "viewport": "tablet_768",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflow": false
+    },
+    {
+      "route": "/text-processing",
+      "viewport": "mobile_390",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false
+    },
+    {
+      "route": "/text-processing",
+      "viewport": "mobile_360",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false
+    },
+    {
+      "route": "/sentiment",
+      "viewport": "desktop_1440",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/sentiment",
+      "viewport": "laptop_1280",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false
+    },
+    {
+      "route": "/sentiment",
+      "viewport": "tablet_768",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflow": false
+    },
+    {
+      "route": "/sentiment",
+      "viewport": "mobile_390",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false
+    },
+    {
+      "route": "/sentiment",
+      "viewport": "mobile_360",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false
+    },
+    {
+      "route": "/intent",
+      "viewport": "desktop_1440",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/intent",
+      "viewport": "laptop_1280",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false
+    },
+    {
+      "route": "/intent",
+      "viewport": "tablet_768",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflow": false
+    },
+    {
+      "route": "/intent",
+      "viewport": "mobile_390",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false
+    },
+    {
+      "route": "/intent",
+      "viewport": "mobile_360",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false
+    },
+    {
+      "route": "/laboratory",
+      "viewport": "desktop_1440",
+      "scrollWidth": 1425,
+      "innerWidth": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/laboratory",
+      "viewport": "laptop_1280",
+      "scrollWidth": 1265,
+      "innerWidth": 1280,
+      "overflow": false
+    },
+    {
+      "route": "/laboratory",
+      "viewport": "tablet_768",
+      "scrollWidth": 753,
+      "innerWidth": 768,
+      "overflow": false
+    },
+    {
+      "route": "/laboratory",
+      "viewport": "mobile_390",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false
+    },
+    {
+      "route": "/laboratory",
+      "viewport": "mobile_360",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false
+    },
+    {
+      "route": "/settings",
+      "viewport": "desktop_1440",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/settings",
+      "viewport": "laptop_1280",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false
+    },
+    {
+      "route": "/settings",
+      "viewport": "tablet_768",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflow": false
+    },
+    {
+      "route": "/settings",
+      "viewport": "mobile_390",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false
+    },
+    {
+      "route": "/settings",
+      "viewport": "mobile_360",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false
+    }
+  ],
+  "functional_checks": {
+    "overview_friendly_names": {
+      "has_intent_friendly_name": true,
+      "no_raw_intent_key": true
+    },
+    "arabic_rtl_dark_toggle": {
+      "dir": "rtl",
+      "lang": "ar",
+      "dark": true,
+      "textOk": true
+    },
+    "empty_validation_ok": true,
+    "oversized_validation_ok": true,
+    "workspace_franco_natiga": {
+      "has_normalized": true,
+      "no_misleading_retained": true,
+      "no_redundant_sentiment": true
+    },
+    "workspace_mixed_sentiment": {
+      "has_uncertain_banner": true,
+      "no_objective_duplicate": true
+    },
+    "workspace_oos_ar_dark": {
+      "has_oos_headline": true,
+      "has_banking_explanation": true,
+      "hides_raw_send_email_until_expanded": true
+    },
+    "intent_catalog_60": true,
+    "laboratory_independent_test": true,
+    "settings_persisted_device": "cpu",
+    "offline_banner_and_recovery": {
+      "offline_banner_shown": true,
+      "recovered_online": true
+    }
+  },
+  "screenshots": [
+    "F:\\MNU\\Lvl 400\\NLP\\MasriNLP\\reports\\frontend\\screenshots\\01_overview_en_light_1440.png",
+    "F:\\MNU\\Lvl 400\\NLP\\MasriNLP\\reports\\frontend\\screenshots\\02_overview_ar_dark_1440.png",
+    "F:\\MNU\\Lvl 400\\NLP\\MasriNLP\\reports\\frontend\\screenshots\\12_mobile_overview_360.png",
+    "F:\\MNU\\Lvl 400\\NLP\\MasriNLP\\reports\\frontend\\screenshots\\03_workspace_franco_result_en_light_1440.png",
+    "F:\\MNU\\Lvl 400\\NLP\\MasriNLP\\reports\\frontend\\screenshots\\04_workspace_mixed_uncertain_en_light_1440.png",
+    "F:\\MNU\\Lvl 400\\NLP\\MasriNLP\\reports\\frontend\\screenshots\\05_workspace_oos_ar_dark_1440.png",
+    "F:\\MNU\\Lvl 400\\NLP\\MasriNLP\\reports\\frontend\\screenshots\\13_mobile_workspace_390.png",
+    "F:\\MNU\\Lvl 400\\NLP\\MasriNLP\\reports\\frontend\\screenshots\\06_franco_converter_en_light_1440.png",
+    "F:\\MNU\\Lvl 400\\NLP\\MasriNLP\\reports\\frontend\\screenshots\\07_text_processing_norm_en_light_1440.png",
+    "F:\\MNU\\Lvl 400\\NLP\\MasriNLP\\reports\\frontend\\screenshots\\08_sentiment_compare_en_light_1440.png",
+    "F:\\MNU\\Lvl 400\\NLP\\MasriNLP\\reports\\frontend\\screenshots\\09_intent_catalog_en_light_1440.png",
+    "F:\\MNU\\Lvl 400\\NLP\\MasriNLP\\reports\\frontend\\screenshots\\10_laboratory_en_dark_1440.png",
+    "F:\\MNU\\Lvl 400\\NLP\\MasriNLP\\reports\\frontend\\screenshots\\11_settings_en_light_1440.png"
+  ],
+  "console_errors": [],
+  "uncaught_exceptions": [],
+  "passed": true
+}

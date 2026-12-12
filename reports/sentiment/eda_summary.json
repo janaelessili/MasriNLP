@@ -1,0 +1,386 @@
+{
+  "raw_total_samples": 10006,
+  "cleaned_total_samples": 9973,
+  "removed_rows_count": 33,
+  "removed_reason_counts": {
+    "conflicting_content_key_label": 23,
+    "aggressive_norm_duplicate": 8,
+    "conflicting_aggressive_norm_label": 2
+  },
+  "raw_original_label_counts": {
+    "OBJ": 6691,
+    "NEG": 1684,
+    "NEUTRAL": 832,
+    "POS": 799
+  },
+  "raw_canonical_label_counts": {
+    "POSITIVE": 799,
+    "NEGATIVE": 1684,
+    "MIXED": 832,
+    "OBJECTIVE": 6691
+  },
+  "cleaned_canonical_label_counts": {
+    "POSITIVE": 793,
+    "NEGATIVE": 1678,
+    "MIXED": 829,
+    "OBJECTIVE": 6673
+  },
+  "split_sizes": {
+    "train": 7979,
+    "validation": 997,
+    "test": 997
+  },
+  "split_class_counts": {
+    "train": {
+      "POSITIVE": 635,
+      "NEGATIVE": 1342,
+      "MIXED": 663,
+      "OBJECTIVE": 5339
+    },
+    "validation": {
+      "POSITIVE": 79,
+      "NEGATIVE": 168,
+      "MIXED": 83,
+      "OBJECTIVE": 667
+    },
+    "test": {
+      "POSITIVE": 79,
+      "NEGATIVE": 168,
+      "MIXED": 83,
+      "OBJECTIVE": 667
+    }
+  },
+  "all_leakage_checks_passed": true,
+  "class_imbalance_analysis": {
+    "train_counts": {
+      "POSITIVE": 635,
+      "NEGATIVE": 1342,
+      "MIXED": 663,
+      "OBJECTIVE": 5339
+    },
+    "majority_to_minority_ratio": 8.408,
+    "minority_class": "POSITIVE",
+    "majority_class": "OBJECTIVE",
+    "balanced_class_weights_train": {
+      "POSITIVE": 3.1413,
+      "NEGATIVE": 1.4864,
+      "MIXED": 3.0087,
+      "OBJECTIVE": 0.3736
+    }
+  },
+  "vocabulary_and_coverage_train_to_val": {
+    "train_unique_words": 33096,
+    "train_total_word_tokens": 120021,
+    "train_singleton_words": 21942,
+    "train_unique_chars": 200,
+    "val_total_word_tokens": 15233,
+    "val_word_token_coverage_pct": 79.92,
+    "val_unique_words": 7437,
+    "val_unique_word_coverage_pct": 61.3,
+    "val_char_token_coverage_pct": 99.99
+  },
+  "class_linguistics_cleaned": {
+    "POSITIVE": {
+      "count": 793,
+      "char_mean": 78.23,
+      "char_median": 80.0,
+      "word_mean": 13.61,
+      "word_median": 14.0,
+      "negation_pct": 15.01,
+      "contrast_pct": 3.66,
+      "emoji_pct": 3.03,
+      "hashtag_pct": 51.45
+    },
+    "NEGATIVE": {
+      "count": 1678,
+      "char_mean": 93.43,
+      "char_median": 100.0,
+      "word_mean": 16.04,
+      "word_median": 17.0,
+      "negation_pct": 28.01,
+      "contrast_pct": 6.62,
+      "emoji_pct": 0.3,
+      "hashtag_pct": 38.02
+    },
+    "MIXED": {
+      "count": 829,
+      "char_mean": 102.85,
+      "char_median": 110.0,
+      "word_mean": 17.76,
+      "word_median": 19.0,
+      "negation_pct": 32.21,
+      "contrast_pct": 9.53,
+      "emoji_pct": 0.72,
+      "hashtag_pct": 38.12
+    },
+    "OBJECTIVE": {
+      "count": 6673,
+      "char_mean": 79.47,
+      "char_median": 80.0,
+      "word_mean": 13.36,
+      "word_median": 13.0,
+      "negation_pct": 15.24,
+      "contrast_pct": 3.28,
+      "emoji_pct": 1.23,
+      "hashtag_pct": 52.78
+    }
+  },
+  "top_15_words_by_class_train": {
+    "POSITIVE": [
+      {
+        "token": "في",
+        "count": 182
+      },
+      {
+        "token": "من",
+        "count": 159
+      },
+      {
+        "token": "الله",
+        "count": 91
+      },
+      {
+        "token": "على",
+        "count": 87
+      },
+      {
+        "token": "مصر",
+        "count": 69
+      },
+      {
+        "token": "يا",
+        "count": 62
+      },
+      {
+        "token": "فى",
+        "count": 50
+      },
+      {
+        "token": "كل",
+        "count": 47
+      },
+      {
+        "token": "لا",
+        "count": 37
+      },
+      {
+        "token": "عن",
+        "count": 37
+      },
+      {
+        "token": "...",
+        "count": 36
+      },
+      {
+        "token": "هو",
+        "count": 34
+      },
+      {
+        "token": "ما",
+        "count": 34
+      },
+      {
+        "token": "أن",
+        "count": 33
+      },
+      {
+        "token": "!",
+        "count": 32
+      }
+    ],
+    "NEGATIVE": [
+      {
+        "token": "من",
+        "count": 413
+      },
+      {
+        "token": "في",
+        "count": 372
+      },
+      {
+        "token": "على",
+        "count": 267
+      },
+      {
+        "token": "مصر",
+        "count": 191
+      },
+      {
+        "token": "فى",
+        "count": 154
+      },
+      {
+        "token": "لا",
+        "count": 130
+      },
+      {
+        "token": "عن",
+        "count": 112
+      },
+      {
+        "token": "ان",
+        "count": 96
+      },
+      {
+        "token": "كل",
+        "count": 90
+      },
+      {
+        "token": "ما",
+        "count": 86
+      },
+      {
+        "token": "مش",
+        "count": 85
+      },
+      {
+        "token": "الانقلاب",
+        "count": 84
+      },
+      {
+        "token": "مرسي",
+        "count": 83
+      },
+      {
+        "token": "مع",
+        "count": 81
+      },
+      {
+        "token": "أن",
+        "count": 80
+      }
+    ],
+    "MIXED": [
+      {
+        "token": "من",
+        "count": 233
+      },
+      {
+        "token": "في",
+        "count": 208
+      },
+      {
+        "token": "على",
+        "count": 123
+      },
+      {
+        "token": "مصر",
+        "count": 82
+      },
+      {
+        "token": "لا",
+        "count": 76
+      },
+      {
+        "token": "ان",
+        "count": 67
+      },
+      {
+        "token": "مرسي",
+        "count": 61
+      },
+      {
+        "token": "مع",
+        "count": 58
+      },
+      {
+        "token": "؟",
+        "count": 56
+      },
+      {
+        "token": "عن",
+        "count": 53
+      },
+      {
+        "token": "كل",
+        "count": 50
+      },
+      {
+        "token": "مش",
+        "count": 49
+      },
+      {
+        "token": "أن",
+        "count": 49
+      },
+      {
+        "token": "فى",
+        "count": 49
+      },
+      {
+        "token": "ما",
+        "count": 49
+      }
+    ],
+    "OBJECTIVE": [
+      {
+        "token": "في",
+        "count": 1408
+      },
+      {
+        "token": "من",
+        "count": 1247
+      },
+      {
+        "token": "على",
+        "count": 874
+      },
+      {
+        "token": "مصر",
+        "count": 534
+      },
+      {
+        "token": "فى",
+        "count": 396
+      },
+      {
+        "token": "...",
+        "count": 382
+      },
+      {
+        "token": "مع",
+        "count": 358
+      },
+      {
+        "token": "عن",
+        "count": 353
+      },
+      {
+        "token": "؟",
+        "count": 309
+      },
+      {
+        "token": "الله",
+        "count": 281
+      },
+      {
+        "token": "لا",
+        "count": 277
+      },
+      {
+        "token": "أن",
+        "count": 269
+      },
+      {
+        "token": "ما",
+        "count": 233
+      },
+      {
+        "token": "اليوم",
+        "count": 223
+      },
+      {
+        "token": "بعد",
+        "count": 192
+      }
+    ]
+  },
+  "generated_charts": [
+    "reports/sentiment/class_distribution_original_vs_cleaned.png",
+    "reports/sentiment/split_class_distribution.png",
+    "reports/sentiment/text_length_distributions.png",
+    "reports/sentiment/duplicate_removal_stats.png",
+    "reports/sentiment/most_frequent_words_by_class.png"
+  ],
+  "test_split_accessed_for_vocab": false
+}

@@ -1,0 +1,1315 @@
+{
+  "benchmark_file": "data/custom/phase04a_sentiment_dev_benchmark.json",
+  "benchmark_sha256": "e70bde5910e1d7a238e7df311ae8ccf2481477e66288917ac7f3fa79888e04d1",
+  "manifest_sha256_verified": true,
+  "note": "Authored Phase 04A development benchmark evaluated on Phase 04B AraBERTv02-Twitter (NOT independent test data).",
+  "model_name": "exp_b_weighted_ce",
+  "model_dir": "models/sentiment/arabert_twitter",
+  "device_used": "cuda",
+  "simultaneous_gpu_footprint": {
+    "cuda_available": true,
+    "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "total_vram_mib": 6143.5,
+    "free_vram_before_mib": 4649.0,
+    "byt5_only_allocated_mib": 1148.38,
+    "byt5_plus_arabert_allocated_mib": 1665.0,
+    "byt5_plus_arabert_reserved_mib": 1806.0,
+    "peak_combined_inference_allocated_mib": 1683.59,
+    "peak_combined_inference_reserved_mib": 1810.0,
+    "free_vram_with_both_resident_mib": 2467.0,
+    "both_fit_on_cuda": true,
+    "sample_verified_output": {
+      "original_text": "el app el gedeed saree3 gdn wel design bta3o gameel",
+      "processed_text": "ال app الجديد صريع جدن وال design بتاعه جميل",
+      "sentiment": "POSITIVE",
+      "model_name": "exp_b_weighted_ce",
+      "class_scores": {
+        "POSITIVE": 0.573537,
+        "NEGATIVE": 0.17385,
+        "MIXED": 0.094176,
+        "OBJECTIVE": 0.158437
+      },
+      "score_type": "softmax_probability",
+      "warnings": [],
+      "processing_time_ms": 2786.04,
+      "is_simulation": false
+    }
+  },
+  "overall": {
+    "count": 96,
+    "accuracy": 0.760417,
+    "macro_f1": 0.739538,
+    "weighted_f1": 0.739538,
+    "per_class": {
+      "POSITIVE": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.888889,
+        "support": 24
+      },
+      "NEGATIVE": {
+        "precision": 0.888889,
+        "recall": 0.666667,
+        "f1": 0.761905,
+        "support": 24
+      },
+      "MIXED": {
+        "precision": 1.0,
+        "recall": 0.375,
+        "f1": 0.545455,
+        "support": 24
+      },
+      "OBJECTIVE": {
+        "precision": 0.615385,
+        "recall": 1.0,
+        "f1": 0.761905,
+        "support": 24
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "POSITIVE",
+        "NEGATIVE",
+        "MIXED",
+        "OBJECTIVE"
+      ],
+      "matrix": [
+        [
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          16,
+          0,
+          6
+        ],
+        [
+          4,
+          2,
+          9,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          24
+        ]
+      ]
+    }
+  },
+  "by_input_mode": {
+    "arabic": {
+      "count": 32,
+      "accuracy": 0.8125,
+      "macro_f1": 0.799415,
+      "weighted_f1": 0.799415,
+      "per_class": {
+        "POSITIVE": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.888889,
+          "support": 8
+        },
+        "NEGATIVE": {
+          "precision": 0.857143,
+          "recall": 0.75,
+          "f1": 0.8,
+          "support": 8
+        },
+        "MIXED": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.666667,
+          "support": 8
+        },
+        "OBJECTIVE": {
+          "precision": 0.727273,
+          "recall": 1.0,
+          "f1": 0.842105,
+          "support": 8
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "POSITIVE",
+          "NEGATIVE",
+          "MIXED",
+          "OBJECTIVE"
+        ],
+        "matrix": [
+          [
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            6,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            4,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            8
+          ]
+        ]
+      },
+      "mean_latency_ms": 6.007
+    },
+    "franco": {
+      "count": 32,
+      "accuracy": 0.8125,
+      "macro_f1": 0.803175,
+      "weighted_f1": 0.803175,
+      "per_class": {
+        "POSITIVE": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.888889,
+          "support": 8
+        },
+        "NEGATIVE": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.857143,
+          "support": 8
+        },
+        "MIXED": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.666667,
+          "support": 8
+        },
+        "OBJECTIVE": {
+          "precision": 0.666667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "support": 8
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "POSITIVE",
+          "NEGATIVE",
+          "MIXED",
+          "OBJECTIVE"
+        ],
+        "matrix": [
+          [
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            6,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            4,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            8
+          ]
+        ]
+      },
+      "mean_latency_ms": 393.362
+    },
+    "arabic_english": {
+      "count": 16,
+      "accuracy": 0.625,
+      "macro_f1": 0.524675,
+      "weighted_f1": 0.524675,
+      "per_class": {
+        "POSITIVE": {
+          "precision": 0.666667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "support": 4
+        },
+        "NEGATIVE": {
+          "precision": 0.666667,
+          "recall": 0.5,
+          "f1": 0.571429,
+          "support": 4
+        },
+        "MIXED": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 4
+        },
+        "OBJECTIVE": {
+          "precision": 0.571429,
+          "recall": 1.0,
+          "f1": 0.727273,
+          "support": 4
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "POSITIVE",
+          "NEGATIVE",
+          "MIXED",
+          "OBJECTIVE"
+        ],
+        "matrix": [
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            4
+          ]
+        ]
+      },
+      "mean_latency_ms": 110.215
+    },
+    "franco_english": {
+      "count": 16,
+      "accuracy": 0.6875,
+      "macro_f1": 0.670513,
+      "weighted_f1": 0.670513,
+      "per_class": {
+        "POSITIVE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 4
+        },
+        "NEGATIVE": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.666667,
+          "support": 4
+        },
+        "MIXED": {
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1": 0.4,
+          "support": 4
+        },
+        "OBJECTIVE": {
+          "precision": 0.444444,
+          "recall": 1.0,
+          "f1": 0.615385,
+          "support": 4
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "POSITIVE",
+          "NEGATIVE",
+          "MIXED",
+          "OBJECTIVE"
+        ],
+        "matrix": [
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            4
+          ]
+        ]
+      },
+      "mean_latency_ms": 199.531
+    }
+  },
+  "by_phenomenon": {
+    "ambivalence": {
+      "count": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "celebration": {
+      "count": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    "code_switching": {
+      "count": 32,
+      "correct": 21,
+      "accuracy": 0.65625
+    },
+    "disappointment": {
+      "count": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    "emoji": {
+      "count": 13,
+      "correct": 11,
+      "accuracy": 0.846154
+    },
+    "factual_instruction": {
+      "count": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "factual_question": {
+      "count": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "factual_schedule": {
+      "count": 11,
+      "correct": 11,
+      "accuracy": 1.0
+    },
+    "factual_statement": {
+      "count": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    "gratitude": {
+      "count": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "intensifier": {
+      "count": 14,
+      "correct": 13,
+      "accuracy": 0.928571
+    },
+    "mixed_contrast": {
+      "count": 24,
+      "correct": 9,
+      "accuracy": 0.375
+    },
+    "negation": {
+      "count": 12,
+      "correct": 7,
+      "accuracy": 0.583333
+    },
+    "negation_litotes": {
+      "count": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "parallel_pair": {
+      "count": 32,
+      "correct": 25,
+      "accuracy": 0.78125
+    },
+    "sarcasm": {
+      "count": 2,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "slang": {
+      "count": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    }
+  },
+  "parallel_arabic_franco_consistency": {
+    "num_pairs": 16,
+    "exact_prediction_agreement_count": 15,
+    "exact_prediction_agreement_rate": 0.9375,
+    "both_correct_count": 12,
+    "both_correct_rate": 0.75,
+    "arabic_only_correct_count": 0,
+    "franco_only_correct_count": 1,
+    "both_wrong_count": 3,
+    "pairs": [
+      {
+        "pair_id": "pair_01",
+        "expected_sentiment": "POSITIVE",
+        "arabic_text": "المطعم ده أكله حلو أوي والخدمة ممتازة",
+        "arabic_processed": "المطعم ده أكله حلو أوي والخدمة ممتازة",
+        "arabic_pred": "POSITIVE",
+        "franco_text": "el mat3am da aklo 7elw awy wel khedma momtaza",
+        "franco_transliterated_processed": "المتعام ده اكله حلو أوي والخدمه ممتازه",
+        "franco_pred": "POSITIVE",
+        "agreement": true,
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_02",
+        "expected_sentiment": "POSITIVE",
+        "arabic_text": "الأستاذ شرحه بسيط ومفهوم جدا",
+        "arabic_processed": "الأستاذ شرحه بسيط ومفهوم جدا",
+        "arabic_pred": "POSITIVE",
+        "franco_text": "el ostaz shar7o baseet w mafhoom gedan",
+        "franco_transliterated_processed": "الاستاذ شرحه بسيط ومفهوم جدا",
+        "franco_pred": "POSITIVE",
+        "agreement": true,
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_03",
+        "expected_sentiment": "POSITIVE",
+        "arabic_text": "مبسوط جدا بالنتيجة، ربنا يوفقكم دايما",
+        "arabic_processed": "مبسوط جدا بالنتيجة ، ربنا يوفقكم دايما",
+        "arabic_pred": "POSITIVE",
+        "franco_text": "mabsoot gedan bel natega, rabena ywafa2kom dayman",
+        "franco_transliterated_processed": "مبسوط جدا بالناتجه , ربنا يوفقكم دايما",
+        "franco_pred": "POSITIVE",
+        "agreement": true,
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_04",
+        "expected_sentiment": "POSITIVE",
+        "arabic_text": "النهاردة يوم جميل والجو تحفة بجد 😊",
+        "arabic_processed": "النهاردة يوم جميل والجو تحفة بجد 😊",
+        "arabic_pred": "POSITIVE",
+        "franco_text": "el naharda yoom gameel wel gaw to7fa bgd 😊",
+        "franco_transliterated_processed": "النهاردة يوم جميل والجو تحفة بجد 😊",
+        "franco_pred": "POSITIVE",
+        "agreement": true,
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_05",
+        "expected_sentiment": "NEGATIVE",
+        "arabic_text": "الخدمة بطيئة ومش كويسة خالص",
+        "arabic_processed": "الخدمة بطيئة ومش كويسة خالص",
+        "arabic_pred": "NEGATIVE",
+        "franco_text": "el khedma bate2a w msh kwayesa khales",
+        "franco_transliterated_processed": "الخدمة بطيقة ومش كويسة خالص",
+        "franco_pred": "NEGATIVE",
+        "agreement": true,
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_06",
+        "expected_sentiment": "NEGATIVE",
+        "arabic_text": "دي أسوأ تجربة شفتها في حياتي، حاجة تقرف",
+        "arabic_processed": "دي أسوأ تجربة شفتها في حياتي ، حاجة تقرف",
+        "arabic_pred": "NEGATIVE",
+        "franco_text": "dy aswa2 tagroba shoftaha fy 7ayaty, 7aga te2ref",
+        "franco_transliterated_processed": "دي اسوء tagroba shoftaha fy حياتى , حاجة تقرف",
+        "franco_pred": "NEGATIVE",
+        "agreement": true,
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_07",
+        "expected_sentiment": "NEGATIVE",
+        "arabic_text": "النت بيقطع كل شوية والموضوع بقى مستفز أوي 😡",
+        "arabic_processed": "النت بيقطع كل شوية والموضوع بقى مستفز أوي 😡",
+        "arabic_pred": "NEGATIVE",
+        "franco_text": "el net by2ta3 kol shwaya wel mawdo3 ba2a mostafez awy 😡",
+        "franco_transliterated_processed": "النت بيقتع كل شوية والموضوع بقى مستفز أوي 😡",
+        "franco_pred": "NEGATIVE",
+        "agreement": true,
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_08",
+        "expected_sentiment": "NEGATIVE",
+        "arabic_text": "ضيعت وقتي على الفاضي ومحدش رد عليا",
+        "arabic_processed": "ضيعت وقتي على الفاضي ومحدش رد عليا",
+        "arabic_pred": "OBJECTIVE",
+        "franco_text": "daya3t wa2ty 3al fady w ma7adesh rad 3alaya",
+        "franco_transliterated_processed": "ديعت وقتى عالفاضى ومحدش رد عليا",
+        "franco_pred": "OBJECTIVE",
+        "agreement": true,
+        "status": "both_wrong"
+      },
+      {
+        "pair_id": "pair_09",
+        "expected_sentiment": "MIXED",
+        "arabic_text": "الأكل طعمه جميل بس الأسعار غالية أوي",
+        "arabic_processed": "الأكل طعمه جميل بس الأسعار غالية أوي",
+        "arabic_pred": "MIXED",
+        "franco_text": "el akl ta3mo gameel bs el as3ar ghalya awy",
+        "franco_transliterated_processed": "الاكل تعموا جميل بس الاسعار غالية أوي",
+        "franco_pred": "MIXED",
+        "agreement": true,
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_10",
+        "expected_sentiment": "MIXED",
+        "arabic_text": "الفندق نضيف ومريح لكن الموظفين معاملتهم وحشة",
+        "arabic_processed": "الفندق نضيف ومريح لكن الموظفين معاملتهم وحشة",
+        "arabic_pred": "NEGATIVE",
+        "franco_text": "el fondo2 nedeef w moree7 laken el mowazafeen mo3amlethom we7sha",
+        "franco_transliterated_processed": "الفندق نديف ومريح لكن الموظفين معملتهم وحشة",
+        "franco_pred": "MIXED",
+        "agreement": false,
+        "status": "franco_correct_arabic_wrong"
+      },
+      {
+        "pair_id": "pair_11",
+        "expected_sentiment": "MIXED",
+        "arabic_text": "الشنطة شكلها شيك بصراحة بس خامتها ضعيفة",
+        "arabic_processed": "الشنطة شكلها شيك بصراحة بس خامتها ضعيفة",
+        "arabic_pred": "OBJECTIVE",
+        "franco_text": "el shanta shaklaha sheek besara7a bs khametha da3eefa",
+        "franco_transliterated_processed": "ال shanta shaklaha شيك بصراحة بس خمتها دعيفة",
+        "franco_pred": "OBJECTIVE",
+        "agreement": true,
+        "status": "both_wrong"
+      },
+      {
+        "pair_id": "pair_12",
+        "expected_sentiment": "MIXED",
+        "arabic_text": "المحاضرة مفيدة شوية بس طويلة ومملة في الآخر",
+        "arabic_processed": "المحاضرة مفيدة شوية بس طويلة ومملة في الآخر",
+        "arabic_pred": "OBJECTIVE",
+        "franco_text": "el mo7adra mofeeda shwaya bs taweela w momella fel akher",
+        "franco_transliterated_processed": "المحدرة مفيدة شوية بس طويلة ومملة في الاخر",
+        "franco_pred": "OBJECTIVE",
+        "agreement": true,
+        "status": "both_wrong"
+      },
+      {
+        "pair_id": "pair_13",
+        "expected_sentiment": "OBJECTIVE",
+        "arabic_text": "المكتبة بتفتح من الساعة تسعة الصبح للساعة خمسة",
+        "arabic_processed": "المكتبة بتفتح من الساعة تسعة الصبح للساعة خمسة",
+        "arabic_pred": "OBJECTIVE",
+        "franco_text": "el maktaba btefta7 men el sa3a tes3a el sob7 lel sa3a khamsa",
+        "franco_transliterated_processed": "المكتبة بتفتح من الساعة تسعة الصبح للساعة خمسة",
+        "franco_pred": "OBJECTIVE",
+        "agreement": true,
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_14",
+        "expected_sentiment": "OBJECTIVE",
+        "arabic_text": "الامتحان هيكون يوم التلات الجاي في المدرج التاني",
+        "arabic_processed": "الامتحان هيكون يوم التلات الجاي في المدرج التاني",
+        "arabic_pred": "OBJECTIVE",
+        "franco_text": "el emte7an haykoon yoom el talat el gay fel modarag el tany",
+        "franco_transliterated_processed": "الامتحان هيكون يوم الطلات الجاى في المدرج التانى",
+        "franco_pred": "OBJECTIVE",
+        "agreement": true,
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_15",
+        "expected_sentiment": "OBJECTIVE",
+        "arabic_text": "هو القطر اللي رايح إسكندرية بيتحرك الساعة كام؟",
+        "arabic_processed": "هو القطر اللي رايح إسكندرية بيتحرك الساعة كام ؟",
+        "arabic_pred": "OBJECTIVE",
+        "franco_text": "howa el atr elly raye7 eskendereya byet7arak el sa3a kam?",
+        "franco_transliterated_processed": "هو الاطر اللي رايح اسكندرية بيتحرك الساعة كام ?",
+        "franco_pred": "OBJECTIVE",
+        "agreement": true,
+        "status": "both_correct"
+      },
+      {
+        "pair_id": "pair_16",
+        "expected_sentiment": "OBJECTIVE",
+        "arabic_text": "أنا رايح الجامعة دلوقتي وهقابل زمايلي هناك",
+        "arabic_processed": "أنا رايح الجامعة دلوقتي وهقابل زمايلي هناك",
+        "arabic_pred": "OBJECTIVE",
+        "franco_text": "ana raye7 el gam3a delwa2ty w ha2abel zamayly henak",
+        "franco_transliterated_processed": "أنا رايح الجامعة دلوقتي وهقابل زمايلى هناك",
+        "franco_pred": "OBJECTIVE",
+        "agreement": true,
+        "status": "both_correct"
+      }
+    ]
+  },
+  "latency_summary_ms": {
+    "overall_mean": 184.747,
+    "arabic_only_mean": 6.007,
+    "arabic_english_mean": 110.215,
+    "franco_mean": 393.362,
+    "franco_english_mean": 199.531
+  },
+  "phase04a_classical_comparison": {
+    "logistic_regression": {
+      "overall": {
+        "count": 96,
+        "accuracy": 0.479167,
+        "macro_f1": 0.451095,
+        "weighted_f1": 0.451095,
+        "per_class": {
+          "POSITIVE": {
+            "precision": 0.631579,
+            "recall": 0.5,
+            "f1": 0.55814,
+            "support": 24
+          },
+          "NEGATIVE": {
+            "precision": 0.636364,
+            "recall": 0.291667,
+            "f1": 0.4,
+            "support": 24
+          },
+          "MIXED": {
+            "precision": 0.555556,
+            "recall": 0.208333,
+            "f1": 0.30303,
+            "support": 24
+          },
+          "OBJECTIVE": {
+            "precision": 0.385965,
+            "recall": 0.916667,
+            "f1": 0.54321,
+            "support": 24
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "POSITIVE",
+            "NEGATIVE",
+            "MIXED",
+            "OBJECTIVE"
+          ],
+          "matrix": [
+            [
+              12,
+              2,
+              2,
+              8
+            ],
+            [
+              2,
+              7,
+              2,
+              13
+            ],
+            [
+              3,
+              2,
+              5,
+              14
+            ],
+            [
+              2,
+              0,
+              0,
+              22
+            ]
+          ]
+        }
+      },
+      "accuracy_by_mode": {
+        "arabic": 0.5,
+        "franco": 0.46875,
+        "arabic_english": 0.375,
+        "franco_english": 0.5625
+      },
+      "parallel_agreement_rate": 0.9375,
+      "both_correct_count": 7
+    },
+    "naive_bayes": {
+      "overall": {
+        "count": 96,
+        "accuracy": 0.541667,
+        "macro_f1": 0.541164,
+        "weighted_f1": 0.541164,
+        "per_class": {
+          "POSITIVE": {
+            "precision": 0.789474,
+            "recall": 0.625,
+            "f1": 0.697674,
+            "support": 24
+          },
+          "NEGATIVE": {
+            "precision": 0.416667,
+            "recall": 0.416667,
+            "f1": 0.416667,
+            "support": 24
+          },
+          "MIXED": {
+            "precision": 0.333333,
+            "recall": 0.333333,
+            "f1": 0.333333,
+            "support": 24
+          },
+          "OBJECTIVE": {
+            "precision": 0.655172,
+            "recall": 0.791667,
+            "f1": 0.716981,
+            "support": 24
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "POSITIVE",
+            "NEGATIVE",
+            "MIXED",
+            "OBJECTIVE"
+          ],
+          "matrix": [
+            [
+              15,
+              4,
+              3,
+              2
+            ],
+            [
+              1,
+              10,
+              10,
+              3
+            ],
+            [
+              3,
+              8,
+              8,
+              5
+            ],
+            [
+              0,
+              2,
+              3,
+              19
+            ]
+          ]
+        }
+      },
+      "accuracy_by_mode": {
+        "arabic": 0.65625,
+        "franco": 0.5625,
+        "arabic_english": 0.5,
+        "franco_english": 0.3125
+      }
+    },
+    "linear_svm": {
+      "overall": {
+        "count": 96,
+        "accuracy": 0.40625,
+        "macro_f1": 0.338466,
+        "weighted_f1": 0.338466,
+        "per_class": {
+          "POSITIVE": {
+            "precision": 0.846154,
+            "recall": 0.458333,
+            "f1": 0.594595,
+            "support": 24
+          },
+          "NEGATIVE": {
+            "precision": 0.375,
+            "recall": 0.125,
+            "f1": 0.1875,
+            "support": 24
+          },
+          "MIXED": {
+            "precision": 0.5,
+            "recall": 0.041667,
+            "f1": 0.076923,
+            "support": 24
+          },
+          "OBJECTIVE": {
+            "precision": 0.328767,
+            "recall": 1.0,
+            "f1": 0.494845,
+            "support": 24
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "POSITIVE",
+            "NEGATIVE",
+            "MIXED",
+            "OBJECTIVE"
+          ],
+          "matrix": [
+            [
+              11,
+              1,
+              1,
+              11
+            ],
+            [
+              1,
+              3,
+              0,
+              20
+            ],
+            [
+              1,
+              4,
+              1,
+              18
+            ],
+            [
+              0,
+              0,
+              0,
+              24
+            ]
+          ]
+        }
+      },
+      "accuracy_by_mode": {
+        "arabic": 0.40625,
+        "franco": 0.40625,
+        "arabic_english": 0.375,
+        "franco_english": 0.4375
+      }
+    }
+  },
+  "error_count": 23,
+  "errors": [
+    {
+      "id": "sent_dev_015",
+      "pair_id": "pair_08",
+      "input_mode": "arabic",
+      "expected_sentiment": "NEGATIVE",
+      "predicted_sentiment": "OBJECTIVE",
+      "correct": false,
+      "original_text": "ضيعت وقتي على الفاضي ومحدش رد عليا",
+      "processed_text": "ضيعت وقتي على الفاضي ومحدش رد عليا",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.025329, \"NEGATIVE\": 0.420049, \"MIXED\": 0.044487, \"OBJECTIVE\": 0.510135}",
+      "top_score": 0.510135,
+      "warnings": "[]",
+      "processing_time_ms": 6.21,
+      "phenomena": "[\"parallel_pair\", \"negation\"]",
+      "notes": "Disappointment over wasted time and no response."
+    },
+    {
+      "id": "sent_dev_016",
+      "pair_id": "pair_08",
+      "input_mode": "franco",
+      "expected_sentiment": "NEGATIVE",
+      "predicted_sentiment": "OBJECTIVE",
+      "correct": false,
+      "original_text": "daya3t wa2ty 3al fady w ma7adesh rad 3alaya",
+      "processed_text": "ديعت وقتى عالفاضى ومحدش رد عليا",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.023029, \"NEGATIVE\": 0.155436, \"MIXED\": 0.063334, \"OBJECTIVE\": 0.758201}",
+      "top_score": 0.758201,
+      "warnings": "[]",
+      "processing_time_ms": 334.324,
+      "phenomena": "[\"parallel_pair\", \"negation\"]",
+      "notes": "Franco equivalent of sent_dev_015."
+    },
+    {
+      "id": "sent_dev_019",
+      "pair_id": "pair_10",
+      "input_mode": "arabic",
+      "expected_sentiment": "MIXED",
+      "predicted_sentiment": "NEGATIVE",
+      "correct": false,
+      "original_text": "الفندق نضيف ومريح لكن الموظفين معاملتهم وحشة",
+      "processed_text": "الفندق نضيف ومريح لكن الموظفين معاملتهم وحشة",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.063927, \"NEGATIVE\": 0.474125, \"MIXED\": 0.297944, \"OBJECTIVE\": 0.164003}",
+      "top_score": 0.474125,
+      "warnings": "[]",
+      "processing_time_ms": 5.954,
+      "phenomena": "[\"parallel_pair\", \"mixed_contrast\"]",
+      "notes": "Positive room comfort contrasted with poor staff behavior."
+    },
+    {
+      "id": "sent_dev_021",
+      "pair_id": "pair_11",
+      "input_mode": "arabic",
+      "expected_sentiment": "MIXED",
+      "predicted_sentiment": "OBJECTIVE",
+      "correct": false,
+      "original_text": "الشنطة شكلها شيك بصراحة بس خامتها ضعيفة",
+      "processed_text": "الشنطة شكلها شيك بصراحة بس خامتها ضعيفة",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.155502, \"NEGATIVE\": 0.249805, \"MIXED\": 0.231053, \"OBJECTIVE\": 0.36364}",
+      "top_score": 0.36364,
+      "warnings": "[]",
+      "processing_time_ms": 5.74,
+      "phenomena": "[\"parallel_pair\", \"mixed_contrast\"]",
+      "notes": "Positive appearance vs weak material quality."
+    },
+    {
+      "id": "sent_dev_022",
+      "pair_id": "pair_11",
+      "input_mode": "franco",
+      "expected_sentiment": "MIXED",
+      "predicted_sentiment": "OBJECTIVE",
+      "correct": false,
+      "original_text": "el shanta shaklaha sheek besara7a bs khametha da3eefa",
+      "processed_text": "ال shanta shaklaha شيك بصراحة بس خمتها دعيفة",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.111387, \"NEGATIVE\": 0.292064, \"MIXED\": 0.176904, \"OBJECTIVE\": 0.419645}",
+      "top_score": 0.419645,
+      "warnings": "[\"Unclassified token 'shanta' marked as UNKNOWN.\", \"Unclassified token 'shaklaha' marked as UNKNOWN.\"]",
+      "processing_time_ms": 277.165,
+      "phenomena": "[\"parallel_pair\", \"mixed_contrast\"]",
+      "notes": "Franco equivalent of sent_dev_021."
+    },
+    {
+      "id": "sent_dev_023",
+      "pair_id": "pair_12",
+      "input_mode": "arabic",
+      "expected_sentiment": "MIXED",
+      "predicted_sentiment": "OBJECTIVE",
+      "correct": false,
+      "original_text": "المحاضرة مفيدة شوية بس طويلة ومملة في الآخر",
+      "processed_text": "المحاضرة مفيدة شوية بس طويلة ومملة في الآخر",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.118013, \"NEGATIVE\": 0.211371, \"MIXED\": 0.178581, \"OBJECTIVE\": 0.492035}",
+      "top_score": 0.492035,
+      "warnings": "[]",
+      "processing_time_ms": 6.171,
+      "phenomena": "[\"parallel_pair\", \"mixed_contrast\"]",
+      "notes": "Somewhat useful lecture yet long and boring."
+    },
+    {
+      "id": "sent_dev_024",
+      "pair_id": "pair_12",
+      "input_mode": "franco",
+      "expected_sentiment": "MIXED",
+      "predicted_sentiment": "OBJECTIVE",
+      "correct": false,
+      "original_text": "el mo7adra mofeeda shwaya bs taweela w momella fel akher",
+      "processed_text": "المحدرة مفيدة شوية بس طويلة ومملة في الاخر",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.107193, \"NEGATIVE\": 0.214074, \"MIXED\": 0.270382, \"OBJECTIVE\": 0.408351}",
+      "top_score": 0.408351,
+      "warnings": "[]",
+      "processing_time_ms": 429.024,
+      "phenomena": "[\"parallel_pair\", \"mixed_contrast\"]",
+      "notes": "Franco equivalent of sent_dev_023."
+    },
+    {
+      "id": "sent_dev_037",
+      "pair_id": "",
+      "input_mode": "arabic_english",
+      "expected_sentiment": "NEGATIVE",
+      "predicted_sentiment": "OBJECTIVE",
+      "correct": false,
+      "original_text": "الـ server واقع طول اليوم ومش عارف أعمل login خالص",
+      "processed_text": "ال server واقع طول اليوم ومش عارف أعمل login خالص",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.024638, \"NEGATIVE\": 0.311972, \"MIXED\": 0.037254, \"OBJECTIVE\": 0.626135}",
+      "top_score": 0.626135,
+      "warnings": "[]",
+      "processing_time_ms": 5.73,
+      "phenomena": "[\"code_switching\", \"negation\"]",
+      "notes": "Technical complaint with Arabic-English code-switching."
+    },
+    {
+      "id": "sent_dev_039",
+      "pair_id": "",
+      "input_mode": "arabic_english",
+      "expected_sentiment": "NEGATIVE",
+      "predicted_sentiment": "OBJECTIVE",
+      "correct": false,
+      "original_text": "الـ battery بتخلص بسرعة رهيبة والـ laptop بيسخن أوي",
+      "processed_text": "ال battery بتخلص بسرعة رهيبة وال laptop بيسخن أوي",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.063076, \"NEGATIVE\": 0.432315, \"MIXED\": 0.067853, \"OBJECTIVE\": 0.436756}",
+      "top_score": 0.436756,
+      "warnings": "[]",
+      "processing_time_ms": 5.878,
+      "phenomena": "[\"code_switching\", \"intensifier\"]",
+      "notes": "Hardware complaint."
+    },
+    {
+      "id": "sent_dev_041",
+      "pair_id": "",
+      "input_mode": "arabic_english",
+      "expected_sentiment": "MIXED",
+      "predicted_sentiment": "POSITIVE",
+      "correct": false,
+      "original_text": "الـ camera بتاعة الموبايل حلوة أوي بس الـ battery life ضعيفة",
+      "processed_text": "ال camera بتاعة الموبايل حلوة أوي بس ال battery life ضعيفة",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.389674, \"NEGATIVE\": 0.136778, \"MIXED\": 0.183536, \"OBJECTIVE\": 0.290013}",
+      "top_score": 0.389674,
+      "warnings": "[]",
+      "processing_time_ms": 5.086,
+      "phenomena": "[\"code_switching\", \"mixed_contrast\"]",
+      "notes": "Good camera vs weak battery life."
+    },
+    {
+      "id": "sent_dev_042",
+      "pair_id": "",
+      "input_mode": "arabic_english",
+      "expected_sentiment": "MIXED",
+      "predicted_sentiment": "NEGATIVE",
+      "correct": false,
+      "original_text": "الـ course محتواه قوي بصراحة لكن الـ audio quality في الفيديوهات وحش",
+      "processed_text": "ال course محتواه قوي بصراحة لكن ال audio quality في الفيديوهات وحش",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.090606, \"NEGATIVE\": 0.372962, \"MIXED\": 0.303571, \"OBJECTIVE\": 0.232861}",
+      "top_score": 0.372962,
+      "warnings": "[]",
+      "processing_time_ms": 5.019,
+      "phenomena": "[\"code_switching\", \"mixed_contrast\"]",
+      "notes": "Strong course content vs bad audio quality."
+    },
+    {
+      "id": "sent_dev_043",
+      "pair_id": "",
+      "input_mode": "arabic_english",
+      "expected_sentiment": "MIXED",
+      "predicted_sentiment": "OBJECTIVE",
+      "correct": false,
+      "original_text": "الـ interface شكله عصري وسهل بس الـ loading time بطيء شوية",
+      "processed_text": "ال interface شكله عصري وسهل بس ال loading time بطيء شوية",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.278529, \"NEGATIVE\": 0.19476, \"MIXED\": 0.196318, \"OBJECTIVE\": 0.330394}",
+      "top_score": 0.330394,
+      "warnings": "[]",
+      "processing_time_ms": 5.173,
+      "phenomena": "[\"code_switching\", \"mixed_contrast\"]",
+      "notes": "Modern interface vs slow loading time."
+    },
+    {
+      "id": "sent_dev_044",
+      "pair_id": "",
+      "input_mode": "arabic_english",
+      "expected_sentiment": "MIXED",
+      "predicted_sentiment": "POSITIVE",
+      "correct": false,
+      "original_text": "حبيت الفكرة بتاعة الـ startup بس الـ pricing plan غالية علينا",
+      "processed_text": "حبيت الفكرة بتاعة ال startup بس ال pricing plan غالية علينا",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.494851, \"NEGATIVE\": 0.067407, \"MIXED\": 0.117757, \"OBJECTIVE\": 0.319985}",
+      "top_score": 0.494851,
+      "warnings": "[]",
+      "processing_time_ms": 5.193,
+      "phenomena": "[\"code_switching\", \"mixed_contrast\"]",
+      "notes": "Positive view of idea vs expensive pricing."
+    },
+    {
+      "id": "sent_dev_054",
+      "pair_id": "",
+      "input_mode": "franco_english",
+      "expected_sentiment": "NEGATIVE",
+      "predicted_sentiment": "OBJECTIVE",
+      "correct": false,
+      "original_text": "msh 3aref a3mel checkout wel website bydeny error 3alatool",
+      "processed_text": "مش عارف أعمل شكوت وال website bydeny error علطول",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.020342, \"NEGATIVE\": 0.228372, \"MIXED\": 0.044995, \"OBJECTIVE\": 0.706291}",
+      "top_score": 0.706291,
+      "warnings": "[]",
+      "processing_time_ms": 197.3,
+      "phenomena": "[\"code_switching\", \"negation\"]",
+      "notes": "Blocked checkout frustration."
+    },
+    {
+      "id": "sent_dev_055",
+      "pair_id": "",
+      "input_mode": "franco_english",
+      "expected_sentiment": "NEGATIVE",
+      "predicted_sentiment": "OBJECTIVE",
+      "correct": false,
+      "original_text": "el delivery et2akhar sa3teen wel support msh byrod fel chat",
+      "processed_text": "ال delivery اتأخر سعتين وال support مش بيرد في ال chat",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.023906, \"NEGATIVE\": 0.231694, \"MIXED\": 0.038322, \"OBJECTIVE\": 0.706078}",
+      "top_score": 0.706078,
+      "warnings": "[]",
+      "processing_time_ms": 135.925,
+      "phenomena": "[\"code_switching\", \"negation\"]",
+      "notes": "Late delivery and unresponsive support."
+    },
+    {
+      "id": "sent_dev_057",
+      "pair_id": "",
+      "input_mode": "franco_english",
+      "expected_sentiment": "MIXED",
+      "predicted_sentiment": "OBJECTIVE",
+      "correct": false,
+      "original_text": "el game graphics 7elwa awy bs el controls sa3ba shwaya",
+      "processed_text": "ال game graphics حلوة أوي بس الكنترولز صعبة شوية",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.348237, \"NEGATIVE\": 0.126524, \"MIXED\": 0.149871, \"OBJECTIVE\": 0.375368}",
+      "top_score": 0.375368,
+      "warnings": "[]",
+      "processing_time_ms": 318.927,
+      "phenomena": "[\"code_switching\", \"mixed_contrast\"]",
+      "notes": "Great graphics contrasted with hard controls."
+    },
+    {
+      "id": "sent_dev_059",
+      "pair_id": "",
+      "input_mode": "franco_english",
+      "expected_sentiment": "MIXED",
+      "predicted_sentiment": "OBJECTIVE",
+      "correct": false,
+      "original_text": "el hotel location momtaz gdn bs el wifi bateee2 fel room",
+      "processed_text": "ال hotel location momtaz جدن بس ال wifi بطيق في ال room",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.096919, \"NEGATIVE\": 0.114407, \"MIXED\": 0.125412, \"OBJECTIVE\": 0.663262}",
+      "top_score": 0.663262,
+      "warnings": "[\"Unclassified token 'hotel' marked as UNKNOWN.\", \"Unclassified token 'momtaz' marked as UNKNOWN.\"]",
+      "processing_time_ms": 91.361,
+      "phenomena": "[\"code_switching\", \"mixed_contrast\"]",
+      "notes": "Great location vs slow room Wi-Fi (also elongation)."
+    },
+    {
+      "id": "sent_dev_060",
+      "pair_id": "",
+      "input_mode": "franco_english",
+      "expected_sentiment": "MIXED",
+      "predicted_sentiment": "OBJECTIVE",
+      "correct": false,
+      "original_text": "el product original w sha8al tamam bs el package gat mafto7a",
+      "processed_text": "ال product original وشغل تمام بس ال package gat مفتوحة",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.07319, \"NEGATIVE\": 0.089719, \"MIXED\": 0.054935, \"OBJECTIVE\": 0.782157}",
+      "top_score": 0.782157,
+      "warnings": "[\"Unclassified token 'original' marked as UNKNOWN.\", \"Unclassified token 'gat' marked as UNKNOWN.\"]",
+      "processing_time_ms": 138.965,
+      "phenomena": "[\"code_switching\", \"mixed_contrast\"]",
+      "notes": "Working genuine product vs opened box."
+    },
+    {
+      "id": "sent_dev_073",
+      "pair_id": "",
+      "input_mode": "arabic",
+      "expected_sentiment": "NEGATIVE",
+      "predicted_sentiment": "POSITIVE",
+      "correct": false,
+      "original_text": "برافو بجد، أحلى خدمة عملاء إنهم يقفلوا السكة في وشك 👏😒",
+      "processed_text": "برافو بجد ، أحلى خدمة عملاء إنهم يقفلوا السكة في وشك 👏 😒",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.805962, \"NEGATIVE\": 0.03127, \"MIXED\": 0.035024, \"OBJECTIVE\": 0.127745}",
+      "top_score": 0.805962,
+      "warnings": "[]",
+      "processing_time_ms": 5.763,
+      "phenomena": "[\"sarcasm\", \"emoji\"]",
+      "notes": "Ironic praise ('bravo') describing hanging up on a customer."
+    },
+    {
+      "id": "sent_dev_074",
+      "pair_id": "",
+      "input_mode": "franco",
+      "expected_sentiment": "NEGATIVE",
+      "predicted_sentiment": "POSITIVE",
+      "correct": false,
+      "original_text": "teslam eedak 3al ta2kheer el to7fa da, sa3teen mustany wla 7ad sa2al 👏😡",
+      "processed_text": "تسلم ايدك ع التأخير التحفه ده , سعتين مستنى ولا حد سأل 👏 😡",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.637212, \"NEGATIVE\": 0.055333, \"MIXED\": 0.078115, \"OBJECTIVE\": 0.22934}",
+      "top_score": 0.637212,
+      "warnings": "[]",
+      "processing_time_ms": 307.668,
+      "phenomena": "[\"sarcasm\", \"emoji\"]",
+      "notes": "Franco sarcasm attacking a two-hour delay."
+    },
+    {
+      "id": "sent_dev_084",
+      "pair_id": "",
+      "input_mode": "franco",
+      "expected_sentiment": "MIXED",
+      "predicted_sentiment": "POSITIVE",
+      "correct": false,
+      "original_text": "el ta2am mota3awen gdn raghm en el egra2at bate2a w mo3a2ada",
+      "processed_text": "التقام متعاون جدن رغم ان الاجراءات بطيقة ومعقدة",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.731084, \"NEGATIVE\": 0.04482, \"MIXED\": 0.104587, \"OBJECTIVE\": 0.11951}",
+      "top_score": 0.731084,
+      "warnings": "[]",
+      "processing_time_ms": 490.366,
+      "phenomena": "[\"mixed_contrast\"]",
+      "notes": "Helpful staff vs slow complicated procedures."
+    },
+    {
+      "id": "sent_dev_085",
+      "pair_id": "",
+      "input_mode": "arabic",
+      "expected_sentiment": "MIXED",
+      "predicted_sentiment": "POSITIVE",
+      "correct": false,
+      "original_text": "الصوت نقي وممتاز لكن المساحة صغيرة والزحمة بتضايق",
+      "processed_text": "الصوت نقي وممتاز لكن المساحة صغيرة والزحمة بتضايق",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.330985, \"NEGATIVE\": 0.202727, \"MIXED\": 0.328533, \"OBJECTIVE\": 0.137754}",
+      "top_score": 0.330985,
+      "warnings": "[]",
+      "processing_time_ms": 5.748,
+      "phenomena": "[\"mixed_contrast\"]",
+      "notes": "Clear audio vs cramped crowded space."
+    },
+    {
+      "id": "sent_dev_088",
+      "pair_id": "",
+      "input_mode": "franco",
+      "expected_sentiment": "MIXED",
+      "predicted_sentiment": "OBJECTIVE",
+      "correct": false,
+      "original_text": "el bet 7elw w wase3 laken el mante2a dooshaa bel leel",
+      "processed_text": "البت حلو وواسع لكن المنطقة دوشاء بالليل",
+      "model_name": "exp_b_weighted_ce",
+      "score_type": "softmax_probability",
+      "class_scores": "{\"POSITIVE\": 0.247956, \"NEGATIVE\": 0.139587, \"MIXED\": 0.202352, \"OBJECTIVE\": 0.410105}",
+      "top_score": 0.410105,
+      "warnings": "[]",
+      "processing_time_ms": 419.698,
+      "phenomena": "[\"mixed_contrast\"]",
+      "notes": "Nice spacious apartment vs noisy neighborhood at night."
+    }
+  ]
+}

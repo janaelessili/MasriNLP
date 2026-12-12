@@ -1,0 +1,12 @@
+{
+  "version": "2.0",
+  "profile": "improved",
+  "model_name": "byt5_short_expanded_v1",
+  "inference_config_path": "configs/byt5_inference.json",
+  "language_detection_config_path": "configs/language_detection_v2.json",
+  "code_switching_config_path": "configs/code_switching_v2.json",
+  "normalization_config_path": "configs/normalization_v2.json",
+  "include_raw_transliteration": true,
+  "max_input_chars": 2000,
+  "lazy_load_model": true
+}

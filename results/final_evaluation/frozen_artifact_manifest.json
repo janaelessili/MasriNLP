@@ -1,0 +1,366 @@
+{
+  "phase": "09",
+  "created_before_test_inspection_utc": "2026-12-12T16:41:38Z",
+  "test_rows_inspected": false,
+  "historical_verifications": {
+    "translit_train_matches_lstm_config_sha256": true,
+    "translit_validation_matches_lstm_config_sha256": true,
+    "sentiment_test_matches_split_manifest_sha256": true,
+    "intent_test_matches_split_manifest_sha256": true,
+    "phase08b_19_baseline_hashes_still_exact": true
+  },
+  "artifacts": {
+    "transliteration_models": {
+      "models/rule_based/config.json": {
+        "size_bytes": 2394,
+        "sha256": "a2c9cdf9fdfd0cf75ad1f6aa9f9fe3404b8cc8668fc524be49c5037b37b95dfb"
+      },
+      "models/seq2seq_lstm/config.json": {
+        "size_bytes": 7218,
+        "sha256": "49d3b498cf012f6491840e96a176d78a6dbd53b053c06d9985d003c061ddc372"
+      },
+      "models/seq2seq_lstm/best.pt": {
+        "size_bytes": 3539121,
+        "sha256": "9aa3841aa4c3a83029168253284e788f8d074579445e33d6e7d073c051329aa7"
+      },
+      "models/seq2seq_lstm/latest.pt": {
+        "size_bytes": 10628285,
+        "sha256": "4962b6c06ab2f4648fd22ea7b534e0c116f06e95ae93d3609ebd9ca0b696d593"
+      },
+      "models/byt5_short_pilot_v1/config.json": {
+        "size_bytes": 792,
+        "sha256": "f55a6780841f94c5a40c11b23bcbfa7f604a6b2d8ad034aab8be42ec9f74cf13"
+      },
+      "models/byt5_short_pilot_v1/generation_config.json": {
+        "size_bytes": 142,
+        "sha256": "f4027a34899341b7fb5f81f1e9134b88d5b616a1a65959f772e2afdb01edbe10"
+      },
+      "models/byt5_short_pilot_v1/model.safetensors": {
+        "size_bytes": 1198571496,
+        "sha256": "210fab4a0d3371a087cdc6ea4ba9af536710d0449dd35ee716fcf71bc2dfb4fa"
+      },
+      "models/byt5_short_pilot_v1/tokenizer_config.json": {
+        "size_bytes": 25602,
+        "sha256": "3be33c710b17ac8686cd2b82ec044b0cd1122ff92c651d7170bfe1af8256ebfb"
+      },
+      "models/byt5_short_expanded_v1/config.json": {
+        "size_bytes": 792,
+        "sha256": "f55a6780841f94c5a40c11b23bcbfa7f604a6b2d8ad034aab8be42ec9f74cf13"
+      },
+      "models/byt5_short_expanded_v1/generation_config.json": {
+        "size_bytes": 142,
+        "sha256": "f4027a34899341b7fb5f81f1e9134b88d5b616a1a65959f772e2afdb01edbe10"
+      },
+      "models/byt5_short_expanded_v1/model.safetensors": {
+        "size_bytes": 1198571496,
+        "sha256": "46321bdf7d7349ce5d6a9ad8735f7a2974058a9e451bc57169b99f989b58868a"
+      },
+      "models/byt5_short_expanded_v1/tokenizer_config.json": {
+        "size_bytes": 25602,
+        "sha256": "3be33c710b17ac8686cd2b82ec044b0cd1122ff92c651d7170bfe1af8256ebfb"
+      }
+    },
+    "sentiment_models": {
+      "models/sentiment/arabert_twitter/config.json": {
+        "size_bytes": 865,
+        "sha256": "1c280623cfa98c153e563caef474e2169617ea366f6099059d54c91555d67651"
+      },
+      "models/sentiment/arabert_twitter/model.safetensors": {
+        "size_bytes": 540809224,
+        "sha256": "2342589a7c69743572e6cf2ff8e27492c92add9bbc9bc801f95f7d1165f19ea9"
+      },
+      "models/sentiment/arabert_twitter/tokenizer_config.json": {
+        "size_bytes": 1425,
+        "sha256": "41c10ef2dca1e70006bd1724ba2247680de9b96dc7900aa2052169fbde0bd984"
+      },
+      "models/sentiment/arabert_twitter/label_mapping.json": {
+        "size_bytes": 345,
+        "sha256": "7a3d15774a06316dd0e8a587ea162795d270adf3b83599d85077036d5b2cff30"
+      },
+      "models/sentiment/arabert_twitter/preprocessing_config.json": {
+        "size_bytes": 639,
+        "sha256": "dee335d0a2f0041f0fc2a0456aa75c54ce27406ab65b22d3550e1b91ab2e2f6f"
+      },
+      "checkpoints/sentiment/exp_a_standard_ce/best/model.safetensors": {
+        "size_bytes": 540809224,
+        "sha256": "fc8de0146380ca7200c917095a6bcda488c647432da8567fc99ac53dece08a52"
+      },
+      "models/sentiment/majority_baseline/pipeline.joblib": {
+        "size_bytes": 577,
+        "sha256": "796d0e262982b12d5238de8a38c118d314ef17c0c2b125ac504fa3329427f149"
+      },
+      "models/sentiment/naive_bayes/pipeline.joblib": {
+        "size_bytes": 3076828,
+        "sha256": "323a74282837b2b3d6925a52269421fce0b1aa5a8f49794b747c0e8bc23ba5fd"
+      },
+      "models/sentiment/logistic_regression/pipeline.joblib": {
+        "size_bytes": 1751297,
+        "sha256": "1990c659bb585a2ecd5670ed7ec03519dd7de27f9eb62231f7409486ead2ecaf"
+      },
+      "models/sentiment/linear_svm/pipeline.joblib": {
+        "size_bytes": 1749690,
+        "sha256": "5aa4a2b1270947a5fd2f142ca6906b0f9eff5def6a2f5212d6a66213c8cef524"
+      },
+      "models/sentiment/selected/pipeline.joblib": {
+        "size_bytes": 1751297,
+        "sha256": "1990c659bb585a2ecd5670ed7ec03519dd7de27f9eb62231f7409486ead2ecaf"
+      }
+    },
+    "intent_models": {
+      "models/intent/arabert_intent/config.json": {
+        "size_bytes": 4013,
+        "sha256": "642a76d793fa950499758825c93c61641e8d87afbc8fe650fcebf6634f77f118"
+      },
+      "models/intent/arabert_intent/model.safetensors": {
+        "size_bytes": 540981480,
+        "sha256": "63c54da2415b4a8bcf6c6f1c18c0a27ba5a5cca816898949dbc19c605ec74356"
+      },
+      "models/intent/arabert_intent/tokenizer_config.json": {
+        "size_bytes": 1425,
+        "sha256": "41c10ef2dca1e70006bd1724ba2247680de9b96dc7900aa2052169fbde0bd984"
+      },
+      "models/intent/arabert_intent/label_mapping.json": {
+        "size_bytes": 16797,
+        "sha256": "aaacd80c3613df8a63242c83e9836fa9fbbba3d8281b72cb4ae63a71397fb40b"
+      },
+      "models/intent/arabert_intent/preprocessing_config.json": {
+        "size_bytes": 325,
+        "sha256": "50099eb7b2bb79b76938093213e3a3406ce801d0b6d358e56d4c567ad4244614"
+      },
+      "models/intent/majority_baseline/pipeline.joblib": {
+        "size_bytes": 1026,
+        "sha256": "8889848a85d7c9c358570a850407de8ce553356b406fb0da6c93f8f2e9b8a9be"
+      },
+      "models/intent/naive_bayes/pipeline.joblib": {
+        "size_bytes": 3222493,
+        "sha256": "4b75077bb8267210c0f3d65179a5962885602f1523dfa2db4346f639fcdb12e3"
+      },
+      "models/intent/logistic_regression/pipeline.joblib": {
+        "size_bytes": 13984840,
+        "sha256": "9b642baa7f464df8a917df1ea95a3190c44d2a00afd3497cfeeac718a67ea641"
+      },
+      "models/intent/linear_svm/pipeline.joblib": {
+        "size_bytes": 6523341,
+        "sha256": "b9193f4bec24f63590fe1f04114f6e90dd50dfd781d17b6cc1ecb2962e116684"
+      },
+      "models/intent/selected_classical/pipeline.joblib": {
+        "size_bytes": 13984840,
+        "sha256": "9b642baa7f464df8a917df1ea95a3190c44d2a00afd3497cfeeac718a67ea641"
+      }
+    },
+    "pretrained_base": {
+      "models/pretrained/arabertv02_twitter/model.safetensors": {
+        "size_bytes": 541063424,
+        "sha256": "17ef69f6e9186c214208a1f4187e1d10e6fa097b40bb33adb0bf85315cd7ee15"
+      }
+    },
+    "frozen_configs": {
+      "configs/engine.json": {
+        "size_bytes": 572,
+        "sha256": "b6872644eebc24c25420a2a60049825965ba9c46fce75a5e0b9c17b13f6348fc"
+      },
+      "configs/pipeline.json": {
+        "size_bytes": 392,
+        "sha256": "d07b66bd25f63de341366630b741656c90b8950dc7c11eaa2f7e635e18447259"
+      },
+      "configs/pipeline_v2.json": {
+        "size_bytes": 445,
+        "sha256": "02481d119a6992ec2a45960bdeecf8156232e147359518ba09bd87d82e9172e6"
+      },
+      "configs/byt5_inference.json": {
+        "size_bytes": 571,
+        "sha256": "8db86980a8ee1db13c9b99daac6c31b38bbbdb7cabbf79c4552c8432dcd1f73d"
+      },
+      "configs/language_detection.json": {
+        "size_bytes": 10719,
+        "sha256": "58b1f5580104ef1e8f1556d19babd5601c2de07bd9821abad1e5cc0557f6ef5e"
+      },
+      "configs/language_detection_v2.json": {
+        "size_bytes": 15439,
+        "sha256": "09b46522de7b6b9ede8e4597717ea4f2534128181ef9908c947527d06904348f"
+      },
+      "configs/code_switching.json": {
+        "size_bytes": 392,
+        "sha256": "417a5a9485fae7f0c5bfce7f3b20c2c6dac88344c1057a1f798419b704f0d6ae"
+      },
+      "configs/code_switching_v2.json": {
+        "size_bytes": 559,
+        "sha256": "0213e3a666ed84564355b41e32518f10ae62d8a1a4f611fe12b2b4365d9470a7"
+      },
+      "configs/normalization.json": {
+        "size_bytes": 3366,
+        "sha256": "a09c7107e7e555b5b4cbff436ec9a442d91009538ef34643e9253e0f07a3926a"
+      },
+      "configs/normalization_v2.json": {
+        "size_bytes": 3183,
+        "sha256": "d10fc080c4263b97202d72a14bd984fbd3e52c531855da79bf6850883559973a"
+      },
+      "configs/sentiment.json": {
+        "size_bytes": 1331,
+        "sha256": "03885a84bacc2c3e66737e9e7b214700bd3c7cd9de8f195d61d2227d96a246c5"
+      },
+      "configs/sentiment_transformer.json": {
+        "size_bytes": 3115,
+        "sha256": "4f4fbb1d753f6bd16b6b703e0189231a5b4c699b48bdae4c0cbb093d78598404"
+      },
+      "configs/intent.json": {
+        "size_bytes": 2135,
+        "sha256": "acc8e2a0d911facdb153c19d479cdb648046d81b8fdf89f4c89037ef5f0f4f19"
+      }
+    },
+    "frozen_source_modules": {
+      "src/transliteration/byt5_inferencer.py": {
+        "size_bytes": 9998,
+        "sha256": "03480ca39037febae78284756499a53a6471b2294cd216e14b4dd7c82565205d"
+      },
+      "src/language_detection/detector.py": {
+        "size_bytes": 35336,
+        "sha256": "424e56cd2ca3b2f53a704343ad98e4cb7e4d473dfcf1c1f068fd46f46180adc2"
+      },
+      "src/code_switching/handler.py": {
+        "size_bytes": 12826,
+        "sha256": "268f211544abede6c24d0931cdf7be9d2a23db9ce2f9768f9b261603059cb47f"
+      },
+      "src/normalization/normalizer.py": {
+        "size_bytes": 11969,
+        "sha256": "959ff42a64616d400e4d30ffb542de37707a9aa88be73b340f7da9f89e77bcb1"
+      },
+      "src/pipeline/processor.py": {
+        "size_bytes": 12350,
+        "sha256": "2028992da0aa82828ec5ac812af2b89661a3f193a17edf1da13f2de9b7ec78c5"
+      },
+      "src/sentiment/preprocessing.py": {
+        "size_bytes": 6296,
+        "sha256": "32df7e6eb71df27a99690ed45642bc8ef3eb09626c1f3359178935f479ffa2bf"
+      },
+      "src/sentiment/sentiment_classifier.py": {
+        "size_bytes": 17003,
+        "sha256": "cf51bc38714e37b4f7cb9ae1c106fbc3bea459d4cc9b64c548ed89881abc189f"
+      },
+      "src/sentiment/transformer_classifier.py": {
+        "size_bytes": 10658,
+        "sha256": "11fd8a7d5873c28a54b40178825bea06617cb35c20de9df7f55e1318544e5b9a"
+      },
+      "src/intent/preprocessing.py": {
+        "size_bytes": 6689,
+        "sha256": "d997a51fe9de1ac262b504571692d26871c71f8c277ffab69c2189b8e95520af"
+      },
+      "src/intent/taxonomy.py": {
+        "size_bytes": 11212,
+        "sha256": "91284f0e1211f37b0465ce2bf2536cc9049395f42d4feadcd7b77a0410fbd1e6"
+      },
+      "src/intent/scope_evaluator.py": {
+        "size_bytes": 13971,
+        "sha256": "a1b7a2aef0a70e29ac4b3b6643522d564a627f06e08b3c2fc8f6befc938445ad"
+      },
+      "src/intent/intent_classifier.py": {
+        "size_bytes": 19435,
+        "sha256": "5b6be6138d1b0281ab282abddd2ba59f2405c417976c95959a4da1d35cbce6fb"
+      },
+      "src/intent/transformer_classifier.py": {
+        "size_bytes": 13438,
+        "sha256": "f6f3a2dd272b2693bdddbf962b2ad2395ec04f033fc782be378c41c0319f0b66"
+      },
+      "src/engine/engine.py": {
+        "size_bytes": 21335,
+        "sha256": "e2aaf6b5de28fe43e1b539351b7c1809d6035f95eef2ae2687e4df946fbf3ffb"
+      },
+      "src/engine/model_registry.py": {
+        "size_bytes": 7232,
+        "sha256": "fcb8ddb15795552a57e21fc216c8cb00b83491f9def24b535547db7a48f2b07b"
+      },
+      "src/engine/schemas.py": {
+        "size_bytes": 3240,
+        "sha256": "ee139ff07049b9bf772493d74a638b44c439d048228d69afe693858574da4e60"
+      },
+      "src/engine/resource_manager.py": {
+        "size_bytes": 7557,
+        "sha256": "9034a17a353ea5c1191fc9c5afb6f8c552340c30cef108cd63b733e64155d8f0"
+      }
+    },
+    "split_files_raw_bytes": {
+      "data/splits/train.csv": {
+        "size_bytes": 15328157,
+        "sha256": "3a17687806c7854d7b02fb6cff46650c1187a1c8933203a820c5aca58736265f"
+      },
+      "data/splits/validation.csv": {
+        "size_bytes": 1925889,
+        "sha256": "1a0b65dc9ffd8c54964434f56d4e2cb613128168445cafb8c20b3cb95b17ed2d"
+      },
+      "data/splits/test.csv": {
+        "size_bytes": 1911373,
+        "sha256": "cda07dfcb153e801067688e71ac65aa650e4b06d7389d5fec466515c3a555dfa"
+      },
+      "results/byt5_short_expanded_v1/train_manifest.csv": {
+        "size_bytes": 3876371,
+        "sha256": "1e160df397928bc10f10d73a985718fe0d91d12fdda71af76845136bedd975ba"
+      },
+      "results/byt5_short_expanded_v1/validation_manifest.csv": {
+        "size_bytes": 538404,
+        "sha256": "01b2a01b343c83a1071cac22e1af25a141d486132e8b0a495ae07479beb4a637"
+      },
+      "results/byt5_short_expanded_v1/run_config.json": {
+        "size_bytes": 545,
+        "sha256": "40c506d6b9ef3485196440d556eb9b6f77387abfb65e923a0e3e124e9b351ecc"
+      },
+      "data/splits/sentiment/train.csv": {
+        "size_bytes": 7881926,
+        "sha256": "8e652f5bd560570074eb3735dd03012174310d86986569d697300524cf58271f"
+      },
+      "data/splits/sentiment/validation.csv": {
+        "size_bytes": 1006555,
+        "sha256": "57c5214ded68d69b068e1d45823fc4cb3b793f22a678a29829613ce2a87caa00"
+      },
+      "data/splits/sentiment/test.csv": {
+        "size_bytes": 987492,
+        "sha256": "bdc075227d2d1667b0d805b11b3a5fe622c3a0c43c99db378f56f355d1c4b01b"
+      },
+      "data/splits/sentiment/split_manifest.json": {
+        "size_bytes": 2089,
+        "sha256": "cd47d7638f1bf025d693ac859abca976b6787ff0fab79f3fb80cc97eab93d52e"
+      },
+      "data/splits/intent/train.csv": {
+        "size_bytes": 4616874,
+        "sha256": "a80dc28173c408bd787c1d15479499bd4622861c9009549353661a929b8e516e"
+      },
+      "data/splits/intent/validation.csv": {
+        "size_bytes": 806720,
+        "sha256": "df9d244c82761d401fa33e6468f373c8f7ccac6380c158988917f28b0bfc8829"
+      },
+      "data/splits/intent/test.parquet": {
+        "size_bytes": 235458,
+        "sha256": "fabc7afec26a29ec31c2deb016d47f9a4e38c33fa63c4b92b9f069e2b9f1054c"
+      },
+      "data/splits/intent/split_manifest.json": {
+        "size_bytes": 998,
+        "sha256": "cbee8240a154dfee71e549717e47aa7ee8f31fc7155ae0218d53060f11b89bb5"
+      }
+    },
+    "dev_benchmarks": {
+      "data/custom/phase03_dev_benchmark.json": {
+        "size_bytes": 73695,
+        "sha256": "5267c2829e50f9e237bd6ced0c1cd29556f81eb3c797d6e973c3a275579e004d"
+      },
+      "data/custom/phase04a_sentiment_dev_benchmark.json": {
+        "size_bytes": 30983,
+        "sha256": "e70bde5910e1d7a238e7df311ae8ccf2481477e66288917ac7f3fa79888e04d1"
+      },
+      "data/custom/phase05_intent_dev_benchmark.json": {
+        "size_bytes": 70159,
+        "sha256": "14466cacf9bf62328746c92b5ac46764574a4671cce4e49bf3eff1dbff07b227"
+      },
+      "data/custom/phase06_eval_benchmark.json": {
+        "size_bytes": 39284,
+        "sha256": "a7b6b97fdfb29ed98a9f64e1daa71743fd3cb6ad613eb8f39381b734c97365fc"
+      },
+      "data/custom/phase08b_sentiment_dev_probes.json": {
+        "size_bytes": 5164,
+        "sha256": "422c3978a1108936bb3bb3494aa7a305479d7a11f6905774e9a72d0c9f458965"
+      },
+      "data/custom/phase08b_franco_intent_probes.json": {
+        "size_bytes": 5968,
+        "sha256": "4c3877657c357e989b14f71f8a3ad833e0d8f700a0fae1ae533b035b610e9b9d"
+      }
+    }
+  }
+}

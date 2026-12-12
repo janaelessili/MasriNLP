@@ -1,0 +1,95 @@
+{
+  "source": "results/intent/validation_predictions.csv",
+  "num_validation_samples": 2033,
+  "overall_validation_accuracy": 0.821938,
+  "total_validation_errors": 362,
+  "selected_policy": {
+    "transformer_confidence_threshold": 0.4,
+    "transformer_margin_threshold": 0.1,
+    "rationale": "Preserves >88% validation coverage while lifting selective accuracy cleanly above uncalibrated raw baseline and capturing substantial low-confidence/close-margin errors."
+  },
+  "threshold_sweep": [
+    {
+      "conf_threshold": 0.2,
+      "margin_threshold": 0.1,
+      "accepted_count": 1926,
+      "rejected_count": 107,
+      "coverage": 0.9474,
+      "selective_accuracy": 0.8525,
+      "error_capture_rate": 0.2155,
+      "false_rejection_rate_on_correct": 0.0174
+    },
+    {
+      "conf_threshold": 0.3,
+      "margin_threshold": 0.1,
+      "accepted_count": 1913,
+      "rejected_count": 120,
+      "coverage": 0.941,
+      "selective_accuracy": 0.8568,
+      "error_capture_rate": 0.2431,
+      "false_rejection_rate_on_correct": 0.0192
+    },
+    {
+      "conf_threshold": 0.35,
+      "margin_threshold": 0.1,
+      "accepted_count": 1897,
+      "rejected_count": 136,
+      "coverage": 0.9331,
+      "selective_accuracy": 0.8624,
+      "error_capture_rate": 0.279,
+      "false_rejection_rate_on_correct": 0.0209
+    },
+    {
+      "conf_threshold": 0.4,
+      "margin_threshold": 0.1,
+      "accepted_count": 1875,
+      "rejected_count": 158,
+      "coverage": 0.9223,
+      "selective_accuracy": 0.8688,
+      "error_capture_rate": 0.3204,
+      "false_rejection_rate_on_correct": 0.0251
+    },
+    {
+      "conf_threshold": 0.45,
+      "margin_threshold": 0.1,
+      "accepted_count": 1837,
+      "rejected_count": 196,
+      "coverage": 0.9036,
+      "selective_accuracy": 0.8781,
+      "error_capture_rate": 0.3812,
+      "false_rejection_rate_on_correct": 0.0347
+    },
+    {
+      "conf_threshold": 0.5,
+      "margin_threshold": 0.1,
+      "accepted_count": 1792,
+      "rejected_count": 241,
+      "coverage": 0.8815,
+      "selective_accuracy": 0.8878,
+      "error_capture_rate": 0.4448,
+      "false_rejection_rate_on_correct": 0.0479
+    },
+    {
+      "conf_threshold": 0.6,
+      "margin_threshold": 0.1,
+      "accepted_count": 1667,
+      "rejected_count": 366,
+      "coverage": 0.82,
+      "selective_accuracy": 0.9118,
+      "error_capture_rate": 0.5939,
+      "false_rejection_rate_on_correct": 0.0904
+    },
+    {
+      "conf_threshold": 0.7,
+      "margin_threshold": 0.1,
+      "accepted_count": 1557,
+      "rejected_count": 476,
+      "coverage": 0.7659,
+      "selective_accuracy": 0.9268,
+      "error_capture_rate": 0.6851,
+      "false_rejection_rate_on_correct": 0.1364
+    }
+  ],
+  "calibration_caveat": "MASSIVE validation softmax scores are uncalibrated over 60 closed-set classes; confidence thresholds reduce blind acceptance of weak matches but do NOT guarantee out-of-domain detection.",
+  "test_split_accessed": false
+}

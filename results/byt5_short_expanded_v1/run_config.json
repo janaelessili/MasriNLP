@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "epochs": 2,
+  "batch": 4,
+  "lr": 5e-05,
+  "max_new": 320,
+  "warmup": 100,
+  "save_every": 256,
+  "prefix": "transliterate Franco to Egyptian Arabic: ",
+  "train_hash": "6d3d926416a4e5048aaf5e3ac3146c18545497f7dd7aae5fcc5055579027597a",
+  "val_hash": "41f0f9da27e25df0f2b72b01c95f77b50a83ecf4b5621e32082872729cfe055c",
+  "dev_hash": "64b998f0d1ad0c37de1ce280a1323ef29d48632678b56466e85280eaea7aa529",
+  "excluded_rows": [
+    518,
+    11905
+  ],
+  "pilot_model": "/content/drive/MyDrive/MasriNLP/models/byt5_short_pilot_v1"
+}

@@ -1,0 +1,266 @@
+{
+  "splits_analyzed": [
+    "data/splits/intent/train.csv",
+    "data/splits/intent/validation.csv"
+  ],
+  "test_split_accessed": false,
+  "counts": {
+    "train": 11165,
+    "validation": 2033,
+    "test_locked": 2974,
+    "removed_train_validation_overlap_rows": 349,
+    "removed_unique_norm_texts": 135
+  },
+  "imbalance": {
+    "max_train_intent": "calendar_set",
+    "max_train_count": 802,
+    "min_train_intent": "cooking_query",
+    "min_train_count": 4,
+    "imbalance_ratio": 200.5,
+    "median_train_count": 128.5,
+    "intents_absent_from_validation": [
+      "audio_volume_other"
+    ]
+  },
+  "text_diagnostics": {
+    "train_word_len_mean": 5.35,
+    "train_word_len_p95": 10.0,
+    "train_word_len_max": 24,
+    "train_char_len_mean": 27.43,
+    "val_word_len_mean": 5.26,
+    "train_has_latin_pct": 11.63,
+    "val_has_latin_pct": 10.87,
+    "train_has_digits_pct": 0.0,
+    "train_has_negation_or_cancel_pct": 10.84
+  },
+  "tokenization_arabert": {
+    "tokenizer_dir": "models/pretrained/arabertv02_twitter",
+    "train_raw": {
+      "num_samples": 11165,
+      "total_tokens": 97437,
+      "unk_token_count": 158,
+      "unk_token_pct": 0.1622,
+      "rows_with_any_unk": 126,
+      "rows_with_any_unk_pct": 1.1285,
+      "min": 3,
+      "p50": 8.0,
+      "mean": 8.73,
+      "p90": 13.0,
+      "p95": 15.0,
+      "p99": 20.0,
+      "max": 38,
+      "truncation_at_64": 0,
+      "truncation_at_96": 0,
+      "truncation_at_128": 0
+    },
+    "train_preprocessed": {
+      "num_samples": 11165,
+      "total_tokens": 97484,
+      "unk_token_count": 0,
+      "unk_token_pct": 0.0,
+      "rows_with_any_unk": 0,
+      "rows_with_any_unk_pct": 0.0,
+      "min": 3,
+      "p50": 8.0,
+      "mean": 8.73,
+      "p90": 13.0,
+      "p95": 15.0,
+      "p99": 20.0,
+      "max": 38,
+      "truncation_at_64": 0,
+      "truncation_at_96": 0,
+      "truncation_at_128": 0
+    },
+    "val_raw": {
+      "num_samples": 2033,
+      "total_tokens": 17333,
+      "unk_token_count": 31,
+      "unk_token_pct": 0.1788,
+      "rows_with_any_unk": 27,
+      "rows_with_any_unk_pct": 1.3281,
+      "min": 3,
+      "p50": 8.0,
+      "mean": 8.53,
+      "p90": 13.0,
+      "p95": 15.0,
+      "p99": 20.0,
+      "max": 29,
+      "truncation_at_64": 0,
+      "truncation_at_96": 0,
+      "truncation_at_128": 0
+    },
+    "val_preprocessed": {
+      "num_samples": 2033,
+      "total_tokens": 17341,
+      "unk_token_count": 0,
+      "unk_token_pct": 0.0,
+      "rows_with_any_unk": 0,
+      "rows_with_any_unk_pct": 0.0,
+      "min": 3,
+      "p50": 8.0,
+      "mean": 8.53,
+      "p90": 13.0,
+      "p95": 15.0,
+      "p99": 20.0,
+      "max": 30,
+      "truncation_at_64": 0,
+      "truncation_at_96": 0,
+      "truncation_at_128": 0
+    },
+    "selected_max_length": 96
+  },
+  "top_10_intents": [
+    {
+      "intent": "calendar_set",
+      "train_count": 802,
+      "val_count": 131
+    },
+    {
+      "intent": "play_music",
+      "train_count": 629,
+      "val_count": 123
+    },
+    {
+      "intent": "weather_query",
+      "train_count": 559,
+      "val_count": 126
+    },
+    {
+      "intent": "calendar_query",
+      "train_count": 557,
+      "val_count": 102
+    },
+    {
+      "intent": "general_quirky",
+      "train_count": 550,
+      "val_count": 105
+    },
+    {
+      "intent": "qa_factoid",
+      "train_count": 533,
+      "val_count": 90
+    },
+    {
+      "intent": "news_query",
+      "train_count": 500,
+      "val_count": 82
+    },
+    {
+      "intent": "email_query",
+      "train_count": 417,
+      "val_count": 73
+    },
+    {
+      "intent": "email_sendemail",
+      "train_count": 350,
+      "val_count": 63
+    },
+    {
+      "intent": "datetime_query",
+      "train_count": 339,
+      "val_count": 64
+    }
+  ],
+  "bottom_10_intents": [
+    {
+      "intent": "datetime_convert",
+      "train_count": 51,
+      "val_count": 9
+    },
+    {
+      "intent": "iot_wemo_off",
+      "train_count": 48,
+      "val_count": 5
+    },
+    {
+      "intent": "iot_wemo_on",
+      "train_count": 48,
+      "val_count": 7
+    },
+    {
+      "intent": "music_settings",
+      "train_count": 47,
+      "val_count": 8
+    },
+    {
+      "intent": "audio_volume_down",
+      "train_count": 45,
+      "val_count": 8
+    },
+    {
+      "intent": "general_greet",
+      "train_count": 22,
+      "val_count": 2
+    },
+    {
+      "intent": "iot_hue_lighton",
+      "train_count": 21,
+      "val_count": 5
+    },
+    {
+      "intent": "audio_volume_other",
+      "train_count": 18,
+      "val_count": 0
+    },
+    {
+      "intent": "music_dislikeness",
+      "train_count": 14,
+      "val_count": 2
+    },
+    {
+      "intent": "cooking_query",
+      "train_count": 4,
+      "val_count": 2
+    }
+  ],
+  "scenario_counts_train": {
+    "calendar": 1660,
+    "play": 1342,
+    "qa": 1147,
+    "email": 948,
+    "iot": 741,
+    "general": 641,
+    "weather": 559,
+    "lists": 512,
+    "news": 500,
+    "transport": 466,
+    "recommendation": 432,
+    "datetime": 390,
+    "social": 390,
+    "alarm": 388,
+    "music": 318,
+    "audio": 268,
+    "takeaway": 253,
+    "cooking": 210
+  },
+  "scenario_counts_val": {
+    "calendar": 280,
+    "play": 260,
+    "qa": 214,
+    "email": 157,
+    "weather": 126,
+    "general": 122,
+    "iot": 118,
+    "lists": 112,
+    "transport": 110,
+    "news": 82,
+    "datetime": 73,
+    "recommendation": 69,
+    "social": 68,
+    "alarm": 64,
+    "music": 56,
+    "takeaway": 44,
+    "cooking": 43,
+    "audio": 35
+  },
+  "duplicates_and_conflicts_raw": {
+    "train_exact_norm_duplicates": 524,
+    "train_intent_norm_duplicates": 551,
+    "val_exact_norm_duplicates": 26,
+    "val_intent_norm_duplicates": 31,
+    "train_conflicting_norm_texts": 54,
+    "train_conflicting_rows": 217,
+    "val_conflicting_norm_texts": 7,
+    "val_conflicting_rows": 16
+  }
+}

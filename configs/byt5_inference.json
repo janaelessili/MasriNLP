@@ -1,0 +1,19 @@
+{
+  "model_dir": "models/byt5_short_expanded_v1",
+  "prompt_prefix": "transliterate Franco to Egyptian Arabic: ",
+  "max_new_tokens": 320,
+  "num_beams": 1,
+  "do_sample": false,
+  "use_cache": true,
+  "torch_dtype": "float32",
+  "local_files_only": true,
+  "source_training_run": {
+    "checkpoint_step": 6206,
+    "transformers_version": "4.57.1",
+    "validation_samples": 1692,
+    "validation_cer": 0.09489845094664372,
+    "validation_wer": 0.37133947939262474,
+    "validation_exact_match": 0.09810874704491726,
+    "validation_eos_rate": 0.9994089834515366
+  }
+}

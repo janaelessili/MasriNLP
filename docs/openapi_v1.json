@@ -1,0 +1,1450 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "MasriNLP Local Inference API",
+    "description": "Local FastAPI inference server exposing genuine trained Egyptian Arabic & Franco NLP models through the unified single-pass MasriEngine (ByT5 transliteration, AraBERTv02-Twitter sentiment, AraBERTv02-Twitter MASSIVE intent, and classical baselines).",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/v1/health": {
+      "get": {
+        "tags": [
+          "System & Health"
+        ],
+        "summary": "Liveness Check",
+        "description": "Lightweight server health probe. Never triggers lazy model loading.",
+        "operationId": "health_check_api_v1_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HealthResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/ready": {
+      "get": {
+        "tags": [
+          "System & Health"
+        ],
+        "summary": "Readiness & Artifact Verification",
+        "description": "Reports engine initialization status and local model file availability without loading lazy weights. Explicitly distinguishes `unloaded_lazy`, `loaded`, `missing`, and `failed` states.",
+        "operationId": "readiness_check_api_v1_ready_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReadyResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Engine uninitialized or required local artifacts missing/failed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReadyResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/models": {
+      "get": {
+        "tags": [
+          "Discovery & Metadata"
+        ],
+        "summary": "Loaded & Available Models",
+        "description": "Returns public-safe model architectures, lazy/loaded/missing states, reuse load counts, and validation metrics without local disk paths.",
+        "operationId": "list_models_api_v1_models_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ModelsInventoryResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/capabilities": {
+      "get": {
+        "tags": [
+          "Discovery & Metadata"
+        ],
+        "summary": "Server Capabilities & Limitations",
+        "description": "Returns allowlisted tasks, pipeline profiles, device/backend selectors, input limits, and documented model caveats.",
+        "operationId": "get_capabilities_api_v1_capabilities_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CapabilitiesResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/intents": {
+      "get": {
+        "tags": [
+          "Discovery & Metadata"
+        ],
+        "summary": "Official MASSIVE Intent Taxonomy & Scope Statuses",
+        "description": "Returns all 60 official MASSIVE intents and 18 scenarios in English and Arabic alongside separate confidence & Phase 06 actionability statuses.",
+        "operationId": "get_intents_api_v1_intents_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IntentsTaxonomyResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/analyze": {
+      "post": {
+        "tags": [
+          "NLP Analysis"
+        ],
+        "summary": "Unified Single-Pass MasriNLP Analysis",
+        "description": "Executes shared single-pass language detection, code-switching protection, conditional ByT5 Franco transliteration, Egyptian Arabic display normalization, sentiment classification, and MASSIVE 60-class intent + scope evaluation. Requested subsets skip unused stages cleanly without loading unneeded model weights.",
+        "operationId": "analyze_text_api_v1_analyze_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AnalysisRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnifiedAnalysisResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Request Entity Too Large",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/detect-language": {
+      "post": {
+        "tags": [
+          "Single-Task NLP Endpoints"
+        ],
+        "summary": "Token & Sentence Script/Language Detection",
+        "description": "Deterministic script & token classification (Arabic, Franco, English, URL, email, number, ambiguity) without loading neural models.",
+        "operationId": "detect_language_api_v1_detect_language_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SingleTaskRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnifiedAnalysisResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/transliterate": {
+      "post": {
+        "tags": [
+          "Single-Task NLP Endpoints"
+        ],
+        "summary": "Franco-Arabic Code-Switched Transliteration",
+        "description": "Invokes fine-tuned `byt5_short_expanded_v1` solely on Franco spans while preserving English, URLs, emails, and numbers in order.",
+        "operationId": "transliterate_text_api_v1_transliterate_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SingleTaskRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnifiedAnalysisResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/normalize": {
+      "post": {
+        "tags": [
+          "Single-Task NLP Endpoints"
+        ],
+        "summary": "Conservative Egyptian Arabic Display Normalization",
+        "description": "Applies conservative Unicode, orthography, negation-preserving, and proclitic-preserving display normalization without loading neural weights.",
+        "operationId": "normalize_text_api_v1_normalize_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SingleTaskRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnifiedAnalysisResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/sentiment": {
+      "post": {
+        "tags": [
+          "Single-Task NLP Endpoints"
+        ],
+        "summary": "Egyptian Arabic & Franco Sentiment Analysis",
+        "description": "Classifies text into `POSITIVE`, `NEGATIVE`, `MIXED`, or `OBJECTIVE` via fine-tuned AraBERTv02-Twitter or Logistic Regression. Skips ByT5 on pure Arabic/English text.",
+        "operationId": "analyze_sentiment_api_v1_sentiment_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SingleTaskRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnifiedAnalysisResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/intent": {
+      "post": {
+        "tags": [
+          "Single-Task NLP Endpoints"
+        ],
+        "summary": "MASSIVE 60-Class Intent Classification & Scope Assessment",
+        "description": "Predicts bilingual MASSIVE intent & top-3 candidates alongside decoupled Phase 06 actionability/scope statuses (`in_scope_candidate`, `uncertain`, `ambiguous`, `possible_out_of_scope`, `possible_multi_intent`, `non_actionable_candidate`). Never executes external user actions.",
+        "operationId": "classify_intent_api_v1_intent_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SingleTaskRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnifiedAnalysisResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AnalysisRequest": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Text",
+            "description": "Input text in Egyptian Arabic, Franco-Arabic (Arabizi), English, or code-switched form (max 2,000 NFC chars)."
+          },
+          "device": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "cpu",
+              "cuda"
+            ],
+            "title": "Device",
+            "description": "Execution device allowlist (`auto`, `cpu`, `cuda`). Defaults to `auto` with explicit GPU-to-CPU fallback.",
+            "default": "auto"
+          },
+          "pipeline_profile": {
+            "type": "string",
+            "enum": [
+              "improved",
+              "legacy"
+            ],
+            "title": "Pipeline Profile",
+            "description": "Linguistic detection/code-switching/normalization profile (`improved` Phase 06 v2 or `legacy` Phase 03 v1).",
+            "default": "improved"
+          },
+          "sentiment_backend": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "transformer",
+              "classical"
+            ],
+            "title": "Sentiment Backend",
+            "description": "Sentiment classifier selector (`auto`, `transformer`, `classical`).",
+            "default": "auto"
+          },
+          "intent_backend": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "transformer",
+              "classical"
+            ],
+            "title": "Intent Backend",
+            "description": "Intent classifier selector (`auto`, `transformer`, `classical`).",
+            "default": "auto"
+          },
+          "tasks": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "language_detection",
+                    "transliteration",
+                    "normalization",
+                    "sentiment",
+                    "intent",
+                    "full"
+                  ]
+                },
+                "type": "array",
+                "minItems": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Tasks",
+            "description": "Explicit list of engine tasks (`language_detection`, `transliteration`, `normalization`, `sentiment`, `intent`, or `full`). Defaults to full analysis when omitted."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "title": "AnalysisRequest",
+        "description": "Request body for `POST /api/v1/analyze` with explicit task routing.",
+        "examples": [
+          {
+            "device": "auto",
+            "intent_backend": "auto",
+            "pipeline_profile": "improved",
+            "sentiment_backend": "auto",
+            "tasks": [
+              "language_detection",
+              "transliteration",
+              "normalization",
+              "sentiment",
+              "intent"
+            ],
+            "text": "ana 3andy meeting bokra el sa3a 8"
+          },
+          {
+            "device": "auto",
+            "intent_backend": "auto",
+            "pipeline_profile": "improved",
+            "sentiment_backend": "auto",
+            "tasks": [
+              "full"
+            ],
+            "text": "انا مبسوطة أوي بالنتيجة"
+          }
+        ]
+      },
+      "CapabilitiesResponse": {
+        "properties": {
+          "schema_version": {
+            "type": "string",
+            "title": "Schema Version"
+          },
+          "supported_tasks": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Supported Tasks"
+          },
+          "supported_pipeline_profiles": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Supported Pipeline Profiles"
+          },
+          "supported_devices": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Supported Devices"
+          },
+          "supported_sentiment_backends": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Supported Sentiment Backends"
+          },
+          "supported_intent_backends": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Supported Intent Backends"
+          },
+          "max_input_chars": {
+            "type": "integer",
+            "title": "Max Input Chars"
+          },
+          "max_request_bytes": {
+            "type": "integer",
+            "title": "Max Request Bytes"
+          },
+          "max_concurrent_requests": {
+            "type": "integer",
+            "title": "Max Concurrent Requests"
+          },
+          "sentiment_labels": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Sentiment Labels"
+          },
+          "intent_count": {
+            "type": "integer",
+            "title": "Intent Count"
+          },
+          "scenario_count": {
+            "type": "integer",
+            "title": "Scenario Count"
+          },
+          "prediction_statuses": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Prediction Statuses"
+          },
+          "actionability_statuses": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Actionability Statuses"
+          },
+          "execute_external_actions": {
+            "type": "boolean",
+            "title": "Execute External Actions"
+          },
+          "scores_calibrated": {
+            "type": "boolean",
+            "title": "Scores Calibrated"
+          },
+          "caveats": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Caveats"
+          }
+        },
+        "type": "object",
+        "required": [
+          "schema_version",
+          "supported_tasks",
+          "supported_pipeline_profiles",
+          "supported_devices",
+          "supported_sentiment_backends",
+          "supported_intent_backends",
+          "max_input_chars",
+          "max_request_bytes",
+          "max_concurrent_requests",
+          "sentiment_labels",
+          "intent_count",
+          "scenario_count",
+          "prediction_statuses",
+          "actionability_statuses",
+          "execute_external_actions",
+          "scores_calibrated",
+          "caveats"
+        ],
+        "title": "CapabilitiesResponse",
+        "description": "Public discovery document describing supported tasks, backends, limits, and caveats."
+      },
+      "ComponentState": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "task": {
+            "type": "string",
+            "title": "Task"
+          },
+          "state": {
+            "type": "string",
+            "title": "State",
+            "description": "One of: `unloaded_lazy`, `loaded`, `missing`, `failed`."
+          },
+          "artifacts_present": {
+            "type": "boolean",
+            "title": "Artifacts Present"
+          },
+          "device": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Device"
+          },
+          "load_count": {
+            "type": "integer",
+            "title": "Load Count",
+            "default": 0
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "task",
+          "state",
+          "artifacts_present"
+        ],
+        "title": "ComponentState",
+        "description": "Public-safe status for an individual NLP model/pipeline component."
+      },
+      "ErrorResponse": {
+        "properties": {
+          "error": {
+            "type": "string",
+            "title": "Error",
+            "description": "Machine-readable sanitized error code."
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "description": "Human-readable error description."
+          },
+          "status_code": {
+            "type": "integer",
+            "title": "Status Code",
+            "description": "HTTP status code."
+          },
+          "request_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Request Id",
+            "description": "Request identifier for correlation."
+          },
+          "details": {
+            "anyOf": [
+              {
+                "items": {
+                  "additionalProperties": true,
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Details",
+            "description": "Optional validation field errors."
+          }
+        },
+        "type": "object",
+        "required": [
+          "error",
+          "message",
+          "status_code"
+        ],
+        "title": "ErrorResponse",
+        "description": "Sanitized uniform JSON error envelope (never exposes Python tracebacks or disk paths)."
+      },
+      "HealthResponse": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "examples": [
+              "ok"
+            ]
+          },
+          "service": {
+            "type": "string",
+            "title": "Service",
+            "examples": [
+              "masrinlp-api"
+            ]
+          },
+          "version": {
+            "type": "string",
+            "title": "Version",
+            "examples": [
+              "1.0.0"
+            ]
+          },
+          "schema_version": {
+            "type": "string",
+            "title": "Schema Version",
+            "examples": [
+              "1.0.0"
+            ]
+          },
+          "uptime_s": {
+            "type": "number",
+            "minimum": 0.0,
+            "title": "Uptime S"
+          }
+        },
+        "type": "object",
+        "required": [
+          "status",
+          "service",
+          "version",
+          "schema_version",
+          "uptime_s"
+        ],
+        "title": "HealthResponse",
+        "description": "Lightweight liveness check (never loads ML weights)."
+      },
+      "IntentItemResponse": {
+        "properties": {
+          "intent_id": {
+            "type": "integer",
+            "title": "Intent Id"
+          },
+          "intent": {
+            "type": "string",
+            "title": "Intent"
+          },
+          "scenario_id": {
+            "type": "integer",
+            "title": "Scenario Id"
+          },
+          "scenario": {
+            "type": "string",
+            "title": "Scenario"
+          },
+          "intent_english": {
+            "type": "string",
+            "title": "Intent English"
+          },
+          "intent_arabic": {
+            "type": "string",
+            "title": "Intent Arabic"
+          }
+        },
+        "type": "object",
+        "required": [
+          "intent_id",
+          "intent",
+          "scenario_id",
+          "scenario",
+          "intent_english",
+          "intent_arabic"
+        ],
+        "title": "IntentItemResponse"
+      },
+      "IntentsTaxonomyResponse": {
+        "properties": {
+          "total_intents": {
+            "type": "integer",
+            "title": "Total Intents"
+          },
+          "total_scenarios": {
+            "type": "integer",
+            "title": "Total Scenarios"
+          },
+          "scenarios": {
+            "items": {
+              "$ref": "#/components/schemas/ScenarioItemResponse"
+            },
+            "type": "array",
+            "title": "Scenarios"
+          },
+          "intents": {
+            "items": {
+              "$ref": "#/components/schemas/IntentItemResponse"
+            },
+            "type": "array",
+            "title": "Intents"
+          },
+          "prediction_statuses": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Prediction Statuses"
+          },
+          "actionability_statuses": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Actionability Statuses"
+          }
+        },
+        "type": "object",
+        "required": [
+          "total_intents",
+          "total_scenarios",
+          "scenarios",
+          "intents",
+          "prediction_statuses",
+          "actionability_statuses"
+        ],
+        "title": "IntentsTaxonomyResponse",
+        "description": "Official MASSIVE taxonomy plus separate confidence & Phase 06 actionability statuses."
+      },
+      "ModelMetadataItem": {
+        "properties": {
+          "model_key": {
+            "type": "string",
+            "title": "Model Key"
+          },
+          "task": {
+            "type": "string",
+            "title": "Task"
+          },
+          "architecture": {
+            "type": "string",
+            "title": "Architecture"
+          },
+          "backend": {
+            "type": "string",
+            "title": "Backend"
+          },
+          "state": {
+            "type": "string",
+            "title": "State",
+            "description": "One of: `unloaded_lazy`, `loaded`, `missing`, `failed`."
+          },
+          "artifacts_present": {
+            "type": "boolean",
+            "title": "Artifacts Present"
+          },
+          "device": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Device"
+          },
+          "load_count": {
+            "type": "integer",
+            "title": "Load Count",
+            "default": 0
+          },
+          "validated_metrics": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Validated Metrics"
+          },
+          "notes": {
+            "type": "string",
+            "title": "Notes",
+            "default": ""
+          }
+        },
+        "type": "object",
+        "required": [
+          "model_key",
+          "task",
+          "architecture",
+          "backend",
+          "state",
+          "artifacts_present"
+        ],
+        "title": "ModelMetadataItem",
+        "description": "Public-safe metadata entry without exposing local filesystem paths."
+      },
+      "ModelsInventoryResponse": {
+        "properties": {
+          "schema_version": {
+            "type": "string",
+            "title": "Schema Version"
+          },
+          "engine_initialized": {
+            "type": "boolean",
+            "title": "Engine Initialized"
+          },
+          "models": {
+            "items": {
+              "$ref": "#/components/schemas/ModelMetadataItem"
+            },
+            "type": "array",
+            "title": "Models"
+          },
+          "resources": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Resources"
+          }
+        },
+        "type": "object",
+        "required": [
+          "schema_version",
+          "engine_initialized",
+          "models"
+        ],
+        "title": "ModelsInventoryResponse",
+        "description": "Inventory of available models and live process reuse statistics."
+      },
+      "ReadyResponse": {
+        "properties": {
+          "ready": {
+            "type": "boolean",
+            "title": "Ready"
+          },
+          "initialization_state": {
+            "type": "string",
+            "title": "Initialization State",
+            "description": "One of: `ready`, `initializing`, `degraded`, `failed`."
+          },
+          "cuda_available": {
+            "type": "boolean",
+            "title": "Cuda Available"
+          },
+          "active_requests": {
+            "type": "integer",
+            "title": "Active Requests"
+          },
+          "max_concurrent_requests": {
+            "type": "integer",
+            "title": "Max Concurrent Requests"
+          },
+          "queued_requests": {
+            "type": "integer",
+            "title": "Queued Requests"
+          },
+          "max_queued_requests": {
+            "type": "integer",
+            "title": "Max Queued Requests"
+          },
+          "components": {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/ComponentState"
+            },
+            "type": "object",
+            "title": "Components"
+          },
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Warnings"
+          }
+        },
+        "type": "object",
+        "required": [
+          "ready",
+          "initialization_state",
+          "cuda_available",
+          "active_requests",
+          "max_concurrent_requests",
+          "queued_requests",
+          "max_queued_requests",
+          "components"
+        ],
+        "title": "ReadyResponse",
+        "description": "Readiness check validating initialization state and artifact availability without loading weights."
+      },
+      "ScenarioItemResponse": {
+        "properties": {
+          "scenario_id": {
+            "type": "integer",
+            "title": "Scenario Id"
+          },
+          "scenario": {
+            "type": "string",
+            "title": "Scenario"
+          },
+          "english_label": {
+            "type": "string",
+            "title": "English Label"
+          },
+          "arabic_label": {
+            "type": "string",
+            "title": "Arabic Label"
+          }
+        },
+        "type": "object",
+        "required": [
+          "scenario_id",
+          "scenario",
+          "english_label",
+          "arabic_label"
+        ],
+        "title": "ScenarioItemResponse"
+      },
+      "SingleTaskRequest": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Text",
+            "description": "Input text in Egyptian Arabic, Franco-Arabic (Arabizi), English, or code-switched form (max 2,000 NFC chars)."
+          },
+          "device": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "cpu",
+              "cuda"
+            ],
+            "title": "Device",
+            "description": "Execution device allowlist (`auto`, `cpu`, `cuda`). Defaults to `auto` with explicit GPU-to-CPU fallback.",
+            "default": "auto"
+          },
+          "pipeline_profile": {
+            "type": "string",
+            "enum": [
+              "improved",
+              "legacy"
+            ],
+            "title": "Pipeline Profile",
+            "description": "Linguistic detection/code-switching/normalization profile (`improved` Phase 06 v2 or `legacy` Phase 03 v1).",
+            "default": "improved"
+          },
+          "sentiment_backend": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "transformer",
+              "classical"
+            ],
+            "title": "Sentiment Backend",
+            "description": "Sentiment classifier selector (`auto`, `transformer`, `classical`).",
+            "default": "auto"
+          },
+          "intent_backend": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "transformer",
+              "classical"
+            ],
+            "title": "Intent Backend",
+            "description": "Intent classifier selector (`auto`, `transformer`, `classical`).",
+            "default": "auto"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "title": "SingleTaskRequest",
+        "description": "Request body shared by single-purpose endpoints (`/detect-language`, `/transliterate`, `/normalize`, `/sentiment`, `/intent`).",
+        "examples": [
+          {
+            "device": "auto",
+            "intent_backend": "auto",
+            "pipeline_profile": "improved",
+            "sentiment_backend": "auto",
+            "text": "ana 3ayza aroo7 el gam3a bokra"
+          },
+          {
+            "device": "auto",
+            "intent_backend": "transformer",
+            "pipeline_profile": "improved",
+            "sentiment_backend": "transformer",
+            "text": "الموبايل حلو بس البطارية ضعيفة"
+          }
+        ]
+      },
+      "UnifiedAnalysisResponse": {
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "title": "Request Id"
+          },
+          "schema_version": {
+            "type": "string",
+            "title": "Schema Version"
+          },
+          "pipeline_profile": {
+            "type": "string",
+            "title": "Pipeline Profile"
+          },
+          "original_text": {
+            "type": "string",
+            "title": "Original Text"
+          },
+          "detected_language": {
+            "type": "string",
+            "title": "Detected Language"
+          },
+          "language_spans": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Language Spans"
+          },
+          "raw_transliteration": {
+            "type": "string",
+            "title": "Raw Transliteration"
+          },
+          "code_switching_output": {
+            "type": "string",
+            "title": "Code Switching Output"
+          },
+          "normalized_text": {
+            "type": "string",
+            "title": "Normalized Text"
+          },
+          "protected_tokens": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Protected Tokens"
+          },
+          "sentiment": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Sentiment"
+          },
+          "intent": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Intent"
+          },
+          "scenario": {
+            "type": "string",
+            "title": "Scenario"
+          },
+          "top_intents": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Top Intents"
+          },
+          "prediction_status": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Prediction Status"
+          },
+          "task_statuses": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Task Statuses"
+          },
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Warnings"
+          },
+          "models_used": {
+            "additionalProperties": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": "object",
+            "title": "Models Used"
+          },
+          "devices_used": {
+            "additionalProperties": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": "object",
+            "title": "Devices Used"
+          },
+          "fallback_events": {
+            "items": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Fallback Events"
+          },
+          "timing_breakdown_ms": {
+            "additionalProperties": {
+              "type": "number"
+            },
+            "type": "object",
+            "title": "Timing Breakdown Ms"
+          },
+          "total_processing_time_ms": {
+            "type": "number",
+            "title": "Total Processing Time Ms"
+          },
+          "is_simulation": {
+            "type": "boolean",
+            "title": "Is Simulation"
+          }
+        },
+        "additionalProperties": true,
+        "type": "object",
+        "required": [
+          "request_id",
+          "schema_version",
+          "pipeline_profile",
+          "original_text",
+          "detected_language",
+          "language_spans",
+          "raw_transliteration",
+          "code_switching_output",
+          "normalized_text",
+          "protected_tokens",
+          "sentiment",
+          "intent",
+          "scenario",
+          "top_intents",
+          "prediction_status",
+          "task_statuses",
+          "warnings",
+          "models_used",
+          "devices_used",
+          "fallback_events",
+          "timing_breakdown_ms",
+          "total_processing_time_ms",
+          "is_simulation"
+        ],
+        "title": "UnifiedAnalysisResponse",
+        "description": "Complete Phase 06 `MasriEngine` JSON response envelope (`v1.0.0`)."
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "System & Health",
+      "description": "Server liveness, readiness, and local artifact checks without eager weight loading."
+    },
+    {
+      "name": "Discovery & Metadata",
+      "description": "Model registry metadata, capability limits, and bilingual MASSIVE taxonomy."
+    },
+    {
+      "name": "NLP Analysis",
+      "description": "Unified single-pass NLP orchestration sharing detection & conditional ByT5 execution."
+    },
+    {
+      "name": "Single-Task NLP Endpoints",
+      "description": "Task-focused endpoints executing strictly needed MasriEngine stages."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "cuda_available": true,
+  "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "total_vram_mib": 6143.5,
+  "free_vram_before_mib": 4257.0,
+  "vram_after_byt5_mib": 1157.01,
+  "vram_after_byt5_plus_sentiment_mib": 1673.84,
+  "vram_after_all_3_models_mib": 2190.62,
+  "reserved_after_all_3_models_mib": 2354.0,
+  "peak_combined_inference_allocated_mib": 2200.84,
+  "peak_combined_inference_reserved_mib": 2360.0,
+  "free_vram_with_all_3_resident_mib": 1917.0,
+  "all_3_fit_simultaneously_on_cuda": true,
+  "ram_progression_mib": {
+    "before": {
+      "process_rss_mib": 4245.82,
+      "process_peak_rss_mib": 4278.2,
+      "system_total_ram_mib": 16109.12,
+      "system_avail_ram_mib": 3709.89
+    },
+    "after_byt5": {
+      "process_rss_mib": 4245.87,
+      "process_peak_rss_mib": 5388.89,
+      "system_total_ram_mib": 16109.12,
+      "system_avail_ram_mib": 3710.0
+    },
+    "after_byt5_sentiment": {
+      "process_rss_mib": 4257.66,
+      "process_peak_rss_mib": 5388.89,
+      "system_total_ram_mib": 16109.12,
+      "system_avail_ram_mib": 3703.27
+    },
+    "after_all_3": {
+      "process_rss_mib": 4269.43,
+      "process_peak_rss_mib": 5388.89,
+      "system_total_ram_mib": 16109.12,
+      "system_avail_ram_mib": 3688.77
+    }
+  },
+  "mean_combined_latency_ms": 677.41,
+  "sample_outputs": [
+    {
+      "input": "sa7eeny el sa3a 7 el sob7 bokra",
+      "pipeline_invoked": true,
+      "sentiment": "OBJECTIVE",
+      "intent": "alarm_set",
+      "intent_status": "confident",
+      "combined_ms": 881.36
+    },
+    {
+      "input": "el gaw 3amel eh bokra fy cairo?",
+      "pipeline_invoked": true,
+      "sentiment": "OBJECTIVE",
+      "intent": "weather_query",
+      "intent_status": "confident",
+      "combined_ms": 1084.11
+    },
+    {
+      "input": "الجو وحش وممطر أوي النهاردة بس مش بسأل على توقعات بكرة",
+      "pipeline_invoked": false,
+      "sentiment": "OBJECTIVE",
+      "intent": "weather_query",
+      "intent_status": "confident",
+      "combined_ms": 12.6
+    },
+    {
+      "input": "eb3at email l ahmed olo el meeting et2agel",
+      "pipeline_invoked": true,
+      "sentiment": "OBJECTIVE",
+      "intent": "email_sendemail",
+      "intent_status": "confident",
+      "combined_ms": 731.56
+    }
+  ]
+}

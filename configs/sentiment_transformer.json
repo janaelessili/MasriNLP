@@ -1,0 +1,101 @@
+{
+  "phase": "04B",
+  "base_model": {
+    "model_id": "aubmindlab/bert-base-arabertv02-twitter",
+    "revision_sha": "0decc2e761667f0aea7aa94546ada5a32a6e5bb8",
+    "local_dir": "models/pretrained/arabertv02_twitter",
+    "use_safetensors": true,
+    "trust_remote_code": false
+  },
+  "data": {
+    "train_split": "data/splits/sentiment/train.csv",
+    "validation_split": "data/splits/sentiment/validation.csv",
+    "locked_test_split": "data/splits/sentiment/test.csv",
+    "dev_benchmark": "data/custom/phase04a_sentiment_dev_benchmark.json",
+    "dev_benchmark_manifest": "data/custom/phase04a_sentiment_dev_benchmark.manifest.json",
+    "text_column": "original_text",
+    "label_column": "canonical_label"
+  },
+  "labels": {
+    "canonical_labels": [
+      "POSITIVE",
+      "NEGATIVE",
+      "MIXED",
+      "OBJECTIVE"
+    ],
+    "label2id": {
+      "POSITIVE": 0,
+      "NEGATIVE": 1,
+      "MIXED": 2,
+      "OBJECTIVE": 3
+    },
+    "id2label": {
+      "0": "POSITIVE",
+      "1": "NEGATIVE",
+      "2": "MIXED",
+      "3": "OBJECTIVE"
+    }
+  },
+  "preprocessing": {
+    "name": "arabert_twitter_sentiment_v1",
+    "do_lower_case": false,
+    "nfkc_normalize": true,
+    "html_unescape": true,
+    "strip_diacritics": true,
+    "strip_tatweel": true,
+    "strip_variation_selector_fe0f": true,
+    "replace_urls_emails_mentions": true,
+    "url_placeholder": "[رابط]",
+    "email_placeholder": "[بريد]",
+    "mention_placeholder": "[مستخدم]",
+    "map_hindi_digits": true,
+    "split_hashtags": true,
+    "collapse_non_digit_repetition_to": 2,
+    "space_emojis_individually": true,
+    "space_punctuation": true,
+    "preserve_negation_and_contrast": true,
+    "preserve_alef_hamza_and_teh_marbuta": true
+  },
+  "training": {
+    "seed": 42,
+    "max_length": 128,
+    "micro_batch_size": 8,
+    "gradient_accumulation_steps": 4,
+    "effective_batch_size": 32,
+    "learning_rate": 2e-5,
+    "max_epochs": 5,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "warmup_ratio": 0.1,
+    "early_stopping_patience": 2,
+    "selection_metric": "macro_f1",
+    "fp16": true,
+    "gradient_checkpointing": false,
+    "num_workers": 0,
+    "weighted_loss_mode_a": "none",
+    "weighted_loss_mode_b": "sqrt_inverse_freq"
+  },
+  "artifacts": {
+    "checkpoints_root": "checkpoints/sentiment",
+    "exported_model_dir": "models/sentiment/arabert_twitter",
+    "results_dir": "results/sentiment_transformer",
+    "reports_dir": "reports/sentiment_transformer",
+    "classical_baseline_model_dir": "models/sentiment/selected",
+    "classical_baseline_macro_f1": 0.43776
+  },
+  "inference": {
+    "default_backend_policy": "auto",
+    "max_length": 128,
+    "device": "auto",
+    "fallback_on_error": false,
+    "uncertainty_policy": {
+      "min_max_prob": 0.5,
+      "min_margin": 0.12,
+      "min_decision_margin": 0.25,
+      "validation_basis_samples": 997,
+      "validation_coverage": 0.8776,
+      "validation_accepted_accuracy": 0.768,
+      "notes": "Principled validation-derived abstention status preserving predicted class and raw scores without inventing a fifth class."
+    }
+  }
+}

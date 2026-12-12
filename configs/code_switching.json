@@ -1,0 +1,23 @@
+{
+  "franco_proclitic_before_english": {
+    "el": "الـ",
+    "wel": "والـ",
+    "fel": "في الـ",
+    "bel": "بالـ",
+    "lel": "للـ"
+  },
+  "max_franco_chunk_chars": 180,
+  "protected_categories": [
+    "ARABIC_SCRIPT",
+    "ENGLISH",
+    "URL",
+    "EMAIL",
+    "MENTION",
+    "HASHTAG",
+    "NUMBER",
+    "EMOJI",
+    "PUNCTUATION",
+    "AMBIGUOUS",
+    "UNKNOWN"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "preserved_utc": "2026-12-12T19:11:00Z",
+  "reason": "Phase 09 McNemar rounded survival p-values to 8/10 decimal places, truncating 2.0281e-15 and 4.3489e-12 to 0.0.",
+  "sentiment_paired_significance_mcnemar_before": {
+    "exp_b_vs_logistic_regression": {
+      "n10_a_right_b_wrong": 182,
+      "n01_b_right_a_wrong": 58,
+      "chi2_cc": 63.0375,
+      "p_value": 0.0
+    },
+    "exp_b_vs_linear_svm": {
+      "n10_a_right_b_wrong": 126,
+      "n01_b_right_a_wrong": 88,
+      "chi2_cc": 6.397196,
+      "p_value": 0.01143007
+    },
+    "exp_b_vs_exp_a_standard_ce": {
+      "n10_a_right_b_wrong": 28,
+      "n01_b_right_a_wrong": 41,
+      "chi2_cc": 2.086957,
+      "p_value": 0.14856177
+    }
+  },
+  "intent_paired_significance_mcnemar_before": {
+    "arabert_vs_logistic_regression": {
+      "n10_a_right_b_wrong": 277,
+      "n01_b_right_a_wrong": 143,
+      "chi2_cc": 42.116667,
+      "p_value": 1e-10
+    },
+    "arabert_vs_linear_svm": {
+      "n10_a_right_b_wrong": 261,
+      "n01_b_right_a_wrong": 160,
+      "chi2_cc": 23.752969,
+      "p_value": 1.0953e-06
+    },
+    "arabert_vs_logistic_regression_unseen_2690": {
+      "n10_a_right_b_wrong": 258,
+      "n01_b_right_a_wrong": 122,
+      "chi2_cc": 47.960526,
+      "p_value": 0.0
+    }
+  }
+}

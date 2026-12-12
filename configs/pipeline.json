@@ -1,0 +1,10 @@
+{
+  "model_name": "byt5_short_expanded_v1",
+  "inference_config_path": "configs/byt5_inference.json",
+  "language_detection_config_path": "configs/language_detection.json",
+  "code_switching_config_path": "configs/code_switching.json",
+  "normalization_config_path": "configs/normalization.json",
+  "include_raw_transliteration": true,
+  "max_input_chars": 2000,
+  "lazy_load_model": false
+}

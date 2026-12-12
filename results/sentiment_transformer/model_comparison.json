@@ -1,0 +1,604 @@
+{
+  "selected_transformer_experiment": "exp_b_weighted_ce",
+  "selected_model_dir": "models/sentiment/arabert_twitter",
+  "replaces_classical_default_policy": true,
+  "classical_lr_baseline_macro_f1": 0.43776,
+  "experiment_a": {
+    "experiment_name": "exp_a_standard_ce",
+    "status": "completed",
+    "resumed_from_checkpoint": true,
+    "resume_start_step": 100,
+    "final_global_step": 1250,
+    "stopped_early": false,
+    "best_epoch": 4,
+    "best_val_macro_f1": 0.594084,
+    "best_val_metrics": {
+      "loss": 0.776316,
+      "num_samples": 997,
+      "accuracy": 0.741224,
+      "balanced_accuracy": 0.5936,
+      "macro_precision": 0.597442,
+      "macro_recall": 0.5936,
+      "macro_f1": 0.594084,
+      "weighted_f1": 0.741925,
+      "per_class": {
+        "POSITIVE": {
+          "precision": 0.558824,
+          "recall": 0.481013,
+          "f1": 0.517007,
+          "support": 79
+        },
+        "NEGATIVE": {
+          "precision": 0.578125,
+          "recall": 0.660714,
+          "f1": 0.616667,
+          "support": 168
+        },
+        "MIXED": {
+          "precision": 0.402439,
+          "recall": 0.39759,
+          "f1": 0.4,
+          "support": 83
+        },
+        "OBJECTIVE": {
+          "precision": 0.850382,
+          "recall": 0.835082,
+          "f1": 0.842663,
+          "support": 667
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "POSITIVE",
+          "NEGATIVE",
+          "MIXED",
+          "OBJECTIVE"
+        ],
+        "matrix": [
+          [
+            38,
+            1,
+            6,
+            34
+          ],
+          [
+            4,
+            111,
+            16,
+            37
+          ],
+          [
+            1,
+            22,
+            33,
+            27
+          ],
+          [
+            25,
+            58,
+            27,
+            557
+          ]
+        ]
+      },
+      "eval_batch_mean_latency_ms": 16.723,
+      "eval_per_sample_mean_latency_ms": 0.5368
+    },
+    "class_weight_mode": "none",
+    "class_weights_train_only": {
+      "POSITIVE": 1.0,
+      "NEGATIVE": 1.0,
+      "MIXED": 1.0,
+      "OBJECTIVE": 1.0
+    },
+    "total_parameters": 135196420,
+    "trainable_parameters": 135196420,
+    "train_samples": 7979,
+    "val_samples": 997,
+    "train_duration_s": 363.03,
+    "peak_gpu_allocated_mib": 2606.34,
+    "peak_gpu_reserved_mib": 2890.0,
+    "dataset_hashes": {
+      "train_csv_sha256": "8e652f5bd560570074eb3735dd03012174310d86986569d697300524cf58271f",
+      "val_csv_sha256": "57c5214ded68d69b068e1d45823fc4cb3b793f22a678a29829613ce2a87caa00"
+    },
+    "config": {
+      "experiment_name": "exp_a_standard_ce",
+      "weighted_loss_mode": "none",
+      "max_epochs": 5,
+      "max_length": 128,
+      "micro_batch_size": 8,
+      "gradient_accumulation_steps": 4,
+      "effective_batch_size": 32,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "max_grad_norm": 1.0,
+      "warmup_ratio": 0.1,
+      "early_stopping_patience": 2,
+      "seed": 42,
+      "fp16": true,
+      "gradient_checkpointing": false,
+      "base_model_dir": "models/pretrained/arabertv02_twitter",
+      "base_model_revision": "0decc2e761667f0aea7aa94546ada5a32a6e5bb8"
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "global_step": 250,
+        "train_loss": 0.836914,
+        "val_loss": 0.68747,
+        "val_accuracy": 0.740221,
+        "val_balanced_accuracy": 0.465575,
+        "val_macro_f1": 0.495518,
+        "val_weighted_f1": 0.705728,
+        "val_pos_f1": 0.422764,
+        "val_neg_f1": 0.578947,
+        "val_mixed_f1": 0.138614,
+        "val_obj_f1": 0.841746,
+        "val_mixed_recall": 0.084337,
+        "epoch_duration_s": 25.11,
+        "lr_end": 1.7777777777777777e-05
+      },
+      {
+        "epoch": 2,
+        "global_step": 500,
+        "train_loss": 0.58553,
+        "val_loss": 0.672195,
+        "val_accuracy": 0.75326,
+        "val_balanced_accuracy": 0.562341,
+        "val_macro_f1": 0.590834,
+        "val_weighted_f1": 0.741986,
+        "val_pos_f1": 0.5,
+        "val_neg_f1": 0.592834,
+        "val_mixed_f1": 0.422535,
+        "val_obj_f1": 0.847966,
+        "val_mixed_recall": 0.361446,
+        "epoch_duration_s": 41.07,
+        "lr_end": 1.3333333333333333e-05
+      },
+      {
+        "epoch": 3,
+        "global_step": 750,
+        "train_loss": 0.448184,
+        "val_loss": 0.720723,
+        "val_accuracy": 0.740221,
+        "val_balanced_accuracy": 0.571238,
+        "val_macro_f1": 0.580747,
+        "val_weighted_f1": 0.736554,
+        "val_pos_f1": 0.483221,
+        "val_neg_f1": 0.60479,
+        "val_mixed_f1": 0.392405,
+        "val_obj_f1": 0.842572,
+        "val_mixed_recall": 0.373494,
+        "epoch_duration_s": 41.59,
+        "lr_end": 8.888888888888888e-06
+      },
+      {
+        "epoch": 4,
+        "global_step": 1000,
+        "train_loss": 0.344517,
+        "val_loss": 0.776316,
+        "val_accuracy": 0.741224,
+        "val_balanced_accuracy": 0.5936,
+        "val_macro_f1": 0.594084,
+        "val_weighted_f1": 0.741925,
+        "val_pos_f1": 0.517007,
+        "val_neg_f1": 0.616667,
+        "val_mixed_f1": 0.4,
+        "val_obj_f1": 0.842663,
+        "val_mixed_recall": 0.39759,
+        "epoch_duration_s": 39.41,
+        "lr_end": 4.444444444444444e-06
+      },
+      {
+        "epoch": 5,
+        "global_step": 1250,
+        "train_loss": 0.277339,
+        "val_loss": 0.803424,
+        "val_accuracy": 0.744233,
+        "val_balanced_accuracy": 0.582373,
+        "val_macro_f1": 0.591763,
+        "val_weighted_f1": 0.740897,
+        "val_pos_f1": 0.533333,
+        "val_neg_f1": 0.610778,
+        "val_mixed_f1": 0.379747,
+        "val_obj_f1": 0.843195,
+        "val_mixed_recall": 0.361446,
+        "epoch_duration_s": 39.62,
+        "lr_end": 0.0
+      }
+    ],
+    "latest_checkpoint_dir": "checkpoints/sentiment/exp_a_standard_ce/latest",
+    "best_checkpoint_dir": "checkpoints/sentiment/exp_a_standard_ce/best",
+    "test_split_accessed": false
+  },
+  "experiment_b": {
+    "experiment_name": "exp_b_weighted_ce",
+    "status": "completed",
+    "resumed_from_checkpoint": false,
+    "resume_start_step": 0,
+    "final_global_step": 1000,
+    "stopped_early": true,
+    "best_epoch": 2,
+    "best_val_macro_f1": 0.605893,
+    "best_val_metrics": {
+      "loss": 0.702147,
+      "num_samples": 997,
+      "accuracy": 0.737212,
+      "balanced_accuracy": 0.619354,
+      "macro_precision": 0.594857,
+      "macro_recall": 0.619354,
+      "macro_f1": 0.605893,
+      "weighted_f1": 0.741242,
+      "per_class": {
+        "POSITIVE": {
+          "precision": 0.477778,
+          "recall": 0.544304,
+          "f1": 0.508876,
+          "support": 79
+        },
+        "NEGATIVE": {
+          "precision": 0.626506,
+          "recall": 0.619048,
+          "f1": 0.622754,
+          "support": 168
+        },
+        "MIXED": {
+          "precision": 0.427083,
+          "recall": 0.493976,
+          "f1": 0.458101,
+          "support": 83
+        },
+        "OBJECTIVE": {
+          "precision": 0.848062,
+          "recall": 0.82009,
+          "f1": 0.833841,
+          "support": 667
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "POSITIVE",
+          "NEGATIVE",
+          "MIXED",
+          "OBJECTIVE"
+        ],
+        "matrix": [
+          [
+            43,
+            1,
+            5,
+            30
+          ],
+          [
+            3,
+            104,
+            21,
+            40
+          ],
+          [
+            2,
+            12,
+            41,
+            28
+          ],
+          [
+            42,
+            49,
+            29,
+            547
+          ]
+        ]
+      },
+      "eval_batch_mean_latency_ms": 16.637,
+      "eval_per_sample_mean_latency_ms": 0.534
+    },
+    "class_weight_mode": "sqrt_inverse_freq",
+    "class_weights_train_only": {
+      "POSITIVE": 1.328284,
+      "NEGATIVE": 0.913696,
+      "MIXED": 1.299933,
+      "OBJECTIVE": 0.458087
+    },
+    "total_parameters": 135196420,
+    "trainable_parameters": 135196420,
+    "train_samples": 7979,
+    "val_samples": 997,
+    "train_duration_s": 284.59,
+    "peak_gpu_allocated_mib": 2604.66,
+    "peak_gpu_reserved_mib": 2890.0,
+    "dataset_hashes": {
+      "train_csv_sha256": "8e652f5bd560570074eb3735dd03012174310d86986569d697300524cf58271f",
+      "val_csv_sha256": "57c5214ded68d69b068e1d45823fc4cb3b793f22a678a29829613ce2a87caa00"
+    },
+    "config": {
+      "experiment_name": "exp_b_weighted_ce",
+      "weighted_loss_mode": "sqrt_inverse_freq",
+      "max_epochs": 5,
+      "max_length": 128,
+      "micro_batch_size": 8,
+      "gradient_accumulation_steps": 4,
+      "effective_batch_size": 32,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "max_grad_norm": 1.0,
+      "warmup_ratio": 0.1,
+      "early_stopping_patience": 2,
+      "seed": 42,
+      "fp16": true,
+      "gradient_checkpointing": false,
+      "base_model_dir": "models/pretrained/arabertv02_twitter",
+      "base_model_revision": "0decc2e761667f0aea7aa94546ada5a32a6e5bb8"
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "global_step": 250,
+        "train_loss": 1.036089,
+        "val_loss": 0.713296,
+        "val_accuracy": 0.735206,
+        "val_balanced_accuracy": 0.57124,
+        "val_macro_f1": 0.575751,
+        "val_weighted_f1": 0.731007,
+        "val_pos_f1": 0.463277,
+        "val_neg_f1": 0.627692,
+        "val_mixed_f1": 0.379562,
+        "val_obj_f1": 0.832472,
+        "val_mixed_recall": 0.313253,
+        "epoch_duration_s": 43.64,
+        "lr_end": 1.7777777777777777e-05
+      },
+      {
+        "epoch": 2,
+        "global_step": 500,
+        "train_loss": 0.732581,
+        "val_loss": 0.702147,
+        "val_accuracy": 0.737212,
+        "val_balanced_accuracy": 0.619354,
+        "val_macro_f1": 0.605893,
+        "val_weighted_f1": 0.741242,
+        "val_pos_f1": 0.508876,
+        "val_neg_f1": 0.622754,
+        "val_mixed_f1": 0.458101,
+        "val_obj_f1": 0.833841,
+        "val_mixed_recall": 0.493976,
+        "epoch_duration_s": 40.06,
+        "lr_end": 1.3333333333333333e-05
+      },
+      {
+        "epoch": 3,
+        "global_step": 750,
+        "train_loss": 0.55885,
+        "val_loss": 0.759262,
+        "val_accuracy": 0.734203,
+        "val_balanced_accuracy": 0.624618,
+        "val_macro_f1": 0.602332,
+        "val_weighted_f1": 0.742553,
+        "val_pos_f1": 0.518072,
+        "val_neg_f1": 0.623145,
+        "val_mixed_f1": 0.43,
+        "val_obj_f1": 0.83811,
+        "val_mixed_recall": 0.518072,
+        "epoch_duration_s": 39.62,
+        "lr_end": 8.888888888888888e-06
+      },
+      {
+        "epoch": 4,
+        "global_step": 1000,
+        "train_loss": 0.423857,
+        "val_loss": 0.826227,
+        "val_accuracy": 0.713139,
+        "val_balanced_accuracy": 0.626216,
+        "val_macro_f1": 0.593108,
+        "val_weighted_f1": 0.725363,
+        "val_pos_f1": 0.533333,
+        "val_neg_f1": 0.595174,
+        "val_mixed_f1": 0.425743,
+        "val_obj_f1": 0.818182,
+        "val_mixed_recall": 0.518072,
+        "epoch_duration_s": 42.57,
+        "lr_end": 4.444444444444444e-06
+      }
+    ],
+    "latest_checkpoint_dir": "checkpoints/sentiment/exp_b_weighted_ce/latest",
+    "best_checkpoint_dir": "checkpoints/sentiment/exp_b_weighted_ce/best",
+    "test_split_accessed": false
+  },
+  "exported_validation_details": {
+    "loss": 0.702176,
+    "num_samples": 997,
+    "accuracy": 0.737212,
+    "balanced_accuracy": 0.619354,
+    "macro_precision": 0.594857,
+    "macro_recall": 0.619354,
+    "macro_f1": 0.605893,
+    "weighted_f1": 0.741242,
+    "per_class": {
+      "POSITIVE": {
+        "precision": 0.477778,
+        "recall": 0.544304,
+        "f1": 0.508876,
+        "support": 79
+      },
+      "NEGATIVE": {
+        "precision": 0.626506,
+        "recall": 0.619048,
+        "f1": 0.622754,
+        "support": 168
+      },
+      "MIXED": {
+        "precision": 0.427083,
+        "recall": 0.493976,
+        "f1": 0.458101,
+        "support": 83
+      },
+      "OBJECTIVE": {
+        "precision": 0.848062,
+        "recall": 0.82009,
+        "f1": 0.833841,
+        "support": 667
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "POSITIVE",
+        "NEGATIVE",
+        "MIXED",
+        "OBJECTIVE"
+      ],
+      "matrix": [
+        [
+          43,
+          1,
+          5,
+          30
+        ],
+        [
+          3,
+          104,
+          21,
+          40
+        ],
+        [
+          2,
+          12,
+          41,
+          28
+        ],
+        [
+          42,
+          49,
+          29,
+          547
+        ]
+      ]
+    },
+    "eval_batch_mean_latency_ms": 88.534,
+    "eval_per_sample_mean_latency_ms": 2.8416,
+    "single_item_mean_latency_ms": 6.223,
+    "peak_eval_vram_allocated_mib": 568.92,
+    "cpu_single_item_mean_latency_ms": 27.271,
+    "experiment_name": "exp_b_weighted_ce",
+    "best_epoch": 2,
+    "class_weight_mode": "sqrt_inverse_freq",
+    "class_weights_train_only": {
+      "POSITIVE": 1.328284,
+      "NEGATIVE": 0.913696,
+      "MIXED": 1.299933,
+      "OBJECTIVE": 0.458087
+    },
+    "train_duration_s": 284.59,
+    "peak_train_gpu_allocated_mib": 2604.66,
+    "peak_train_gpu_reserved_mib": 2890.0,
+    "total_parameters": 135196420,
+    "trainable_parameters": 135196420,
+    "model_safetensors_mb": 515.76,
+    "total_artifact_dir_mb": 518.16,
+    "test_split_accessed": false
+  },
+  "model_comparison_table": [
+    {
+      "model_key": "majority_baseline",
+      "model_name": "Majority Baseline",
+      "family": "Classical ML",
+      "accuracy": 0.669007,
+      "balanced_accuracy": 0.25,
+      "macro_precision": 0.167252,
+      "macro_recall": 0.25,
+      "macro_f1": 0.200421,
+      "weighted_f1": 0.536331,
+      "pos_f1": 0.0,
+      "neg_f1": 0.0,
+      "mixed_f1": 0.0,
+      "obj_f1": 0.801683,
+      "single_latency_ms": 0.0694,
+      "artifact_size_mb": 0.0006
+    },
+    {
+      "model_key": "naive_bayes",
+      "model_name": "Multinomial Naive Bayes",
+      "family": "Classical ML",
+      "accuracy": 0.585757,
+      "balanced_accuracy": 0.456086,
+      "macro_precision": 0.417329,
+      "macro_recall": 0.456086,
+      "macro_f1": 0.42756,
+      "weighted_f1": 0.613449,
+      "pos_f1": 0.336957,
+      "neg_f1": 0.44557,
+      "mixed_f1": 0.186047,
+      "obj_f1": 0.741667,
+      "single_latency_ms": 2.0364,
+      "artifact_size_mb": 2.9343
+    },
+    {
+      "model_key": "logistic_regression",
+      "model_name": "Logistic Regression",
+      "family": "Classical ML",
+      "accuracy": 0.597793,
+      "balanced_accuracy": 0.469601,
+      "macro_precision": 0.424503,
+      "macro_recall": 0.469601,
+      "macro_f1": 0.43776,
+      "weighted_f1": 0.62293,
+      "pos_f1": 0.338308,
+      "neg_f1": 0.39779,
+      "mixed_f1": 0.255924,
+      "obj_f1": 0.759016,
+      "single_latency_ms": 0.5958,
+      "artifact_size_mb": 1.6702
+    },
+    {
+      "model_key": "linear_svm",
+      "model_name": "Linear SVM",
+      "family": "Classical ML",
+      "accuracy": 0.672016,
+      "balanced_accuracy": 0.419802,
+      "macro_precision": 0.460413,
+      "macro_recall": 0.419802,
+      "macro_f1": 0.435129,
+      "weighted_f1": 0.655664,
+      "pos_f1": 0.287879,
+      "neg_f1": 0.435644,
+      "mixed_f1": 0.206452,
+      "obj_f1": 0.810541,
+      "single_latency_ms": 0.6255,
+      "artifact_size_mb": 1.6686
+    },
+    {
+      "model_key": "exp_a_standard_ce",
+      "model_name": "AraBERTv02-Twitter (Std CE)",
+      "family": "Transformer",
+      "accuracy": 0.741224,
+      "balanced_accuracy": 0.5936,
+      "macro_precision": 0.597442,
+      "macro_recall": 0.5936,
+      "macro_f1": 0.594084,
+      "weighted_f1": 0.741925,
+      "pos_f1": 0.517007,
+      "neg_f1": 0.616667,
+      "mixed_f1": 0.4,
+      "obj_f1": 0.842663,
+      "single_latency_ms": 0.5368,
+      "artifact_size_mb": 518.16
+    },
+    {
+      "model_key": "exp_b_weighted_ce",
+      "model_name": "AraBERTv02-Twitter (Weighted CE)",
+      "family": "Transformer",
+      "accuracy": 0.737212,
+      "balanced_accuracy": 0.619354,
+      "macro_precision": 0.594857,
+      "macro_recall": 0.619354,
+      "macro_f1": 0.605893,
+      "weighted_f1": 0.741242,
+      "pos_f1": 0.508876,
+      "neg_f1": 0.622754,
+      "mixed_f1": 0.458101,
+      "obj_f1": 0.833841,
+      "single_latency_ms": 6.223,
+      "artifact_size_mb": 518.16
+    }
+  ],
+  "test_split_accessed": false
+}

@@ -1,0 +1,646 @@
+{
+  "total_models_bytes": 5211995783,
+  "total_models_gb": 4.854,
+  "groups": {
+    "models/byt5_short_expanded_v1": [
+      {
+        "path": "models/byt5_short_expanded_v1/added_tokens.json",
+        "size_bytes": 3018,
+        "size_mb": 0.003,
+        "sha256": "0004781309423057d33b9edf50d2669253d4347873ea33d4e7755cb866f23883"
+      },
+      {
+        "path": "models/byt5_short_expanded_v1/config.json",
+        "size_bytes": 792,
+        "size_mb": 0.001,
+        "sha256": "f55a6780841f94c5a40c11b23bcbfa7f604a6b2d8ad034aab8be42ec9f74cf13"
+      },
+      {
+        "path": "models/byt5_short_expanded_v1/generation_config.json",
+        "size_bytes": 142,
+        "size_mb": 0.0,
+        "sha256": "f4027a34899341b7fb5f81f1e9134b88d5b616a1a65959f772e2afdb01edbe10"
+      },
+      {
+        "path": "models/byt5_short_expanded_v1/model.safetensors",
+        "size_bytes": 1198571496,
+        "size_mb": 1143.047,
+        "sha256": "46321bdf7d7349ce5d6a9ad8735f7a2974058a9e451bc57169b99f989b58868a"
+      },
+      {
+        "path": "models/byt5_short_expanded_v1/special_tokens_map.json",
+        "size_bytes": 3090,
+        "size_mb": 0.003,
+        "sha256": "3c2572df5f4ec60a476e5d90a1f52a989f9eefbbf381d358924a44a648bf0edb"
+      },
+      {
+        "path": "models/byt5_short_expanded_v1/tokenizer_config.json",
+        "size_bytes": 25602,
+        "size_mb": 0.024,
+        "sha256": "3be33c710b17ac8686cd2b82ec044b0cd1122ff92c651d7170bfe1af8256ebfb"
+      }
+    ],
+    "models/byt5_short_pilot_v1": [
+      {
+        "path": "models/byt5_short_pilot_v1/added_tokens.json",
+        "size_bytes": 3018,
+        "size_mb": 0.003,
+        "sha256": "0004781309423057d33b9edf50d2669253d4347873ea33d4e7755cb866f23883"
+      },
+      {
+        "path": "models/byt5_short_pilot_v1/config.json",
+        "size_bytes": 792,
+        "size_mb": 0.001,
+        "sha256": "f55a6780841f94c5a40c11b23bcbfa7f604a6b2d8ad034aab8be42ec9f74cf13"
+      },
+      {
+        "path": "models/byt5_short_pilot_v1/generation_config.json",
+        "size_bytes": 142,
+        "size_mb": 0.0,
+        "sha256": "f4027a34899341b7fb5f81f1e9134b88d5b616a1a65959f772e2afdb01edbe10"
+      },
+      {
+        "path": "models/byt5_short_pilot_v1/model.safetensors",
+        "size_bytes": 1198571496,
+        "size_mb": 1143.047,
+        "sha256": "210fab4a0d3371a087cdc6ea4ba9af536710d0449dd35ee716fcf71bc2dfb4fa"
+      },
+      {
+        "path": "models/byt5_short_pilot_v1/special_tokens_map.json",
+        "size_bytes": 3090,
+        "size_mb": 0.003,
+        "sha256": "3c2572df5f4ec60a476e5d90a1f52a989f9eefbbf381d358924a44a648bf0edb"
+      },
+      {
+        "path": "models/byt5_short_pilot_v1/tokenizer_config.json",
+        "size_bytes": 25602,
+        "size_mb": 0.024,
+        "sha256": "3be33c710b17ac8686cd2b82ec044b0cd1122ff92c651d7170bfe1af8256ebfb"
+      }
+    ],
+    "models/byt5_short_pilot_v1-20261212T162442Z-1-001.zip": [
+      {
+        "path": "models/byt5_short_pilot_v1-20261212T162442Z-1-001.zip",
+        "size_bytes": 1111061049,
+        "size_mb": 1059.59,
+        "sha256": "ae437ca6c047950c0c91bfa4690df07a93543db3e8289a429453ee317cd7d1c8"
+      }
+    ],
+    "models/intent/arabert_intent": [
+      {
+        "path": "models/intent/arabert_intent/config.json",
+        "size_bytes": 4013,
+        "size_mb": 0.004,
+        "sha256": "642a76d793fa950499758825c93c61641e8d87afbc8fe650fcebf6634f77f118"
+      },
+      {
+        "path": "models/intent/arabert_intent/label_mapping.json",
+        "size_bytes": 16797,
+        "size_mb": 0.016,
+        "sha256": "aaacd80c3613df8a63242c83e9836fa9fbbba3d8281b72cb4ae63a71397fb40b"
+      },
+      {
+        "path": "models/intent/arabert_intent/model.safetensors",
+        "size_bytes": 540981480,
+        "size_mb": 515.92,
+        "sha256": "63c54da2415b4a8bcf6c6f1c18c0a27ba5a5cca816898949dbc19c605ec74356"
+      },
+      {
+        "path": "models/intent/arabert_intent/preprocessing_config.json",
+        "size_bytes": 325,
+        "size_mb": 0.0,
+        "sha256": "50099eb7b2bb79b76938093213e3a3406ce801d0b6d358e56d4c567ad4244614"
+      },
+      {
+        "path": "models/intent/arabert_intent/provenance.json",
+        "size_bytes": 731,
+        "size_mb": 0.001,
+        "sha256": "40fee5593cbd1b618c879620792ae43088fcb554e4211493a9776f75f4c375d6"
+      },
+      {
+        "path": "models/intent/arabert_intent/special_tokens_map.json",
+        "size_bytes": 732,
+        "size_mb": 0.001,
+        "sha256": "5aa43c2f985a25296d5a5ce621c2f77376ca8091a47993c492fd5460b895b140"
+      },
+      {
+        "path": "models/intent/arabert_intent/tokenizer.json",
+        "size_bytes": 1766171,
+        "size_mb": 1.684,
+        "sha256": "6ad86fa1ecbbdf39dad466746a2504e01092f75f13e701f43ee56aa7a532d6b9"
+      },
+      {
+        "path": "models/intent/arabert_intent/tokenizer_config.json",
+        "size_bytes": 1425,
+        "size_mb": 0.001,
+        "sha256": "41c10ef2dca1e70006bd1724ba2247680de9b96dc7900aa2052169fbde0bd984"
+      },
+      {
+        "path": "models/intent/arabert_intent/training_manifest.json",
+        "size_bytes": 63360,
+        "size_mb": 0.06,
+        "sha256": "bde961977927be96aaf16c23315138da4e483b460f41b65d25090a5f9844614f"
+      },
+      {
+        "path": "models/intent/arabert_intent/validation_metrics.json",
+        "size_bytes": 49692,
+        "size_mb": 0.047,
+        "sha256": "d28cba251cf62d9ee24ed17922e065e9085315f231dcb12805841ab7366499a8"
+      },
+      {
+        "path": "models/intent/arabert_intent/vocab.txt",
+        "size_bytes": 750551,
+        "size_mb": 0.716,
+        "sha256": "4bfd294e0cf3fde4d5af83daef39a8a108ae52803b36bb54a30a8ec445d78fca"
+      }
+    ],
+    "models/intent/linear_svm": [
+      {
+        "path": "models/intent/linear_svm/label_mapping.json",
+        "size_bytes": 3361,
+        "size_mb": 0.003,
+        "sha256": "5d67af83d430a1d2a1273629f9d52006984eb37c36d481b473ec21299f4a039b"
+      },
+      {
+        "path": "models/intent/linear_svm/metrics.json",
+        "size_bytes": 49503,
+        "size_mb": 0.047,
+        "sha256": "574a4288c3955886e6ee02e6080c3bf38390fa87661fc8e94f3c7d2d1af4cf7a"
+      },
+      {
+        "path": "models/intent/linear_svm/model_config.json",
+        "size_bytes": 265,
+        "size_mb": 0.0,
+        "sha256": "1fb287d2d603f5b8068d8b27135cc36ed637a8b35564ba4e3a24400844b08b37"
+      },
+      {
+        "path": "models/intent/linear_svm/pipeline.joblib",
+        "size_bytes": 6523341,
+        "size_mb": 6.221,
+        "sha256": "b9193f4bec24f63590fe1f04114f6e90dd50dfd781d17b6cc1ecb2962e116684"
+      },
+      {
+        "path": "models/intent/linear_svm/training_manifest.json",
+        "size_bytes": 232,
+        "size_mb": 0.0,
+        "sha256": "3decfee0961a536f05555141ea978c89d25466a607742b3c52b2533c0fa03474"
+      }
+    ],
+    "models/intent/logistic_regression": [
+      {
+        "path": "models/intent/logistic_regression/label_mapping.json",
+        "size_bytes": 3361,
+        "size_mb": 0.003,
+        "sha256": "5d67af83d430a1d2a1273629f9d52006984eb37c36d481b473ec21299f4a039b"
+      },
+      {
+        "path": "models/intent/logistic_regression/metrics.json",
+        "size_bytes": 49556,
+        "size_mb": 0.047,
+        "sha256": "160e33f3d2b10cf5c79674ac5effc9eadfd3953289fa3f1f546f02b126a4c86a"
+      },
+      {
+        "path": "models/intent/logistic_regression/model_config.json",
+        "size_bytes": 288,
+        "size_mb": 0.0,
+        "sha256": "3dbae0ed68172a29ea062aa0bbd4ccfc891232b2c48ffa4973b63a6fa8ca4373"
+      },
+      {
+        "path": "models/intent/logistic_regression/pipeline.joblib",
+        "size_bytes": 13984840,
+        "size_mb": 13.337,
+        "sha256": "9b642baa7f464df8a917df1ea95a3190c44d2a00afd3497cfeeac718a67ea641"
+      },
+      {
+        "path": "models/intent/logistic_regression/training_manifest.json",
+        "size_bytes": 250,
+        "size_mb": 0.0,
+        "sha256": "b75fb0d1e04dee631917183b196b76e9483b9bae7707c59e60caa1ac9cb1d6aa"
+      }
+    ],
+    "models/intent/majority_baseline": [
+      {
+        "path": "models/intent/majority_baseline/label_mapping.json",
+        "size_bytes": 3361,
+        "size_mb": 0.003,
+        "sha256": "5d67af83d430a1d2a1273629f9d52006984eb37c36d481b473ec21299f4a039b"
+      },
+      {
+        "path": "models/intent/majority_baseline/metrics.json",
+        "size_bytes": 48685,
+        "size_mb": 0.046,
+        "sha256": "17ca3f02f44910166fa456b4cfec4b2ee18d922b0cf7c36a0bc583b7e2eb0cf5"
+      },
+      {
+        "path": "models/intent/majority_baseline/model_config.json",
+        "size_bytes": 229,
+        "size_mb": 0.0,
+        "sha256": "05183b9cc48c78b1b10bbf5633ac0cce3355ac7babb4e57c58839900afed9e1b"
+      },
+      {
+        "path": "models/intent/majority_baseline/pipeline.joblib",
+        "size_bytes": 1026,
+        "size_mb": 0.001,
+        "sha256": "8889848a85d7c9c358570a850407de8ce553356b406fb0da6c93f8f2e9b8a9be"
+      },
+      {
+        "path": "models/intent/majority_baseline/training_manifest.json",
+        "size_bytes": 246,
+        "size_mb": 0.0,
+        "sha256": "abe73180cb7e1aef436d8c93c6468c66f58d3d11eda12c5faa7564144aa25d93"
+      }
+    ],
+    "models/intent/naive_bayes": [
+      {
+        "path": "models/intent/naive_bayes/label_mapping.json",
+        "size_bytes": 3361,
+        "size_mb": 0.003,
+        "sha256": "5d67af83d430a1d2a1273629f9d52006984eb37c36d481b473ec21299f4a039b"
+      },
+      {
+        "path": "models/intent/naive_bayes/metrics.json",
+        "size_bytes": 49497,
+        "size_mb": 0.047,
+        "sha256": "0f501ff16fa6bdcb6f741018f2fc266f516ca4e00594a2c0ca699713a05369b7"
+      },
+      {
+        "path": "models/intent/naive_bayes/model_config.json",
+        "size_bytes": 246,
+        "size_mb": 0.0,
+        "sha256": "cf7598e7df6416d2a12992ac8210ba620a11125a8d27618783733d4fe41dec8c"
+      },
+      {
+        "path": "models/intent/naive_bayes/pipeline.joblib",
+        "size_bytes": 3222493,
+        "size_mb": 3.073,
+        "sha256": "4b75077bb8267210c0f3d65179a5962885602f1523dfa2db4346f639fcdb12e3"
+      },
+      {
+        "path": "models/intent/naive_bayes/training_manifest.json",
+        "size_bytes": 246,
+        "size_mb": 0.0,
+        "sha256": "15877b33925f3068b0ceda98c7d78c464dd10fa2ce43153d2c61b3108577f5fc"
+      }
+    ],
+    "models/intent/selected_classical": [
+      {
+        "path": "models/intent/selected_classical/label_mapping.json",
+        "size_bytes": 3361,
+        "size_mb": 0.003,
+        "sha256": "5d67af83d430a1d2a1273629f9d52006984eb37c36d481b473ec21299f4a039b"
+      },
+      {
+        "path": "models/intent/selected_classical/metrics.json",
+        "size_bytes": 49556,
+        "size_mb": 0.047,
+        "sha256": "160e33f3d2b10cf5c79674ac5effc9eadfd3953289fa3f1f546f02b126a4c86a"
+      },
+      {
+        "path": "models/intent/selected_classical/model_config.json",
+        "size_bytes": 288,
+        "size_mb": 0.0,
+        "sha256": "3dbae0ed68172a29ea062aa0bbd4ccfc891232b2c48ffa4973b63a6fa8ca4373"
+      },
+      {
+        "path": "models/intent/selected_classical/pipeline.joblib",
+        "size_bytes": 13984840,
+        "size_mb": 13.337,
+        "sha256": "9b642baa7f464df8a917df1ea95a3190c44d2a00afd3497cfeeac718a67ea641"
+      },
+      {
+        "path": "models/intent/selected_classical/training_manifest.json",
+        "size_bytes": 250,
+        "size_mb": 0.0,
+        "sha256": "b75fb0d1e04dee631917183b196b76e9483b9bae7707c59e60caa1ac9cb1d6aa"
+      }
+    ],
+    "models/pretrained/arabertv02_twitter": [
+      {
+        "path": "models/pretrained/arabertv02_twitter/config.json",
+        "size_bytes": 667,
+        "size_mb": 0.001,
+        "sha256": "cef16d7a41ed843b1749334cffb7300175cd0a6815071b0abe0dade8ad43f24d"
+      },
+      {
+        "path": "models/pretrained/arabertv02_twitter/LICENSE.arabert",
+        "size_bytes": 3651,
+        "size_mb": 0.003,
+        "sha256": "bceaad0335c87c7081ac07ae90f68d0e0ba2f806f6bf1f85298870f55701b36c"
+      },
+      {
+        "path": "models/pretrained/arabertv02_twitter/model.safetensors",
+        "size_bytes": 541063424,
+        "size_mb": 515.998,
+        "sha256": "17ef69f6e9186c214208a1f4187e1d10e6fa097b40bb33adb0bf85315cd7ee15"
+      },
+      {
+        "path": "models/pretrained/arabertv02_twitter/PROVENANCE.json",
+        "size_bytes": 3832,
+        "size_mb": 0.004,
+        "sha256": "2d91d2920a3fdaa2708de09c7fdfbf12086d149d67befed3d398ce3a380a398d"
+      },
+      {
+        "path": "models/pretrained/arabertv02_twitter/README.md",
+        "size_bytes": 4580,
+        "size_mb": 0.004,
+        "sha256": "5e968b47c15a1213695c02af8ee3dc3e8ad43857d6cb2865aff3b84e750fca11"
+      },
+      {
+        "path": "models/pretrained/arabertv02_twitter/special_tokens_map.json",
+        "size_bytes": 112,
+        "size_mb": 0.0,
+        "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3"
+      },
+      {
+        "path": "models/pretrained/arabertv02_twitter/tokenizer.json",
+        "size_bytes": 1252935,
+        "size_mb": 1.195,
+        "sha256": "298884445b55e431827de0d52adfca2b44a03d6e7438075c9ff906da0d51a370"
+      },
+      {
+        "path": "models/pretrained/arabertv02_twitter/tokenizer_config.json",
+        "size_bytes": 476,
+        "size_mb": 0.0,
+        "sha256": "9084650c1f39466cbc220415c13293049646894b2aa341c396bcbf690b5e2ec8"
+      },
+      {
+        "path": "models/pretrained/arabertv02_twitter/vocab.txt",
+        "size_bytes": 750551,
+        "size_mb": 0.716,
+        "sha256": "4bfd294e0cf3fde4d5af83daef39a8a108ae52803b36bb54a30a8ec445d78fca"
+      }
+    ],
+    "models/rule_based": [
+      {
+        "path": "models/rule_based/config.json",
+        "size_bytes": 2394,
+        "size_mb": 0.002,
+        "sha256": "a2c9cdf9fdfd0cf75ad1f6aa9f9fe3404b8cc8668fc524be49c5037b37b95dfb"
+      }
+    ],
+    "models/rule_based-20261212T162355Z-1-001.zip": [
+      {
+        "path": "models/rule_based-20261212T162355Z-1-001.zip",
+        "size_bytes": 897,
+        "size_mb": 0.001,
+        "sha256": "ad39ddab5cad68332270a5f4e8ee23a4bd11b4c2bd7bace85f2183d25d7c7e7c"
+      }
+    ],
+    "models/sentiment/arabert_twitter": [
+      {
+        "path": "models/sentiment/arabert_twitter/config.json",
+        "size_bytes": 865,
+        "size_mb": 0.001,
+        "sha256": "1c280623cfa98c153e563caef474e2169617ea366f6099059d54c91555d67651"
+      },
+      {
+        "path": "models/sentiment/arabert_twitter/label_mapping.json",
+        "size_bytes": 345,
+        "size_mb": 0.0,
+        "sha256": "7a3d15774a06316dd0e8a587ea162795d270adf3b83599d85077036d5b2cff30"
+      },
+      {
+        "path": "models/sentiment/arabert_twitter/model.safetensors",
+        "size_bytes": 540809224,
+        "size_mb": 515.756,
+        "sha256": "2342589a7c69743572e6cf2ff8e27492c92add9bbc9bc801f95f7d1165f19ea9"
+      },
+      {
+        "path": "models/sentiment/arabert_twitter/preprocessing_config.json",
+        "size_bytes": 639,
+        "size_mb": 0.001,
+        "sha256": "dee335d0a2f0041f0fc2a0456aa75c54ce27406ab65b22d3550e1b91ab2e2f6f"
+      },
+      {
+        "path": "models/sentiment/arabert_twitter/provenance.json",
+        "size_bytes": 696,
+        "size_mb": 0.001,
+        "sha256": "9689dad842e392b8ea35878c0e4b76c7b5d224286cae63af0a65f5f38217ec9e"
+      },
+      {
+        "path": "models/sentiment/arabert_twitter/special_tokens_map.json",
+        "size_bytes": 732,
+        "size_mb": 0.001,
+        "sha256": "5aa43c2f985a25296d5a5ce621c2f77376ca8091a47993c492fd5460b895b140"
+      },
+      {
+        "path": "models/sentiment/arabert_twitter/tokenizer.json",
+        "size_bytes": 1766172,
+        "size_mb": 1.684,
+        "sha256": "11f3845ec2a4fc76b265e56b638e26cd7223907e0a846685c5cf8f70453e3a74"
+      },
+      {
+        "path": "models/sentiment/arabert_twitter/tokenizer_config.json",
+        "size_bytes": 1425,
+        "size_mb": 0.001,
+        "sha256": "41c10ef2dca1e70006bd1724ba2247680de9b96dc7900aa2052169fbde0bd984"
+      },
+      {
+        "path": "models/sentiment/arabert_twitter/training_manifest.json",
+        "size_bytes": 5128,
+        "size_mb": 0.005,
+        "sha256": "97e059bd4dd7a71427065e89879712a72b82f2ff69375e4cf1479528ed330905"
+      },
+      {
+        "path": "models/sentiment/arabert_twitter/validation_metrics.json",
+        "size_bytes": 1946,
+        "size_mb": 0.002,
+        "sha256": "4919d5c165c92e6f8f075e68783934ac3e3019679d24866fb288315be6bbb7bc"
+      },
+      {
+        "path": "models/sentiment/arabert_twitter/vocab.txt",
+        "size_bytes": 750551,
+        "size_mb": 0.716,
+        "sha256": "4bfd294e0cf3fde4d5af83daef39a8a108ae52803b36bb54a30a8ec445d78fca"
+      }
+    ],
+    "models/sentiment/linear_svm": [
+      {
+        "path": "models/sentiment/linear_svm/label_mapping.json",
+        "size_bytes": 99,
+        "size_mb": 0.0,
+        "sha256": "02b6dd06a707bc403a1c35588868bb4df65df0dd3db02d1facb2475c15372dba"
+      },
+      {
+        "path": "models/sentiment/linear_svm/metrics.json",
+        "size_bytes": 1583,
+        "size_mb": 0.002,
+        "sha256": "7920f8cda04b9db95a34fc4cfdceb68d2dd284204f59b6ffbaba5529be6f7657"
+      },
+      {
+        "path": "models/sentiment/linear_svm/model_config.json",
+        "size_bytes": 376,
+        "size_mb": 0.0,
+        "sha256": "ae6289a26ea4d3f50573094d085787a0564f573bec1f614d4ad9b1a8d07e12d0"
+      },
+      {
+        "path": "models/sentiment/linear_svm/pipeline.joblib",
+        "size_bytes": 1749690,
+        "size_mb": 1.669,
+        "sha256": "5aa4a2b1270947a5fd2f142ca6906b0f9eff5def6a2f5212d6a66213c8cef524"
+      },
+      {
+        "path": "models/sentiment/linear_svm/training_manifest.json",
+        "size_bytes": 303,
+        "size_mb": 0.0,
+        "sha256": "e4a43723d56181792c3e0190f9203703231585793a3afa62d9b6d9a69ce33ce8"
+      }
+    ],
+    "models/sentiment/logistic_regression": [
+      {
+        "path": "models/sentiment/logistic_regression/label_mapping.json",
+        "size_bytes": 99,
+        "size_mb": 0.0,
+        "sha256": "02b6dd06a707bc403a1c35588868bb4df65df0dd3db02d1facb2475c15372dba"
+      },
+      {
+        "path": "models/sentiment/logistic_regression/metrics.json",
+        "size_bytes": 1593,
+        "size_mb": 0.002,
+        "sha256": "cbc3a645461850db188a1038502c550a324cfb1fb8872baf1ff758463a935220"
+      },
+      {
+        "path": "models/sentiment/logistic_regression/model_config.json",
+        "size_bytes": 391,
+        "size_mb": 0.0,
+        "sha256": "3ecb3e05f0c655fe0955d05a6ef15e9a9da8920e6ed9d77cc3709bc66f25c6f3"
+      },
+      {
+        "path": "models/sentiment/logistic_regression/pipeline.joblib",
+        "size_bytes": 1751297,
+        "size_mb": 1.67,
+        "sha256": "1990c659bb585a2ecd5670ed7ec03519dd7de27f9eb62231f7409486ead2ecaf"
+      },
+      {
+        "path": "models/sentiment/logistic_regression/training_manifest.json",
+        "size_bytes": 303,
+        "size_mb": 0.0,
+        "sha256": "e4a43723d56181792c3e0190f9203703231585793a3afa62d9b6d9a69ce33ce8"
+      }
+    ],
+    "models/sentiment/majority_baseline": [
+      {
+        "path": "models/sentiment/majority_baseline/label_mapping.json",
+        "size_bytes": 99,
+        "size_mb": 0.0,
+        "sha256": "02b6dd06a707bc403a1c35588868bb4df65df0dd3db02d1facb2475c15372dba"
+      },
+      {
+        "path": "models/sentiment/majority_baseline/metrics.json",
+        "size_bytes": 1447,
+        "size_mb": 0.001,
+        "sha256": "510220d4f0d8998d6333654f93fcdf3d88c75267b551c225ec1da6b0d100447c"
+      },
+      {
+        "path": "models/sentiment/majority_baseline/model_config.json",
+        "size_bytes": 317,
+        "size_mb": 0.0,
+        "sha256": "f9855f064bfc0fed7ff68d3799bef72d3f450ca4f817f803bdad86a45c8bbf5d"
+      },
+      {
+        "path": "models/sentiment/majority_baseline/pipeline.joblib",
+        "size_bytes": 577,
+        "size_mb": 0.001,
+        "sha256": "796d0e262982b12d5238de8a38c118d314ef17c0c2b125ac504fa3329427f149"
+      },
+      {
+        "path": "models/sentiment/majority_baseline/training_manifest.json",
+        "size_bytes": 303,
+        "size_mb": 0.0,
+        "sha256": "e4a43723d56181792c3e0190f9203703231585793a3afa62d9b6d9a69ce33ce8"
+      }
+    ],
+    "models/sentiment/naive_bayes": [
+      {
+        "path": "models/sentiment/naive_bayes/label_mapping.json",
+        "size_bytes": 99,
+        "size_mb": 0.0,
+        "sha256": "02b6dd06a707bc403a1c35588868bb4df65df0dd3db02d1facb2475c15372dba"
+      },
+      {
+        "path": "models/sentiment/naive_bayes/metrics.json",
+        "size_bytes": 1576,
+        "size_mb": 0.002,
+        "sha256": "43f00787a9b3e3811d783131ae8a09a5e61eecc6a8161eac72e613ce9b7ffa1e"
+      },
+      {
+        "path": "models/sentiment/naive_bayes/model_config.json",
+        "size_bytes": 376,
+        "size_mb": 0.0,
+        "sha256": "15aad13b6e650670292c4cdcb95b0c364ca38a1b22efc9fd36901583ccd47892"
+      },
+      {
+        "path": "models/sentiment/naive_bayes/pipeline.joblib",
+        "size_bytes": 3076828,
+        "size_mb": 2.934,
+        "sha256": "323a74282837b2b3d6925a52269421fce0b1aa5a8f49794b747c0e8bc23ba5fd"
+      },
+      {
+        "path": "models/sentiment/naive_bayes/training_manifest.json",
+        "size_bytes": 303,
+        "size_mb": 0.0,
+        "sha256": "e4a43723d56181792c3e0190f9203703231585793a3afa62d9b6d9a69ce33ce8"
+      }
+    ],
+    "models/sentiment/selected": [
+      {
+        "path": "models/sentiment/selected/label_mapping.json",
+        "size_bytes": 99,
+        "size_mb": 0.0,
+        "sha256": "02b6dd06a707bc403a1c35588868bb4df65df0dd3db02d1facb2475c15372dba"
+      },
+      {
+        "path": "models/sentiment/selected/metrics.json",
+        "size_bytes": 1593,
+        "size_mb": 0.002,
+        "sha256": "cbc3a645461850db188a1038502c550a324cfb1fb8872baf1ff758463a935220"
+      },
+      {
+        "path": "models/sentiment/selected/model_config.json",
+        "size_bytes": 391,
+        "size_mb": 0.0,
+        "sha256": "3ecb3e05f0c655fe0955d05a6ef15e9a9da8920e6ed9d77cc3709bc66f25c6f3"
+      },
+      {
+        "path": "models/sentiment/selected/pipeline.joblib",
+        "size_bytes": 1751297,
+        "size_mb": 1.67,
+        "sha256": "1990c659bb585a2ecd5670ed7ec03519dd7de27f9eb62231f7409486ead2ecaf"
+      },
+      {
+        "path": "models/sentiment/selected/training_manifest.json",
+        "size_bytes": 303,
+        "size_mb": 0.0,
+        "sha256": "e4a43723d56181792c3e0190f9203703231585793a3afa62d9b6d9a69ce33ce8"
+      }
+    ],
+    "models/seq2seq_lstm": [
+      {
+        "path": "models/seq2seq_lstm/best.pt",
+        "size_bytes": 3539121,
+        "size_mb": 3.375,
+        "sha256": "9aa3841aa4c3a83029168253284e788f8d074579445e33d6e7d073c051329aa7"
+      },
+      {
+        "path": "models/seq2seq_lstm/config.json",
+        "size_bytes": 7218,
+        "size_mb": 0.007,
+        "sha256": "49d3b498cf012f6491840e96a176d78a6dbd53b053c06d9985d003c061ddc372"
+      },
+      {
+        "path": "models/seq2seq_lstm/latest.pt",
+        "size_bytes": 10628285,
+        "size_mb": 10.136,
+        "sha256": "4962b6c06ab2f4648fd22ea7b534e0c116f06e95ae93d3609ebd9ca0b696d593"
+      }
+    ],
+    "models/seq2seq_lstm-20261212T162400Z-1-001.zip": [
+      {
+        "path": "models/seq2seq_lstm-20261212T162400Z-1-001.zip",
+        "size_bytes": 13171287,
+        "size_mb": 12.561,
+        "sha256": "8a29f619037ef0afad1126c184e2d142b0c13bdc71f14af74806de02f74860c3"
+      }
+    ]
+  }
+}
